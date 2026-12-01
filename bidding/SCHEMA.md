@@ -33,7 +33,7 @@ This schema extends the portal record already used in `bidding/index.html`. Exis
 ## 2. Source-of-truth vs CRM-owned fields
 
 **Source of truth (this file; the daily 10:00 job may update these):**  
-`id`, `runCode`, `egpProjectNumber`, `title`, `agency`, `province`, `jobCategory`, `procurementMethod`, `announce`, `announceMeta`, `deadline`, `bidSubmission`, `qty`, `budget`, `referencePrice`, `referencePriceMeta`, `budgetMeta`, `documentPrice`, `tenderNo`, `contact` (from the announcement), `standard`, `equipmentGroups`, `systemItems`, `skuRequirements`, `skuMatches`, `docs`, `folder`, `source`, `specs`, `qual`, `eval`, `security`, `delivery`, `otherTerms`, `sources`, `confidence` (extraction confidence), `lastUpdated`.
+`id`, `runCode`, `egpProjectNumber`, `title`, `agency`, `province`, `jobCategory`, `procurementMethod`, `announce`, `announceMeta`, `deadline`, `bidSubmission`, `qty`, `budget`, `referencePrice`, `referencePriceMeta`, `budgetMeta`, `documentPrice`, `tenderNo`, `contact` (from the announcement), `govContact`, `standard`, `equipmentGroups`, `systemItems`, `skuRequirements`, `skuMatches`, `docs`, `folder`, `source`, `specs`, `qual`, `eval`, `security`, `delivery`, `otherTerms`, `sources`, `confidence` (extraction confidence), `lastUpdated`.
 
 **CRM-owned (never overwritten by the daily job once a human or the sales UI has set them):**  
 `stage`, `owner`, `state` (when staff changed it from the extracted default), `next`, staff-written `notes` / `risk`, `competitorName`, `competitorTaxId`, `winningPrice`.
@@ -62,8 +62,76 @@ Load rule after the code change:
 | `procurementMethod` | string | **new** | Short machine value plus optional Thai in the string, e.g. `"e-bidding"`. |
 | `tenderNo` | string | yes | Human announcement string (document number, department code). Always also set `egpProjectNumber`. |
 | `contact` | string | yes | Contact from the announcement, or `null`. |
+| `govContact` | object | **new** | Government-side officers copied from the bid documents. See below. Not a CRM field. |
 | `source` | string | yes | Provenance label, e.g. `"e-GP 69119204100"`. |
 | `lastUpdated` | string | **new** | ISO-8601 +07:00 when this record was last written to the file. |
+
+### `govContact`
+
+Officers and the agency desk named in the bid documents. The daily 10:00 job upserts this object. When a TOR or announcement changes, refresh `govContact` from those documents. That refresh must not overwrite CRM-owned fields (`stage`, `owner`, staff `state`, `next`, staff `notes` / `risk`, `competitorName`, `competitorTaxId`, `winningPrice`).
+
+`null` means the documents did not contain that value. Do not invent a name, phone, email, address, or website. Every entry in `contacts` must come from the bid documents (announcement, bidding document, TOR, price form, notice, quotation, bond, contract, definition). Do not add people from the e-GP website, and do not treat `www.gprocurement.go.th` as an agency contact. A string the announcement calls a website stays in `agencyWebsite` even when it contains `@`. Nakhon Phanom prints `Store@npu.ac.th` as a website, so it stays in `agencyWebsite` and `agencyEmail` stays `null`.
+
+`govContact.notes` is an extraction note. It is not the CRM `notes` field.
+
+```json
+"govContact": {
+  "agency": "สำนักงานศึกษาธิการจังหวัดกาฬสินธุ์",
+  "agencyPhone": "043-019755 ต่อ 0",
+  "agencyEmail": "ksed.go@gmail.com",
+  "agencyAddress": "๗๒/๑ ถนนเกษตรสมบูรณ์ ตำบลกาฬสินธุ์ อำเภอเมืองกาฬสินธุ์ จังหวัดกาฬสินธุ์ ๔๖๐๐๐",
+  "agencyWebsite": "http://www.ksed.go.th",
+  "contacts": [
+    {
+      "name": "นางอรัญญา อินอ่อน",
+      "position": "ศึกษาธิการจังหวัดกาฬสินธุ์",
+      "phone": null,
+      "email": null,
+      "role": "ผู้ลงนามร่างประกาศ",
+      "source": { "file": "69119525495/x/draft_01122569/annoudoc_2000201142_69119525495.pdf", "page": "1-2" }
+    }
+  ],
+  "notes": "…"
+}
+```
+
+| Field | Type | Rules |
+| --- | --- | --- |
+| `agency` | string or null | Agency name as printed for this contact block. |
+| `agencyPhone` | string or null | Agency phone as printed. Do not reformat. |
+| `agencyEmail` | string or null | Agency email as printed. A website is not an email. |
+| `agencyAddress` | string or null | Address as printed, including a note when the document gives only a delivery place. |
+| `agencyWebsite` | string or null | Website as printed. |
+| `contacts` | array | People, and office desks with no personal name, taken only from the bid documents. |
+| `contacts[].name` | string or null | `null` when the line is a desk with no person. |
+| `contacts[].position` | string or null | Job title as printed. |
+| `contacts[].phone` | string or null | Phone as printed. |
+| `contacts[].email` | string or null | Email as printed. |
+| `contacts[].role` | string or null | Why the document names them (signer, web publisher, TOR committee, and so on). |
+| `contacts[].source` | object | `{ "file", "page", "note" }`. Omit `note` when the extract has none. `page` may be a number or a range string such as `"1-2"`. |
+| `notes` | string or null | What the documents did and did not contain. |
+
+The page shows this block read-only. It is not written to `localStorage` and is not overlaid from the CRM store.
+
+### `contactChannels` (display only)
+
+Not a field in `projects.json`. The page computes it at render time from `govContact`. No extra data is stored.
+
+Show a block titled `ช่องทางการติดต่อ` when no `contacts` entry has a non-null `name` together with a non-null `phone` or `email`. Build that block only from these values:
+
+| Row | Source | Empty |
+| --- | --- | --- |
+| โทรศัพท์ | `agencyPhone`, as a `tel:` link. The visible text stays as printed. | ไม่พบในเอกสาร |
+| อีเมล | `agencyEmail`, as a `mailto:` link. | ไม่พบในเอกสาร |
+| ที่อยู่ | `agencyAddress` | ไม่พบในเอกสาร |
+| เว็บไซต์ | `agencyWebsite` | ไม่พบในเอกสาร |
+| การสอบถาม | The fixed text `สอบถามผ่านระบบ e-GP (ตามประกาศ)` only when `notes` say inquiries go through the e-GP website. | ไม่พบในเอกสาร |
+
+A download mention of `www.gprocurement.go.th` is not an inquiry channel. The inquiry row is shown only when `notes` contain `สอบถาม` followed by `e-GP` or `www.gprocurement.go.th` (the notes for `69119280863`, `69119413089`, and `69119525495`). The notes for `69119383231` and `69119204100` mention that site only as a place to download documents, so their inquiry row stays ไม่พบในเอกสาร.
+
+If `agencyWebsite` contains `@`, show the string as printed text with the label `ตามที่พิมพ์ในประกาศ` and do not use `mailto:`. Nakhon Phanom prints `Store@npu.ac.th` as a website. An `http://` or `https://` value may be a link to that exact string. Do not add a scheme to a `www.` value.
+
+The person list still renders. A null phone or email on a person is ไม่พบในเอกสาร. `contactChannels` is what keeps that case from being only nulls.
 
 ---
 
@@ -236,7 +304,7 @@ Stage only useful bid PDFs and spreadsheets. Skip zip wrappers, byte-identical d
 1. Search e-GP (Isan, all methods, no budget floor; buy+install and repair/clean).
 2. Key = `egpProjectNumber` (11 digits). If present, do not assign a new `runCode` or `id`.
 3. New: extract, match, append, assign the next `APB-NNN`, commit `projects.json` and new files.
-4. Existing: update source-of-truth fields (TOR, dates, docs, `skuMatches`). **Never reset** `stage`, `owner`, staff `state`, `next`, or lost-competitor fields.
+4. Existing: update source-of-truth fields (TOR, dates, docs, `skuMatches`, `govContact`). When a TOR or announcement changes, refresh `govContact` from those documents. **Never reset** `stage`, `owner`, staff `state`, `next`, staff `notes` / `risk`, or lost-competitor fields. `null` inside `govContact` means the documents had no value; contacts must come only from the bid documents.
 5. If a draft later gets a bid date, fill `deadline`, set `bidSubmission.isDraft` to `false`, and move `state` from `verify` to `active` only if staff have not already set `state`.
 6. Skip the commit when nothing changed.
 
@@ -259,6 +327,7 @@ Stage only useful bid PDFs and spreadsheets. Skip zip wrappers, byte-identical d
 - List/detail already read `title`, `agency`, `province`, `budget`, `deadline`, `announce`, `qty`, `tenderNo`, `state`, `stage`, `owner`, `equipmentGroups`, `docs`, `folder`, `specs`.
 - Show `egpProjectNumber`, `referencePrice` next to `budget`, `jobCategory`, and a draft badge when `bidSubmission.isDraft` or `deadline` is null.
 - If `skuMatches` is present, render it above the live matcher.
+- Render `govContact` read-only (agency, phone, email, address, website, then each person with position, role, phone, email, and source file/page). `null` is shown as ไม่พบในเอกสาร. Do not overlay `govContact` from `localStorage`. Compute `contactChannels` at render time when no named person has a phone or email. Do not store it.
 - Import JSON, if kept, must merge by `egpProjectNumber` and must not remain the official publish path.
 - `products.json` stays a public sheet snapshot (approved 4A: prices stay public).
 
