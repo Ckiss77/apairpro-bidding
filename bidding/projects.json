@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T19:50:07+07:00",
+  "updatedAt": "2026-12-02T11:05:00+07:00",
   "projects": [
     {
       "id": "AP-REAL-03",
@@ -3149,6 +3149,1176 @@
       "notes": null,
       "sources": null,
       "lastUpdated": "2026-12-01T17:23:11+07:00"
+    },
+    {
+      "id": "EGP-69119472567",
+      "runCode": "APB-008",
+      "egpProjectNumber": "69119472567",
+      "title": "ประกวดราคาซื้อเครื่องปรับอากาศ แบบแยกส่วน แบบติดผนัง (ระบบ Inverter) ขนาด 24,000 บีทียู ตำบลยางตลาด อำเภอยางตลาด จังหวัดกาฬสินธุ์ จำนวน 16 เครื่อง",
+      "agency": "ศูนย์วิจัยและพัฒนาการเกษตรกาฬสินธุ์ กรมวิชาการเกษตร",
+      "province": "กาฬสินธุ์",
+      "jobCategory": "buy-install",
+      "procurementMethod": "e-bidding",
+      "announce": "2026-12-01",
+      "announceMeta": {
+        "documentDate": "1 ธันวาคม 2569",
+        "publishedOnWeb": "1 ธันวาคม 2569",
+        "documentNumber": "เอกสารประกวดราคาอิเล็กทรอนิกส์เลขที่ ๑/๒๕๗๐ ลงวันที่ ๑ ธันวาคม พ.ศ. ๒๕๖๙",
+        "sources": [
+          {
+            "file": "69119472567/annoudoc_0700900088_69119472567.pdf",
+            "page": "1-2"
+          }
+        ]
+      },
+      "deadline": "2026-12-11T12:00:00",
+      "bidSubmission": {
+        "date": "2026-12-11",
+        "time": "09:00-12:00",
+        "place": "ระบบจัดซื้อจัดจ้างภาครัฐด้วยอิเล็กทรอนิกส์ (e-GP) ตามเวลาของระบบ",
+        "isDraft": false,
+        "sources": [
+          {
+            "file": "69119472567/annoudoc_0700900088_69119472567.pdf",
+            "page": 1
+          },
+          {
+            "file": "69119472567/doc_0700900088_69119472567.pdf",
+            "page": "ข้อ ๔.๖"
+          }
+        ]
+      },
+      "qty": "16 เครื่อง",
+      "budget": 606400.0,
+      "budgetMeta": {
+        "amount": 606400.0,
+        "currency": "THB",
+        "source": {
+          "file": "69119472567/pB0.pdf",
+          "page": 1,
+          "note": "ข้อ ๓ วงเงินงบประมาณที่ได้รับจัดสรร 606,400 บาท (ตรวจกับภาพหน้า)"
+        }
+      },
+      "referencePrice": 606400.0,
+      "referencePriceMeta": {
+        "amount": 606400.0,
+        "currency": "THB",
+        "date": "23 พฤศจิกายน 2569",
+        "source_of_price": "บัญชีราคามาตรฐานครุภัณฑ์ กองมาตรฐานงบประมาณ สำนักงบประมาณ ณ เดือนธันวาคม 2568",
+        "source": {
+          "file": "69119472567/pB0.pdf",
+          "page": 1
+        }
+      },
+      "documentPrice": {
+        "amount": null,
+        "currency": "THB",
+        "status": "not found",
+        "note": "ประกาศ/เอกสารประกวดราคาไม่ระบุค่าซื้อเอกสาร (ดาวน์โหลดได้ที่ e-GP และ http://oard3.doa.go.th/kalasin/)",
+        "source": {
+          "file": "69119472567/annoudoc_0700900088_69119472567.pdf",
+          "page": 1
+        }
+      },
+      "tenderNo": "เอกสารประกวดราคาอิเล็กทรอนิกส์เลขที่ ๑/๒๕๗๐ ลงวันที่ ๑ ธันวาคม พ.ศ. ๒๕๖๙",
+      "contact": null,
+      "govContact": {
+        "agency": "ศูนย์วิจัยและพัฒนาการเกษตรกาฬสินธุ์ กรมวิชาการเกษตร",
+        "agencyPhone": "0-4389-1338",
+        "agencyEmail": null,
+        "agencyAddress": "ตำบลยางตลาด อำเภอยางตลาด จังหวัดกาฬสินธุ์ (ตามสถานที่ส่งมอบในเอกสาร; เอกสารไม่ระบุเลขที่ ถนน หรือรหัสไปรษณีย์)",
+        "agencyWebsite": "http://oard3.doa.go.th/kalasin/",
+        "contacts": [
+          {
+            "name": "นางสาวพรทิพย์ แพงจันทร์",
+            "position": "ผู้อำนวยการศูนย์วิจัยและพัฒนาการเกษตรกาฬสินธุ์ ปฏิบัติราชการแทนอธิบดีกรมวิชาการเกษตร",
+            "phone": null,
+            "email": null,
+            "role": "ผู้ลงนามประกาศ",
+            "source": {
+              "file": "69119472567/annoudoc_0700900088_69119472567.pdf",
+              "page": 1
+            }
+          },
+          {
+            "name": "นายกิติพัฒน์ คล่องดี",
+            "position": "นักจัดการงานทั่วไปชำนาญการ",
+            "phone": null,
+            "email": null,
+            "role": "ผู้รับรองสำเนา/ผู้ประกาศขึ้นเว็บ; กรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69119472567/annoudoc_0700900088_69119472567.pdf",
+              "page": "1-2"
+            }
+          },
+          {
+            "name": "นางสุพัตรา ชาวกงจักร์",
+            "position": "นักวิชาการเกษตรชำนาญการพิเศษ",
+            "phone": null,
+            "email": null,
+            "role": "ประธานกรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69119472567/pB0.pdf",
+              "page": 1,
+              "note": "ข้อ ๖.๑ (ตรวจกับภาพ)"
+            }
+          },
+          {
+            "name": "นายจิรศักดิ์ ตะธุง",
+            "position": "เจ้าพนักงานการเกษตร",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69119472567/pB0.pdf",
+              "page": 1,
+              "note": "ข้อ ๖.๓"
+            }
+          },
+          {
+            "name": "นายวสันต์ วรรณจักร์",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "ประธานกรรมการกำหนดคุณลักษณะเฉพาะ (TOR)",
+            "source": {
+              "file": "69119472567/Attach_TOR_1.pdf",
+              "page": 1,
+              "note": "ลงนามท้าย TOR; ตำแหน่งไม่ระบุ"
+            }
+          },
+          {
+            "name": "นางสาววัชรี อุบลครุฑ",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "กรรมการ (TOR)",
+            "source": {
+              "file": "69119472567/Attach_TOR_1.pdf",
+              "page": 1
+            }
+          },
+          {
+            "name": "นายอนันต์ ธรรมวัย",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "กรรมการ (TOR)",
+            "source": {
+              "file": "69119472567/Attach_TOR_1.pdf",
+              "page": 1
+            }
+          },
+          {
+            "name": "นางสาวอัมภาพร ภูคัตสะมาตย์",
+            "position": "เจ้าหน้าที่",
+            "phone": null,
+            "email": null,
+            "role": "เจ้าหน้าที่ (TOR)",
+            "source": {
+              "file": "69119472567/Attach_TOR_1.pdf",
+              "page": 1,
+              "note": "ชื่ออ่านจากภาพ ลายเซ็นทับบางส่วน"
+            }
+          }
+        ],
+        "notes": "เบอร์ 0-4389-1338 มาจากหน้ารายละเอียดโครงการบน e-GP (เจ้าของงานส่งต่อให้) ไม่ปรากฏในไฟล์เอกสารที่ดาวน์โหลด; ในเอกสารทั้ง 16 ไฟล์ไม่พบเบอร์โทร อีเมล หรือที่อยู่เลขที่ของหน่วยงาน (อีเมล = ไม่พบในเอกสาร)"
+      },
+      "state": "active",
+      "stage": "new",
+      "owner": "unassigned",
+      "standard": "มอก. และฉลากประหยัดไฟฟ้าเบอร์ 5 สำหรับเครื่องที่มีความสามารถทำความเย็นไม่เกิน 40,000 BTU; ประกอบสำเร็จทั้งชุด (หน่วยส่งความเย็นและหน่วยระบายความร้อนจากโรงงานเดียวกัน); ขนาดอื่นควรพิจารณา SEER สูง; TOR ไม่กำหนดค่า SEER ขั้นต่ำเป็นตัวเลข",
+      "equipmentGroups": [
+        {
+          "id": "item-1",
+          "itemNo": 1,
+          "label": "กลุ่ม 1 · ติดผนัง Inverter 24,000 BTU",
+          "formFactor": "wall",
+          "mode": "inverter",
+          "inverterRequired": true,
+          "minBtu": 24000,
+          "btuNote": "ขนาดที่กำหนดเป็นขนาดไม่ต่ำกว่า 24,000 บีทียู (TOR ข้อ ๑.๑)",
+          "minSeer": null,
+          "seerOrEnergyLabel": "ไม่กำหนดค่า SEER เป็นตัวเลข; ต้องมี มอก. และฉลากประหยัดไฟเบอร์ 5 (เครื่องไม่เกิน 40,000 BTU); ขนาดอื่นๆ ควรพิจารณา SEER สูง",
+          "minAirflowCfm": null,
+          "quantity": 16,
+          "description": "เครื่องปรับอากาศแบบแยกส่วน แบบติดผนัง (ระบบ Inverter) ขนาด 24,000 บีทียู 16 เครื่อง ราคารวมค่าติดตั้ง",
+          "typeNote": "TOR และประกาศตรงกัน: ติดผนัง Inverter 24,000 BTU × 16 เครื่อง / ติดตั้ง 16 จุด",
+          "refrigerant": null,
+          "voltagePhase": null,
+          "certifications": [
+            "มอก. (เครื่อง ≤ 40,000 BTU)",
+            "ฉลากประหยัดไฟฟ้าเบอร์ 5",
+            "ประกอบสำเร็จทั้งชุดจากโรงงานเดียวกัน"
+          ],
+          "warranty": {
+            "parts_years": 1,
+            "compressor_years": 5,
+            "repair_within_days": 15,
+            "note": "TOR: คอมเพรสเซอร์ ≥ 5 ปี รายการอื่น ≥ 1 ปี; ความชำรุดบกพร่องหลังติดตั้ง ≥ 1 ปี (เอกสารประกวดราคาข้อ ๙: ซ่อมภายใน ๑๕ วัน)"
+          },
+          "installation": "ติดตั้ง 16 จุดตามที่ผู้ซื้อกำหนด; เบรกเกอร์ควบคุมกระแสไฟฟ้า 20A 1 ชุด/เครื่อง; สายไฟเบอร์ #4 (ตามที่อ่านจากภาพ: '#๔'); ท่อทองแดงไปกลับหุ้มฉนวนยาว 4 เมตร; สายไฟยาวไม่เกิน 15 เมตร; คอยล์ร้อน-คอยล์เย็นเป็นทองแดงเท่านั้น; มอเตอร์บานสวิงซ้าย-ขวา; มีความหน่วงเวลาการทำงานของคอมเพรสเซอร์; รื้อถอนเครื่องเก่าพร้อมเก็บน้ำยาที่เก็บได้ และขนย้ายเก็บยังจุดที่ผู้ซื้อกำหนด",
+          "pipeLength": "ท่อทองแดงไปกลับหุ้มฉนวนยาว 4 เมตร; สายไฟยาวไม่เกิน 15 เมตร",
+          "unitReferencePrice": {
+            "amount": null,
+            "lineTotal": 606400.0,
+            "calculatedIfEqualSplit": 37900.0,
+            "currency": "THB",
+            "status": "not found as a line-item unit price",
+            "note": "ราคากลาง 606,400 บาท เป็น 1 รายการรวม 16 เครื่อง รวมค่าติดตั้ง (TOR ข้อ ๒); 606,400÷16 = 37,900 เป็นค่าคำนวณ ไม่ใช่ตัวเลขในเอกสาร",
+            "source": {
+              "file": "69119472567/pB0.pdf",
+              "page": 1
+            }
+          },
+          "sources": [
+            {
+              "file": "69119472567/Attach_TOR_1.pdf",
+              "page": 1,
+              "note": "ภาพหน้า Attach_TOR_1.pdf (สแกน) ตรวจตัวเลขกับภาพแล้ว; OCR อ่าน ๒๔,๐๐๐/๑๖ ผิดเป็น ๒๕,๐๐๐/๑๐ จึงใช้ค่าจากภาพ"
+            },
+            {
+              "file": "69119472567/pB0.pdf",
+              "page": 1
+            },
+            {
+              "file": "69119472567/annoudoc_0700900088_69119472567.pdf",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "systemItems": [],
+      "skuRequirements": {
+        "standards": [
+          "มอก. (เครื่อง ≤ 40,000 BTU)"
+        ],
+        "energyLabelStars": 5,
+        "energyLabelVersion": null,
+        "factoryCertificates": [],
+        "factoryCountry": null
+      },
+      "skuMatches": {
+        "generatedAt": "2026-12-02T11:05:00+07:00",
+        "method": "catalog-verified",
+        "skuSource": {
+          "spreadsheetId": "1BWrus5mF_pNvhwGNyILzdvEL1q1oHba96hsiqm5oxso",
+          "tab": "Products",
+          "gid": "2112783391"
+        },
+        "rankingCriteria": "ผ่าน TOR ครบก่อน (ติดผนัง, Inverter, BTU จริงจากแคตตาล็อก ≥ 24,000, ฉลากเบอร์ 5, มอก.) โดยต้องยืนยันจากแคตตาล็อกที่เปิดอ่านแล้ว — แล้วจัดอันดับด้วยราคาในชีทจากน้อยไปมาก (ราคาเท่ากันเรียง SEER สูงกว่าก่อน); กรองกลุ่ม 'แอร์' (trim) ตัดหมวดงานโปรเจค; ชีทดาวน์โหลดสดจาก Google Drive 2 ธ.ค. 2569",
+        "groups": [
+          {
+            "itemNo": 1,
+            "equipmentGroupId": "item-1",
+            "requirementSummary": "ติดผนัง Inverter ≥ 24,000 BTU × 16 เครื่อง, ฉลากเบอร์ 5, มอก., คอมเพรสเซอร์รับประกัน ≥ 5 ปี; ราคากลางรวม 606,400 (คำนวณ 37,900/เครื่อง รวมติดตั้ง)",
+            "fullyCompliantCount": 6,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2738",
+                "name": "FW24QHA4DI-1 / F24QHA4DI-1 25900 BTU",
+                "brand": "Aufit by Aux",
+                "sheetBtu": "24000",
+                "sheetSeer": "18.56",
+                "sheetPrice": 13500.0,
+                "cat1": "https://drive.google.com/file/d/1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "แคตตาล็อก AUFIT NeoCool QH-Series (ไฟล์ local: cat/APID-2738_aufit.pdf, 2 หน้า)",
+                  "driveId": "1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p",
+                  "url": "https://drive.google.com/file/d/1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p/view?usp=drive_link",
+                  "pagesUsed": "หน้า 1 (DC INVERTER, R32, เบอร์ 5, 4D AIRFLOW, ประกัน 10 ปีคอมเพรสเซอร์/3 ปีทั้งเครื่อง), หน้า 2 (COPPER COIL 100%, ตาราง Specifications รุ่น FW24QHA4DI-1, ตรา มอก.)"
+                },
+                "verifiedSpecs": {
+                  "type": "แยกส่วน ติดผนัง (Wall)",
+                  "btu": 25900,
+                  "seer": 18.56,
+                  "energy_label": "ฉลากประหยัดไฟเบอร์ 5 (EGAT No.5 พร้อม 1 ดาว)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "1Ph 220-240V 50Hz",
+                  "warranty": "ตัวเครื่อง 3 ปี คอมเพรสเซอร์ 10 ปี (ตามแคตตาล็อก)",
+                  "standards_logo": "มอก. 2134-2565 / 1529-2561 (ตัวอักษรเล็กท้ายแคตตาล็อก), MIT"
+                },
+                "checklist": [
+                  {
+                    "requirement": "ประเภท: แยกส่วน แบบติดผนัง",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกหน้า 1-2 เป็นรุ่นติดผนัง QH-Series"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "หน้า 1 ตรา DC INVERTER"
+                  },
+                  {
+                    "requirement": "ขนาด ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตาราง: 25,900 BTU/hr (7,100 W)"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5 (เครื่อง ≤ 40,000 BTU)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แถว Standard EGAT No.5 Label Ranking พร้อมดาว"
+                  },
+                  {
+                    "requirement": "SEER (TOR ไม่กำหนดค่าตัวเลข)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 18.56"
+                  },
+                  {
+                    "requirement": "มอก.",
+                    "result": "ผ่าน (ตราท้ายแคตตาล็อก)",
+                    "ok": true,
+                    "evidence": "ตรา มอก. 2134 / 1529 ท้ายแคตตาล็อก; ใบรับรองรายรุ่นต้องแนบเอง"
+                  },
+                  {
+                    "requirement": "คอมเพรสเซอร์รับประกัน ≥ 5 ปี; อื่น ๆ ≥ 1 ปี",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "คอมเพรสเซอร์ 10 ปี, ตัวเครื่อง 3 ปี"
+                  },
+                  {
+                    "requirement": "คอยล์ร้อน/คอยล์เย็นเป็นทองแดง",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "หน้า 2: COPPER COIL 100%"
+                  },
+                  {
+                    "requirement": "มอเตอร์บานสวิงซ้าย-ขวา",
+                    "result": "ผ่านโดยนัย",
+                    "ok": true,
+                    "evidence": "หน้า 1: 4D AIRFLOW ระบบกระจายลม 4 ทิศทางอัตโนมัติ ขึ้น-ลง ซ้าย-ขวา"
+                  },
+                  {
+                    "requirement": "ความหน่วงเวลาการทำงานของคอมเพรสเซอร์",
+                    "result": "ไม่ระบุในแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "ต้องยืนยันกับผู้ผลิตก่อนยื่น"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 13500.0,
+                  "referencePricePerUnitUsed": 37900.0,
+                  "referenceLineTotalUsed": 606400.0,
+                  "sheetLineTotal": 216000.0,
+                  "marginPerUnit": 24400.0,
+                  "marginTotal": 390400.0,
+                  "note": "ราคากลาง 606,400 เป็นยอดรวม 16 เครื่อง (ไม่มีราคาต่อหน่วยในเอกสาร; 606,400÷16 = 37,900 เป็นค่าคำนวณ) และ TOR ระบุว่าราคากลางรวมค่าติดตั้ง + รื้อถอนเครื่องเก่า + เบรกเกอร์/สายไฟ/ท่อทองแดง 4 ม. ขณะที่ราคาชีทอาจเป็นราคาตัวเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "reason": null
+              },
+              {
+                "rank": 2,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-110",
+                "name": "MSNE-25CRFN8 24566 BTU",
+                "brand": "Midea",
+                "sheetBtu": "24000",
+                "sheetSeer": null,
+                "sheetPrice": 13500.0,
+                "cat1": "https://drive.google.com/file/d/1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "แคตตาล็อก Midea NUMEN Series (ไฟล์ local: cat/APID-110_midea.pdf)",
+                  "driveId": "1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp",
+                  "url": "https://drive.google.com/file/d/1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp/view?usp=drive_link",
+                  "pagesUsed": "หน้า 'ข้อมูลเฉพาะ' (ตารางรุ่น MSNE-10/13/19/25CRFN8, ข้อความ text ในไฟล์)"
+                },
+                "verifiedSpecs": {
+                  "type": "แยกส่วน ติดผนัง (indoor 1055x231x330 mm)",
+                  "btu": 24566,
+                  "seer": 18.39,
+                  "energy_label": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R32 (0.83 kg)",
+                  "voltage": "220-240V 1Ph 50/60Hz",
+                  "compressor": "TWIN ROTARY",
+                  "standards_logo": "มอก. 2134-2553 / 2134-2565 ระบุในแถว EER"
+                },
+                "checklist": [
+                  {
+                    "requirement": "ประเภท: แยกส่วน ติดผนัง",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ขนาดเครื่องใน 1055x231x330 และเป็นแคตตาล็อกชุด NUMEN (ติดผนัง)"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ MIDEA INVERTER และช่วงกำลัง 7,915~25,201 BTU/hr"
+                  },
+                  {
+                    "requirement": "ขนาด ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "24,566 BTU/hr"
+                  },
+                  {
+                    "requirement": "ฉลากเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Energy Level = 5"
+                  },
+                  {
+                    "requirement": "SEER (TOR ไม่กำหนดค่าตัวเลข)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 18.39"
+                  },
+                  {
+                    "requirement": "มอก.",
+                    "result": "ผ่าน (ระบุในแคตตาล็อก)",
+                    "ok": true,
+                    "evidence": "มอก.2134-2553 / 2134-2565"
+                  },
+                  {
+                    "requirement": "รับประกันคอมเพรสเซอร์ ≥ 5 ปี",
+                    "result": "ยังไม่ได้ยืนยัน",
+                    "ok": null,
+                    "evidence": "ไม่ได้อ่านหน้าการรับประกันของแคตตาล็อกนี้"
+                  },
+                  {
+                    "requirement": "คอยล์ร้อน/เย็นทองแดง",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตารางสเปก: Copper Pipe + GoldenFin (คอยล์เย็น) / Copper Pipe (คอยล์ร้อน)"
+                  },
+                  {
+                    "requirement": "มอเตอร์บานสวิง / คอมเพรสเซอร์หน่วงเวลา",
+                    "result": "ยังไม่ได้ยืนยัน",
+                    "ok": null,
+                    "evidence": "ไม่ได้อ่านหน้าฟีเจอร์ของแคตตาล็อกนี้"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 13500.0,
+                  "referencePricePerUnitUsed": 37900.0,
+                  "referenceLineTotalUsed": 606400.0,
+                  "sheetLineTotal": 216000.0,
+                  "marginPerUnit": 24400.0,
+                  "marginTotal": 390400.0,
+                  "note": "ราคากลาง 606,400 เป็นยอดรวม 16 เครื่อง (ไม่มีราคาต่อหน่วยในเอกสาร; 606,400÷16 = 37,900 เป็นค่าคำนวณ) และ TOR ระบุว่าราคากลางรวมค่าติดตั้ง + รื้อถอนเครื่องเก่า + เบรกเกอร์/สายไฟ/ท่อทองแดง 4 ม. ขณะที่ราคาชีทอาจเป็นราคาตัวเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "reason": null
+              },
+              {
+                "rank": 3,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-663",
+                "name": "MSCE-25CRFN8 24000 BTU",
+                "brand": "Midea",
+                "sheetBtu": "24000",
+                "sheetSeer": null,
+                "sheetPrice": 14200.0,
+                "cat1": "https://drive.google.com/file/d/11lba8tK7iYgPgkb4WgWdVgJR3fBo2Cgl/view?usp=drive_link",
+                "cat2": "https://drive.google.com/file/d/1dGlGwhPeIIffI7ajjuuPrz9_ey9iMxHH/view?usp=drive_link",
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "แคตตาล็อก Midea Celest Inverter (ไฟล์ local: cat/APID-663_midea_a.pdf)",
+                  "driveId": "11lba8tK7iYgPgkb4WgWdVgJR3fBo2Cgl",
+                  "url": "https://drive.google.com/file/d/11lba8tK7iYgPgkb4WgWdVgJR3fBo2Cgl/view?usp=drive_link",
+                  "pagesUsed": "หน้า 1 (CELEST INVERTER), หน้า 'ข้อมูลเฉพาะ' (หน้า 4)"
+                },
+                "verifiedSpecs": {
+                  "type": "แยกส่วน ติดผนัง (Celest, indoor 1055x231x330 mm)",
+                  "btu": 24000,
+                  "seer": 18.36,
+                  "energy_label": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "voltage": "220-240V 1Ph 50/60Hz",
+                  "refrigerant": "ไม่ได้อ่านจากหน้านี้",
+                  "note": "BTU 24,000 พอดี (TOR 'ไม่ต่ำกว่า 24,000' ผ่านแบบไม่มีส่วนเผื่อ)"
+                },
+                "checklist": [
+                  {
+                    "requirement": "ประเภท: แยกส่วน ติดผนัง",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อก Celest Inverter; ขนาดเครื่องใน 1055x231x330 mm"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ปกแคตตาล็อก CELEST INVERTER"
+                  },
+                  {
+                    "requirement": "ขนาด ≥ 24,000 BTU",
+                    "result": "ผ่าน (พอดี)",
+                    "ok": true,
+                    "evidence": "24,000 BTU/hr"
+                  },
+                  {
+                    "requirement": "ฉลากเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Energy Level = 5"
+                  },
+                  {
+                    "requirement": "SEER (TOR ไม่กำหนดค่าตัวเลข)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 18.36"
+                  },
+                  {
+                    "requirement": "มอก.",
+                    "result": "ไม่เห็นในหน้าสเปก",
+                    "ok": null,
+                    "evidence": "ต้องแนบใบรับรอง มอก. รายรุ่นแยก"
+                  },
+                  {
+                    "requirement": "รับประกันคอมเพรสเซอร์ ≥ 5 ปี",
+                    "result": "ยังไม่ได้ยืนยัน",
+                    "ok": null,
+                    "evidence": "ไม่ได้อ่านหน้าการรับประกัน (ตรามุมหน้า 4 มีตัวเลข 10/5/5 แต่ไม่ได้ยืนยันความหมาย)"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 14200.0,
+                  "referencePricePerUnitUsed": 37900.0,
+                  "referenceLineTotalUsed": 606400.0,
+                  "sheetLineTotal": 227200.0,
+                  "marginPerUnit": 23700.0,
+                  "marginTotal": 379200.0,
+                  "note": "ราคากลาง 606,400 เป็นยอดรวม 16 เครื่อง (ไม่มีราคาต่อหน่วยในเอกสาร; 606,400÷16 = 37,900 เป็นค่าคำนวณ) และ TOR ระบุว่าราคากลางรวมค่าติดตั้ง + รื้อถอนเครื่องเก่า + เบรกเกอร์/สายไฟ/ท่อทองแดง 4 ม. ขณะที่ราคาชีทอาจเป็นราคาตัวเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "reason": null
+              }
+            ],
+            "otherCompliant": [
+              {
+                "apid": "APID-673",
+                "name": "AUX ASW-24/DIM-1S 24600 BTU (ME-Series)",
+                "sheetPrice": 15300.0,
+                "reason": "ผ่านจากแคตตาล็อก AUX ME-Series (ติดผนัง, inverter, 24,600 BTU, SEER 18.63, เบอร์ 5, R32, ท่อทองแดง, ตัวเครื่อง 5 ปี/คอมเพรสเซอร์ 10 ปี, ตรา มอก.2134-2553/1155-2557) แต่ราคาสูงกว่าอันดับ 1-3",
+                "compliant": true,
+                "verified": true
+              },
+              {
+                "apid": "APID-129",
+                "name": "Mitsubishi Heavy Duty SRK24YYM-W1 24225 BTU (Haru Standard Inverter)",
+                "sheetPrice": 31600.0,
+                "reason": "ผ่านจากแคตตาล็อก Haru Standard Inverter (24,225 BTU, SEER 19.91, เบอร์ 5 ★, คอยล์ทองแดง 100%) ราคาสูงกว่า",
+                "compliant": true,
+                "verified": true
+              },
+              {
+                "apid": "APID-655",
+                "name": "Mitsubishi Heavy Duty SRK24YYS-W1 24215 BTU (Yuki Deluxe Inverter)",
+                "sheetPrice": 34700.0,
+                "reason": "ผ่านจากแคตตาล็อก Yuki Deluxe Inverter (24,215 BTU, SEER 22.66, เบอร์ 5 ★★★, คอยล์ทองแดง 100%) ราคาสูงกว่า",
+                "compliant": true,
+                "verified": true
+              }
+            ],
+            "nearMisses": [
+              {
+                "apid": "APID-1240",
+                "name": "TCL T-PRO WD25 24230 BTU",
+                "sheetPrice": 14500.0,
+                "reason": "แคตตาล็อกให้ 24,230 BTU, SEER 18.87, เบอร์ 5 แต่ไม่ระบุคำว่า Inverter ชัดเจน และไม่เห็นตรา มอก. จึงยังไม่ยืนยัน",
+                "compliant": false,
+                "verified": false
+              },
+              {
+                "apid": "APID-149",
+                "name": "TCL T-PROS25 24010 BTU",
+                "sheetPrice": 17500.0,
+                "reason": "แคตตาล็อก 24,010 BTU, SEER 22.52, เบอร์ 5 ★★★ แต่ไม่ระบุ Inverter/มอก. ตรงตัว",
+                "compliant": false,
+                "verified": false
+              },
+              {
+                "apid": "APID-2586",
+                "name": "TCL T-VOXIN25S 24225 BTU",
+                "sheetPrice": 19700.0,
+                "reason": "แคตตาล็อก 24,225 BTU, SEER 22.01 แต่ไม่ระบุ Inverter/มอก. ตรงตัว",
+                "compliant": false,
+                "verified": false
+              },
+              {
+                "apid": "APID-52",
+                "name": "AUX ASW-24/DIMA-3S 23900 BTU",
+                "sheetPrice": 15500.0,
+                "reason": "ชีทระบุ 23,900 BTU ต่ำกว่า 24,000 ซึ่ง TOR ใช้ 'ไม่ต่ำกว่า' จึงไม่ผ่าน (ไม่ได้เปิดแคตตาล็อก: ลิงก์เป็นโฟลเดอร์)",
+                "compliant": false,
+                "verified": false
+              },
+              {
+                "apid": "APID-704 / 700 / 91 / 659 / 2628",
+                "name": "รุ่น 24,000 BTU ที่ BTU จริง 22,860–23,500 (ดูเหตุผล)",
+                "sheetPrice": 13000.0,
+                "reason": "ชีทระบุ BTU จริง 22,860–23,500 ต่ำกว่า 24,000 (ราคา 13,000–14,000; รุ่น AS24TRCE2T / AS24TRKD2T / KC24 / AS24TRLB2T / AS24X6HBA)",
+                "compliant": false,
+                "verified": false
+              },
+              {
+                "apid": "APID-114",
+                "name": "Midea MSAG 24 CRN8 25000 BTU",
+                "sheetPrice": 17000.0,
+                "reason": "แคตตาล็อก Midea Tornado Easy ระบุ FIXED SPEED = ไม่ใช่ Inverter → ไม่ผ่าน",
+                "compliant": false,
+                "verified": false
+              },
+              {
+                "apid": "APID-132",
+                "name": "Saijo Denki PM2.5 Killer-25 25498 BTU",
+                "sheetPrice": 16000.0,
+                "reason": "แคตตาล็อก PM2.5 Killer ไม่ระบุ Inverter (รุ่น 'TURBO' SEER 15.42 ลักษณะ fixed speed) → ไม่ผ่าน/ไม่ยืนยัน",
+                "compliant": false,
+                "verified": false
+              },
+              {
+                "apid": "APID-637",
+                "name": "Mitsubishi Heavy Duty SRK24CYV 25300 BTU",
+                "sheetPrice": 28700.0,
+                "reason": "ชีท SEER 13.56 บ่งชี้ fixed speed (ไม่ผ่านเกณฑ์ Inverter; แคตตาล็อก 42 MB ไม่ได้อ่านรายหน้า)",
+                "compliant": false,
+                "verified": false
+              }
+            ],
+            "closestNonCompliant": [],
+            "note": "ตรวจชีท 797 แถวกลุ่มแอร์ ติดผนังที่ BTU ≥ 24,000 มีหลายสิบรุ่น แต่ที่มีลิงก์แคตตาล็อกและเปิดอ่านยืนยันครบ 6 รุ่น (อันดับ 1–3 + 3 รุ่นที่แพงกว่า); รุ่นอื่นส่วนใหญ่ไม่มีลิงก์แคตตาล็อกหรือไม่มีค่า SEER/ไม่ยืนยันได้ จึงไม่นับ. ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว (TOR รวมติดตั้ง รื้อถอน เบรกเกอร์ ท่อทองแดง 4 ม. สายไฟ) ส่วนต่างจึงเป็นตัวบ่งชี้. ใบรับรอง มอก. รายรุ่น และการรับประกันคอมเพรสเซอร์ ≥ 5 ปี ควรยืนยันกับผู้ผลิตก่อนยื่น"
+          }
+        ]
+      },
+      "docs": [
+        "annoudoc_0700900088_69119472567.pdf",
+        "doc_0700900088_69119472567.pdf",
+        "Attach_TOR_1.pdf",
+        "pB0.pdf",
+        "Advance Payment Bond.pdf",
+        "Bid Bond.pdf",
+        "Document Part1.pdf",
+        "Document Part2.pdf",
+        "Performance Bond.pdf",
+        "action_plan.xlsx",
+        "bidding noltice.pdf",
+        "contract_01.pdf",
+        "definition_1.pdf",
+        "definition_2.pdf",
+        "performance.pdf",
+        "quotation.pdf"
+      ],
+      "folder": "files/69119472567/",
+      "source": "e-GP 69119472567",
+      "specs": {
+        "ประเภทแอร์": "แยกส่วน แบบติดผนัง (ระบบ Inverter) ×16",
+        "BTU": "24,000×16 (ไม่ต่ำกว่า)",
+        "สายไฟ": "สายไฟเบอร์ #4 ยาวไม่เกิน 15 เมตร (ตามภาพ TOR); เบรกเกอร์ 20A 1 ชุด/เครื่อง",
+        "ค่า SEER": "ไม่กำหนดตัวเลข (ต้องเบอร์ 5 + มอก.)",
+        "ระยะท่อน้ำยา": "ท่อทองแดงไปกลับหุ้มฉนวน ยาว 4 เมตร",
+        "ฉนวนหุ้มท่อน้ำยา": "ท่อทองแดงหุ้มฉนวน (ไม่ระบุความหนา)",
+        "ลูก circuit ควบคุมแอร์": "ไม่ระบุในเอกสาร",
+        "แรงลม": "ไม่ระบุในเอกสาร",
+        "Remote": "ไม่ระบุในเอกสาร",
+        "อุณหภูมิ": "ไม่ระบุในเอกสาร",
+        "การควบคุมอุณหภูมิ": "มีความหน่วงเวลาการทำงานของคอมเพรสเซอร์",
+        "บาน swing / Auto": "มอเตอร์บานสวิงซ้าย-ขวา",
+        "ระบบฟอกอากาศ": "ไม่ระบุในเอกสาร"
+      },
+      "qual": "ข้อ ๒.๗ เป็นนิติบุคคลผู้มีอาชีพขายพัสดุที่ประกวดราคา; ไม่พบข้อกำหนดผลงานเฉพาะของผู้ยื่น (ข้อ ๒.๑–๒.๑๒ ไม่มีข้อผลงาน); ข้อ ๒.๑๑ ลงทะเบียน e-GP ข้อมูลครบถ้วน; ข้อ ๒.๑๒ มูลค่าสุทธิของกิจการเป็นบวก (งบการเงิน ๑ ปีล่าสุด) — ถ้ายังไม่เคยรายงานงบให้ใช้ทุนจดทะเบียนชำระแล้ว; บุคคลธรรมดาใช้เงินฝาก/สินเชื่อ ¼ ของงบประมาณ; ข้อ ๒.๑๐ กิจการร่วมค้าต้องมีคุณสมบัติตามที่กำหนด",
+      "eval": "ใช้เกณฑ์ราคา พิจารณาจากราคารวม; แต้มต่อ: SMEs ราคาสูงกว่าไม่เกิน 10%, Made in Thailand ไม่เกิน 5%, นิติบุคคลไทยเทียบต่างชาติไม่เกิน 3% (ตามเอกสารฯ)",
+      "security": "หลักประกันสัญญา 5% ของราคาค่าสิ่งของ; ไม่พบข้อกำหนดวางหลักประกันซองในเอกสาร (มีแบบฟอร์ม Bid Bond แนบทั่วไป)",
+      "delivery": "ส่งมอบ ณ ศูนย์วิจัยและพัฒนาการเกษตรกาฬสินธุ์ ตำบลยางตลาด อำเภอยางตลาด จังหวัดกาฬสินธุ์ ภายใน 30 วันนับถัดจากวันลงนามในสัญญา",
+      "otherTerms": {
+        "priceValidityDays": 30,
+        "deliveryDaysAfterContract": 30,
+        "defectWarranty": "ไม่น้อยกว่า 1 ปี นับถัดจากวันที่ได้รับมอบ; ซ่อมภายใน 15 วันนับจากแจ้ง",
+        "compressorWarrantyYears": 5,
+        "penalty": "ร้อยละ 0.20 ของราคาสิ่งของที่ยังไม่ได้รับมอบต่อวัน",
+        "deliveryPlace": "ศูนย์วิจัยและพัฒนาการเกษตรกาฬสินธุ์ ต.ยางตลาด อ.ยางตลาด จ.กาฬสินธุ์",
+        "selection": "เกณฑ์ราคา (ราคารวม)",
+        "paymentTerms": "ดูแบบสัญญา ข้อ ๗ ค่าจ้างและการจ่ายเงิน (contract_01.pdf) — ไม่ได้สรุปในที่นี้",
+        "fundingYear": "งบประมาณ พ.ศ. 2570 (ลงนามสัญญาได้เมื่อได้รับอนุมัติเงินงบประมาณ)",
+        "catalogRequired": "ต้องส่งแคตตาล็อก/รายละเอียดคุณลักษณะเฉพาะพร้อมเสนอราคา (ข้อ ๔.๔) ต้นฉบับ ถ้าถูกขอ ภายใน 5 วัน",
+        "sources": [
+          {
+            "file": "69119472567/doc_0700900088_69119472567.pdf",
+            "page": "ข้อ ๒, ๔, ๖–๑๐"
+          },
+          {
+            "file": "69119472567/Attach_TOR_1.pdf",
+            "page": 1
+          }
+        ]
+      },
+      "next": null,
+      "risk": null,
+      "confidence": "สกัดจากเอกสาร e-GP ทั้ง 16 ไฟล์ (ไฟล์ข้อความอ่านตรง; TOR และ ราคากลาง เป็นภาพสแกน อ่านด้วย OCR แล้วตรวจตัวเลขกับภาพหน้าเอง) เมื่อ 2 ธ.ค. 2569; OCR อ่านขนาด/จำนวนใน TOR ผิดจึงใช้ค่าจากภาพ",
+      "notes": null,
+      "sources": [
+        {
+          "file": "69119472567/annoudoc_0700900088_69119472567.pdf",
+          "page": "1-2"
+        },
+        {
+          "file": "69119472567/doc_0700900088_69119472567.pdf",
+          "page": "ทั้งฉบับ (14 หน้า)"
+        },
+        {
+          "file": "69119472567/Attach_TOR_1.pdf",
+          "page": 1,
+          "note": "ภาพหน้า Attach_TOR_1.pdf (สแกน) ตรวจตัวเลขกับภาพแล้ว; OCR อ่าน ๒๔,๐๐๐/๑๖ ผิดเป็น ๒๕,๐๐๐/๑๐ จึงใช้ค่าจากภาพ"
+        },
+        {
+          "file": "69119472567/pB0.pdf",
+          "page": 1
+        }
+      ],
+      "lastUpdated": "2026-12-02T11:05:00+07:00"
+    },
+    {
+      "id": "EGP-69119408768",
+      "runCode": "APB-009",
+      "egpProjectNumber": "69119408768",
+      "title": "ประกวดราคาจ้างปรับปรุง/ซ่อมแซม งานติดตั้งเครื่องปรับอากาศ หอประชุม ดร.ศุภชัยศรีหล้า (ตามประกาศ: 'จ้างจ้างปรับปรุงซ่อมแซม')",
+      "agency": "โรงเรียนม่วงสามสิบอัมพวันวิทยา",
+      "province": "อุบลราชธานี",
+      "jobCategory": "repair-clean",
+      "jobTypeNote": "ไม่ใช่งานซื้อ-ติดตั้งแอร์ล้วน: เป็นงานจ้างปรับปรุง/ซ่อมแซมอาคาร (ปร.4/ปร.5/ปร.6 + Factor F; งานสถาปัตยกรรม + ไฟฟ้า-สื่อสาร + ปรับอากาศ) โดยมีเครื่องปรับอากาศแขวน 60,000 BTU × 12 เครื่อง เป็นเพียง 1 รายการ (780,000 บาท ก่อน Factor F จากค่างานต้นทุนรวม 1,921,713) จึงจัดเป็นหมวด 'ปรับปรุง/ซ่อมแซม' ไม่ใช่ buy-install",
+      "procurementMethod": "e-bidding",
+      "announce": "2026-11-24",
+      "announceMeta": {
+        "documentDate": "24 พฤศจิกายน 2569",
+        "publishedOnWeb": "24 พฤศจิกายน 2569",
+        "documentNumber": "เอกสารประกวดราคาอิเล็กทรอนิกส์เลขที่ ๑/๒๕๖๙ ลงวันที่ ๒๔ พฤศจิกายน พ.ศ. ๒๕๖๙",
+        "sources": [
+          {
+            "file": "69119408768/annoudoc_103401201934000000_69119408768.pdf",
+            "page": "1-2"
+          }
+        ]
+      },
+      "deadline": "2026-12-02T12:00:00",
+      "bidSubmission": {
+        "date": "2026-12-02",
+        "time": "09:00-12:00",
+        "place": "ระบบจัดซื้อจัดจ้างภาครัฐด้วยอิเล็กทรอนิกส์ (e-GP) ตามเวลาของระบบ",
+        "isDraft": false,
+        "deadlineFlag": "วันยื่นข้อเสนอคือวันนี้ (2 ธ.ค. 2569) ปิด 12:00 น. ขณะบันทึกข้อมูล (~11:05 น.) เหลือราว 1 ชั่วโมง",
+        "sources": [
+          {
+            "file": "69119408768/annoudoc_103401201934000000_69119408768.pdf",
+            "page": 1
+          },
+          {
+            "file": "69119408768/doc_103401201934000000_69119408768.pdf",
+            "page": "ข้อ ๔.๕"
+          }
+        ]
+      },
+      "qty": "งานปรับปรุงอาคาร 1 โครงการ (เครื่องปรับอากาศแขวน 60,000 BTU × 12 เครื่อง เป็นหนึ่งรายการใน ปร.4)",
+      "budget": 2508000.0,
+      "budgetMeta": {
+        "amount": 2508000.0,
+        "currency": "THB",
+        "source": {
+          "file": "69119408768/pB0.pdf",
+          "page": 1,
+          "note": "ข้อ ๓ วงเงินงบประมาณที่ได้รับจัดสรร 2,508,000 บาท (ตรวจกับภาพ); ใช้เงินรายได้สถานศึกษา"
+        }
+      },
+      "referencePrice": 2508000.0,
+      "referencePriceMeta": {
+        "amount": 2508000.0,
+        "currency": "THB",
+        "date": "9 พฤศจิกายน 2569",
+        "source_of_price": "แบบรูปรายการ + ใบปริมาณงาน (pB0 ข้อ ๕.๑–๕.๒); คำนวณด้วย ปร.4/ปร.5/ปร.6 + Factor F (Attach_TOR_2)",
+        "discrepancy": "ประกาศ, pB0 และ Attach_TOR_1 (ข้อ ๘) ระบุราคากลาง 2,508,000 แต่ Attach_TOR_2 (ปร.4: 1,921,713 × Factor F 1.3036 ≈ 2,505,145 → ปัดเป็น 2,505,000 ใน ปร.1(ก)) ลงวันที่ประมาณราคา 22 พ.ย. 2569 ต่างกัน 3,000 บาท; pB0 ลงวันที่ 9 พ.ย. 2569; เอกสารไม่อธิบายความต่าง; ใช้ 2,508,000 ตามประกาศ/pB0. หมายเหตุ: pB0 ใช้แบบ บก.06 (การจัดซื้อจัดจ้างที่มิใช่ปรับปรุง/ซ่อมแซม) ชื่อโครงการ 'งานติดตั้งเครื่องปรับอากาศหอประชุม' อ้างแหล่งราคา 'แบบรูปรายการ + ใบปริมาณงาน'",
+        "source": {
+          "file": "69119408768/pB0.pdf",
+          "page": 1
+        }
+      },
+      "documentPrice": {
+        "amount": null,
+        "currency": "THB",
+        "status": "not found",
+        "note": "ประกาศ/เอกสารประกวดราคาไม่ระบุค่าซื้อเอกสาร",
+        "source": {
+          "file": "69119408768/annoudoc_103401201934000000_69119408768.pdf",
+          "page": 1
+        }
+      },
+      "tenderNo": "เอกสารประกวดราคาอิเล็กทรอนิกส์เลขที่ ๑/๒๕๖๙ ลงวันที่ ๒๔ พฤศจิกายน พ.ศ. ๒๕๖๙",
+      "contact": null,
+      "govContact": {
+        "agency": "โรงเรียนม่วงสามสิบอัมพวันวิทยา",
+        "agencyPhone": "045-429-613",
+        "agencyPhoneAlt": "โทรสาร 045-429-610; เบอร์ 45489112 ตามหน้า e-GP ที่เจ้าของงานส่งต่อ (ไม่พบในเอกสาร และไม่ตรงกับ 045-429-613)",
+        "agencyEmail": "muang30@hotmail.com",
+        "agencyAddress": "เลขที่ 473 หมู่ 10 ตำบลม่วงสามสิบ อำเภอม่วงสามสิบ จังหวัดอุบลราชธานี 34140",
+        "agencyWebsite": "http://www.amphawanwit.ac.th",
+        "contacts": [
+          {
+            "name": "ว่าที่ร้อยตรีบรรจง ดอกอินทร์",
+            "position": "ผู้อำนวยการโรงเรียนม่วงสามสิบอัมพวันวิทยา",
+            "phone": null,
+            "email": null,
+            "role": "ผู้ลงนามประกาศ",
+            "source": {
+              "file": "69119408768/annoudoc_103401201934000000_69119408768.pdf",
+              "page": 1
+            }
+          },
+          {
+            "name": "นายสมเกียรติ จุฑานันท์",
+            "position": "รองผู้อำนวยการ",
+            "phone": null,
+            "email": null,
+            "role": "ผู้รับรองสำเนา/ผู้ประกาศขึ้นเว็บ",
+            "source": {
+              "file": "69119408768/annoudoc_103401201934000000_69119408768.pdf",
+              "page": "1-2"
+            }
+          },
+          {
+            "name": null,
+            "position": "โรงเรียนม่วงสามสิบอัมพวันวิทยา (ผู้รับผิดชอบงาน)",
+            "phone": "045-429-613",
+            "email": "muang30@hotmail.com",
+            "role": "ช่องทางติดต่อของโรงเรียนในหน้าท้าย TOR (โทรสาร 045-429-610; ไม่มีชื่อบุคคล)",
+            "source": {
+              "file": "69119408768/Attach_TOR_1.pdf",
+              "page": 5,
+              "note": "ตรวจกับภาพหน้าแล้ว: ๐๔๕-๔๒๙-๖๑๓ / ๐๔๕-๔๒๙-๖๑๐ / muang๓๐@hotmail.com"
+            }
+          },
+          {
+            "name": "นายวิชิตชัย ใจว่อง",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "ประธานกรรมการ TOR และกำหนดราคากลาง",
+            "source": {
+              "file": "69119408768/Attach_TOR_1.pdf",
+              "page": 5
+            }
+          },
+          {
+            "name": "นายเอนก สุขรัง",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "กรรมการ TOR และกำหนดราคากลาง",
+            "source": {
+              "file": "69119408768/Attach_TOR_1.pdf",
+              "page": 5
+            }
+          },
+          {
+            "name": "นายสัญธิชัย สาระคำ",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "กรรมการและเลขานุการ TOR; กรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69119408768/pB0.pdf",
+              "page": 1,
+              "note": "สะกดตาม pB0 (ลายเซ็นทับชื่อใน TOR)"
+            }
+          }
+        ],
+        "notes": "ประกาศแจ้งว่าสอบถามรายละเอียดเพิ่มเติมได้ผ่านเว็บไซต์ www.gprocurement.go.th หรือ login e-GP ภายใน 27 พ.ย. 2569 (โรงเรียนชี้แจงในวันเดียวกัน) — ช่วงสอบถามผ่านแล้ว"
+      },
+      "state": "active",
+      "stage": "new",
+      "owner": "unassigned",
+      "standard": "ไม่กำหนดมาตรฐานเครื่องปรับอากาศในเอกสารที่ได้รับ (ไม่ระบุ มอก./เบอร์ 5/SEER/Inverter); ต้องทำตามแบบรูปรายการของ สพฐ. (ไม่อยู่ในชุดดาวน์โหลด); ใช้พัสดุที่ผลิตในประเทศ ไม่น้อยกว่า 60% ของมูลค่าพัสดุ และเหล็กในประเทศ ไม่น้อยกว่า 90% ของปริมาณเหล็ก (TOR ข้อ ๔.๓ ตามภาพ)",
+      "equipmentGroups": [
+        {
+          "id": "item-1",
+          "itemNo": 1,
+          "label": "ปร.4 งานระบบปรับอากาศและระบายอากาศ · ชนิดแขวน 60,000 BTU",
+          "formFactor": "floor-ceiling",
+          "mode": null,
+          "inverterRequired": null,
+          "minBtu": 60000,
+          "btuNote": "ขนาด 60,000 บีทียู ชนิดแขวน (ตามใบปริมาณงาน; ไม่มีรายละเอียดคุณลักษณะเฉพาะใน TOR)",
+          "minSeer": null,
+          "seerOrEnergyLabel": "ไม่ระบุ",
+          "minAirflowCfm": null,
+          "quantity": 12,
+          "description": "เครื่องปรับอากาศ ชนิดแขวน ขนาด 60,000 บีทียู 12 เครื่อง (ค่าวัสดุ 65,000 บาท/เครื่อง = 780,000 บาท ค่าแรง '-')",
+          "typeNote": "'ชนิดแขวน' ตามใบปริมาณงาน ไม่ระบุแยกส่วน/แขวนใต้ฝ้า/ท่อลม, ไม่ระบุ Inverter, ไม่ระบุสารทำความเย็น, ไม่ระบุแรงดัน (220V/380V) — รายละเอียดอยู่ใน 'แบบรูปรายการ' (กำหนดโดย สพฐ.) ซึ่งไม่อยู่ในไฟล์ที่ดาวน์โหลด",
+          "refrigerant": null,
+          "voltagePhase": null,
+          "certifications": [],
+          "warranty": {
+            "defect_years": 2,
+            "repair_within_days": 15,
+            "note": "รับประกันความชำรุดบกพร่องของงานจ้าง ≥ 2 ปี ซ่อมภายใน 15 วัน (เอกสารประกวดราคาข้อ ๙)"
+          },
+          "installation": "งานติดตั้งรวมในการจ้างปรับปรุง; ปร.4 รายการเครื่องปรับอากาศไม่มีค่าแรง (ค่าแรงเป็น '-') และไม่มีรายการท่อน้ำยา/สายไฟ/แท่นแยก — ไม่ทราบว่ารวมอยู่ที่ใด",
+          "pipeLength": null,
+          "unitReferencePrice": {
+            "amount": 65000.0,
+            "lineTotal": 780000.0,
+            "calculatedIfEqualSplit": null,
+            "currency": "THB",
+            "status": "found in ปร.4 (ค่าวัสดุก่อนคูณ Factor F)",
+            "note": "ปร.4 แผ่น 3/5 งานระบบปรับอากาศและระบายอากาศ: 12 เครื่อง × 65,000 = 780,000 (ค่าแรง '-'). Factor F = 1.3036 จึงเป็นประมาณ 1,016,808 บาท (ค่าคำนวณ ไม่ใช่ตัวเลขในเอกสาร) เมื่อรวมในราคากลางทั้งโครงการ 2,508,000",
+            "source": {
+              "file": "69119408768/Attach_TOR_2.pdf",
+              "page": "หน้า 5 (ภาพหมุน 90°)"
+            }
+          },
+          "sources": [
+            {
+              "file": "69119408768/Attach_TOR_2.pdf",
+              "page": "หน้า 3 (สรุป ปร.4) และหน้า 5 (รายการ)",
+              "note": "ตรวจตัวเลข 12 / 60,000 BTU / 65,000 / 780,000 กับภาพหน้าแล้ว"
+            },
+            {
+              "file": "69119408768/Attach_TOR_1.pdf",
+              "page": "1-5"
+            }
+          ]
+        }
+      ],
+      "systemItems": [
+        {
+          "label": "งานสถาปัตยกรรม (รื้อถอน ผนัง ฝ้า สี ตามระยะงวดใน TOR) — ค่างานต้นทุน 1,038,938 (วัสดุ 776,885 + แรง 262,053)",
+          "quantity": null
+        },
+        {
+          "label": "งานระบบไฟฟ้าและสื่อสาร — ค่างานต้นทุน 102,775 (วัสดุ 85,015 + แรง 17,760)",
+          "quantity": null
+        },
+        {
+          "label": "งานระบบปรับอากาศ (60,000 BTU แขวน ×12) — ค่าวัสดุ 780,000",
+          "quantity": 12
+        }
+      ],
+      "skuRequirements": null,
+      "skuMatches": {
+        "generatedAt": "2026-12-02T11:05:00+07:00",
+        "method": "catalog-unverified",
+        "skuSource": {
+          "spreadsheetId": "1BWrus5mF_pNvhwGNyILzdvEL1q1oHba96hsiqm5oxso",
+          "tab": "Products",
+          "gid": "2112783391"
+        },
+        "rankingCriteria": "กรองกลุ่ม 'แอร์' (trim) ตัดงานโปรเจค; ต้องการยืนยันประเภท/BTU/SEER จากแคตตาล็อก แต่ TOR ไม่มีสเปกเครื่องปรับอากาศ (อยู่ใน 'แบบรูปรายการ' ที่ไม่ได้แนบ) และรุ่น 60,000 BTU ชนิดแขวนในชีทไม่มีลิงก์แคตตาล็อกเลย จึงไม่มีรุ่นใดยืนยันได้",
+        "groups": [
+          {
+            "itemNo": 1,
+            "equipmentGroupId": "item-1",
+            "requirementSummary": "แขวน 60,000 BTU × 12 เครื่อง (ค่าวัสดุ 65,000/เครื่อง = 780,000 ก่อน Factor F) ในงานปรับปรุงอาคาร 2,508,000",
+            "fullyCompliantCount": 0,
+            "top3": [],
+            "nearMisses": [],
+            "closestNonCompliant": [
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-1096",
+                "name": "Midea ME-60CRN8-PB8 / ME31U-60CN8-S 61000 BTU ไฟ 380v (แขวนใต้ฝ้า)",
+                "sheetBtu": "60000",
+                "sheetSeer": null,
+                "sheetPrice": 45200.0,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "reason": "ชีทไม่มีลิงก์แคตตาล็อก (cat1–cat4 ว่าง) และ TOR/ปร.4 ไม่กำหนด SEER/Inverter/เบอร์ 5/ประเภทย่อย จึงยืนยันไม่ได้ว่าผ่าน — ใช้เป็นตัวเลือกใกล้เคียงตามขนาด 60,000 BTU ชนิดแขวนเท่านั้น (ชื่อรุ่น CRN8 บ่งชี้ non-inverter — ไม่ยืนยัน)",
+                "margin": {
+                  "sheetPricePerUnit": 45200.0,
+                  "referencePricePerUnitUsed": 65000.0,
+                  "referenceLineTotalUsed": 780000.0,
+                  "sheetLineTotal": 542400.0,
+                  "marginPerUnit": 19800.0,
+                  "marginTotal": 237600.0,
+                  "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
+                }
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-249",
+                "name": "Midea MUE-60CRN8-PB8 / MOE30U-60CN8-SB8 60000 BTU ไฟ 380v (แขวนใต้ฝ้า)",
+                "sheetBtu": "60000",
+                "sheetSeer": null,
+                "sheetPrice": 49300.0,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "reason": "ชีทไม่มีลิงก์แคตตาล็อก (cat1–cat4 ว่าง) และ TOR/ปร.4 ไม่กำหนด SEER/Inverter/เบอร์ 5/ประเภทย่อย จึงยืนยันไม่ได้ว่าผ่าน — ใช้เป็นตัวเลือกใกล้เคียงตามขนาด 60,000 BTU ชนิดแขวนเท่านั้น",
+                "margin": {
+                  "sheetPricePerUnit": 49300.0,
+                  "referencePricePerUnitUsed": 65000.0,
+                  "referenceLineTotalUsed": 780000.0,
+                  "sheetLineTotal": 591600.0,
+                  "marginPerUnit": 15700.0,
+                  "marginTotal": 188400.0,
+                  "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
+                }
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-184",
+                "name": "Carrier 38TGF0601A3 / 42TGF0601CP 60000 BTU ไฟ 380v (แขวนใต้ฝ้า)",
+                "sheetBtu": "60000",
+                "sheetSeer": null,
+                "sheetPrice": 49500.0,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "reason": "ชีทไม่มีลิงก์แคตตาล็อก (cat1–cat4 ว่าง) และ TOR/ปร.4 ไม่กำหนด SEER/Inverter/เบอร์ 5/ประเภทย่อย จึงยืนยันไม่ได้ว่าผ่าน — ใช้เป็นตัวเลือกใกล้เคียงตามขนาด 60,000 BTU ชนิดแขวนเท่านั้น",
+                "margin": {
+                  "sheetPricePerUnit": 49500.0,
+                  "referencePricePerUnitUsed": 65000.0,
+                  "referenceLineTotalUsed": 780000.0,
+                  "sheetLineTotal": 594000.0,
+                  "marginPerUnit": 15500.0,
+                  "marginTotal": 186000.0,
+                  "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
+                }
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-279",
+                "name": "Saijo Denki SSU-60D 60000 BTU ไฟ 380v (แขวนใต้ฝ้า)",
+                "sheetBtu": "60000",
+                "sheetSeer": null,
+                "sheetPrice": 51200.0,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "reason": "ชีทไม่มีลิงก์แคตตาล็อก (cat1–cat4 ว่าง) และ TOR/ปร.4 ไม่กำหนด SEER/Inverter/เบอร์ 5/ประเภทย่อย จึงยืนยันไม่ได้ว่าผ่าน — ใช้เป็นตัวเลือกใกล้เคียงตามขนาด 60,000 BTU ชนิดแขวนเท่านั้น",
+                "margin": {
+                  "sheetPricePerUnit": 51200.0,
+                  "referencePricePerUnitUsed": 65000.0,
+                  "referenceLineTotalUsed": 780000.0,
+                  "sheetLineTotal": 614400.0,
+                  "marginPerUnit": 13800.0,
+                  "marginTotal": 165600.0,
+                  "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
+                }
+              }
+            ],
+            "note": "ไม่มี SKU ที่ยืนยันได้ (ไม่มีแคตตาล็อกในชีทสำหรับรุ่นแขวน 60,000 BTU และ TOR ไม่ระบุสเปก). ตัวเลือกใกล้เคียงเรียงราคา: APID-1096 (45,200), APID-249 (49,300), APID-184 (49,500), APID-279 (51,200) — ราคาชีท × 12 เครื่อง = 542,400–614,400 เทียบวัสดุใน ปร.4 780,000 (ไม่รวมติดตั้ง/ท่อ/ไฟ). ที่สำคัญ: งานนี้ผู้ยื่นต้องมีผลงานปรับปรุง/ซ่อมแซมประเภทเดียวกัน ≥ 1,254,000 บาท จึงไม่ใช่งานขายแอร์ตรงๆ"
+          }
+        ]
+      },
+      "docs": [
+        "annoudoc_103401201934000000_69119408768.pdf",
+        "doc_103401201934000000_69119408768.pdf",
+        "Attach_TOR_1.pdf",
+        "Attach_TOR_2.pdf",
+        "pB0.pdf",
+        "Advance Payment Bond.pdf",
+        "Bid Bond.pdf",
+        "Document Part1.pdf",
+        "Document Part2.pdf",
+        "Domestic material use plan.pdf",
+        "Performance Bond.pdf",
+        "Retention Bond.pdf",
+        "action_plan.xlsx",
+        "bidding noltice.pdf",
+        "contract_05.pdf",
+        "definition_1.pdf",
+        "definition_2.pdf",
+        "performance.pdf",
+        "quotation.pdf"
+      ],
+      "folder": "files/69119408768/",
+      "source": "e-GP 69119408768",
+      "specs": {
+        "ประเภทแอร์": "ชนิดแขวน (ตามใบปริมาณงาน) ×12",
+        "BTU": "60,000×12",
+        "สายไฟ": "ไม่ระบุในเอกสาร",
+        "ค่า SEER": "ไม่ระบุในเอกสาร",
+        "ระยะท่อน้ำยา": "ไม่ระบุในเอกสาร",
+        "ฉนวนหุ้มท่อน้ำยา": "ไม่ระบุในเอกสาร",
+        "ลูก circuit ควบคุมแอร์": "ไม่ระบุในเอกสาร",
+        "แรงลม": "ไม่ระบุในเอกสาร",
+        "Remote": "ไม่ระบุในเอกสาร",
+        "อุณหภูมิ": "ไม่ระบุในเอกสาร",
+        "การควบคุมอุณหภูมิ": "ไม่ระบุในเอกสาร",
+        "บาน swing / Auto": "ไม่ระบุในเอกสาร",
+        "ระบบฟอกอากาศ": "ไม่ระบุในเอกสาร"
+      },
+      "qual": "ข้อ ๒.๗ นิติบุคคลผู้มีอาชีพรับจ้างงานดังกล่าว; ข้อ ๒.๑๐ **ต้องมีผลงานประเภทเดียวกัน (ปรับปรุง/ซ่อมแซม) ในวงเงินไม่น้อยกว่า 1,254,000 บาท เป็นคู่สัญญาโดยตรงกับหน่วยงานรัฐหรือเอกชนที่โรงเรียนเชื่อถือ** (TOR ข้อ ๓.๑๐ เช่นกัน); TOR ข้อ ๔.๒ ให้ส่งสำเนาหนังสือรับรองผลงาน + บัญชีรายการ ปร. + สำเนาใบขึ้นทะเบียน SMEs (เอกสารส่วนที่ ๒); ข้อ ๒.๑๓ มูลค่าสุทธิเป็นบวก — ถ้ายังไม่เคยรายงานงบให้ใช้ทุนจดทะเบียนชำระแล้ว ≥ 1 ล้านบาท; ข้อ ๒.๑๑ กิจการร่วมค้า; TOR ข้อ ๔.๑(๓) เขียนว่าผู้เข้าร่วมค้าทุกรายต้องเป็น SMEs; ไม่พบข้อกำหนดใบอนุญาตผู้ประกอบการก่อสร้างในเอกสารที่ได้รับ",
+      "eval": "ใช้เกณฑ์ราคา (TOR ข้อ ๙ หลักเกณฑ์ในการพิจารณา); แต้มต่อ SMEs/นิติบุคคลไทยตามเอกสารประกวดราคา",
+      "security": "หลักประกันสัญญา 5% ของราคาค่าจ้าง วางเมื่อทำสัญญา (ทำสัญญาภายใน 7 วันนับจากรับแจ้ง); ไม่พบข้อกำหนดวางหลักประกันซองในเอกสาร; มีแบบฟอร์ม Retention Bond/Advance Payment Bond แนบ (แบบมาตรฐาน)",
+      "delivery": "โรงเรียนม่วงสามสิบอัมพวันวิทยา (หอประชุม ดร.ศุภชัยศรีหล้า) เสร็จภายใน 90 วันนับถัดจากวันลงนามในสัญญา จ่าย 3 งวด 30/30/40% (งวดละ 30 วัน)",
+      "otherTerms": {
+        "priceValidityDays": 60,
+        "deliveryDaysAfterContract": 90,
+        "defectWarranty": "ไม่น้อยกว่า 2 ปี นับถัดจากวันรับมอบงาน; ซ่อมภายใน 15 วัน",
+        "compressorWarrantyYears": null,
+        "penalty": "ร้อยละ 0.10 ของราคาค่าจ้างต่อวัน (ข้อ ๘.๒); จ้างช่วงโดยไม่ได้รับอนุญาต ปรับ 10% ของวงเงินงานจ้างช่วง (ข้อ ๘.๑)",
+        "deliveryPlace": "โรงเรียนม่วงสามสิบอัมพวันวิทยา เลขที่ 473 หมู่ 10 ต.ม่วงสามสิบ อ.ม่วงสามสิบ จ.อุบลราชธานี",
+        "selection": "เกณฑ์ราคา",
+        "paymentTerms": "TOR ข้อ ๗: งวด 1 = 30% (รื้อถอน + งานสถาปัตยกรรมส่วนที่ 1 งานก่อสร้างงานผนัง, 30 วัน); งวด 2 = 30% (งานสถาปัตยกรรมส่วนที่เหลือ งานฝ้าเพดาน งานสี + ไฟฟ้า-สื่อสาร, 30 วัน); งวด 3 = 40% (ติดตั้งเครื่องปรับอากาศ, 30 วัน)",
+        "fundingSource": "เงินรายได้ (เอกสารฯ ข้อ ๑๐.๑: ลงนามสัญญาเมื่อโรงเรียนได้รับอนุมัติเงินค่าจ้างจากเงินรายได้); TOR ระบุระยะดำเนินการปีงบประมาณ พ.ศ. 2570",
+        "domesticPlan": "แผนการใช้พัสดุที่ผลิตภายในประเทศยื่นภายใน 60 วันนับถัดจากวันลงนาม; ใช้พัสดุในประเทศ ≥ 60% และเหล็กในประเทศ ≥ 90% (อ่านจากภาพ TOR ๔.๓)",
+        "sources": [
+          {
+            "file": "69119408768/doc_103401201934000000_69119408768.pdf",
+            "page": "ข้อ ๒.๑๐, ๔, ๖–๙"
+          },
+          {
+            "file": "69119408768/Attach_TOR_1.pdf",
+            "page": "3-4"
+          }
+        ]
+      },
+      "next": null,
+      "risk": null,
+      "confidence": "สกัดจากเอกสาร e-GP ทั้ง 19 ไฟล์ (ข้อความอ่านตรง; Attach_TOR_1 (5 หน้า) / Attach_TOR_2 (8 หน้า) / pB0 เป็นภาพสแกน OCR แล้วตรวจกับภาพหน้า; หน้าตาราง ปร.4 เป็นภาพหมุน 90° อ่านจากภาพ) เมื่อ 2 ธ.ค. 2569. ไม่มีไฟล์ 'แบบรูปรายการ' (แบบแปลน/สเปกเครื่อง) ในชุดดาวน์โหลด",
+      "notes": null,
+      "sources": [
+        {
+          "file": "69119408768/annoudoc_103401201934000000_69119408768.pdf",
+          "page": "1-2"
+        },
+        {
+          "file": "69119408768/doc_103401201934000000_69119408768.pdf",
+          "page": "ทั้งฉบับ (13 หน้า)"
+        },
+        {
+          "file": "69119408768/Attach_TOR_1.pdf",
+          "page": "1-5"
+        },
+        {
+          "file": "69119408768/Attach_TOR_2.pdf",
+          "page": "1-8"
+        },
+        {
+          "file": "69119408768/pB0.pdf",
+          "page": 1
+        }
+      ],
+      "lastUpdated": "2026-12-02T11:05:00+07:00"
     }
   ]
 }
