@@ -1,4 +1,4 @@
-{"source":"Google Sheets · AP Products · Products (gid 2112783391) · กรองกลุ่มแอร์ ไม่รวมงานโปรเจค","sourceRetrievedAt":"8 Dec 2026, 09:57:54 (Asia/Bangkok)","snapshotDate":"2026-12-08","recordCount":806,"filter":"trim(group)==\"แอร์\" และ trim(category)!=\"งานโปรเจค\"; ข้ามแถวที่ไม่มี APID; ไม่ซ้ำตาม APID","products":[
+{"source":"Google Sheets · AP Products · Products (gid 2112783391) · กรองกลุ่มแอร์ ไม่รวมงานโปรเจค","sourceRetrievedAt":"9 Dec 2026, 09:57:06 (Asia/Bangkok)","snapshotDate":"2026-12-09","recordCount":807,"filter":"trim(group)==\"แอร์\" และ trim(category)!=\"งานโปรเจค\"; ข้ามแถวที่ไม่มี APID; ไม่ซ้ำตาม APID","products":[
 {"id":"APID-2736","name":"FW12QHB4DI-0 / F12QHB4DI-0 12300 BTU","btu":12000,"pipe":"ท่อใน 2/3","seer":17.09,"starSeer":0,"volt":"220","price":7100},
 {"id":"APID-2737","name":"FW18QHE4DI-1 / F18QHE4DI-1 18900 BTU","btu":18000,"pipe":"ท่อใน 2/4","seer":18.56,"starSeer":1,"volt":"220","price":10200},
 {"id":"APID-2738","name":"FW24QHA4DI-1 / F24QHA4DI-1 25900 BTU","btu":24000,"pipe":"ท่อใน 2/4","seer":18.56,"starSeer":1,"volt":"220","price":13500},
@@ -208,6 +208,7 @@
 {"id":"APID-1963","name":"MSY-GZ24VF 22519 BTU","btu":24000,"pipe":"","seer":null,"starSeer":0,"volt":"","price":45500},
 {"id":"APID-1964","name":"MSY-GZ30VF 27978 BTU","btu":30000,"pipe":"","seer":null,"starSeer":0,"volt":"","price":57200},
 {"id":"APID-694","name":"MSY-JY36VF 36167 BTU","btu":36000,"pipe":"ท่อนอก2/5","seer":18.27,"starSeer":1,"volt":"","price":56500},
+{"id":"APID-2858","name":"MSY-JZ24VF 22519 BTU","btu":24000,"pipe":"2/4","seer":21.55,"starSeer":2,"volt":"220","price":43300},
 {"id":"APID-664","name":"MSY-KA09VF 9212 BTU (ท่อนอก 2/3)","btu":9000,"pipe":"ท่อนอก 2/3","seer":18.5,"starSeer":0,"volt":"220","price":11700},
 {"id":"APID-665","name":"MSY-KA13VF 12283 BTU  (ท่อนอก 2/3)","btu":12000,"pipe":"ท่อนอก 2/3","seer":18.5,"starSeer":0,"volt":"220","price":12000},
 {"id":"APID-667","name":"MSY-KA15VF 15013 BTU  (ท่อนอก 2/3)","btu":15000,"pipe":"ท่อนอก 2/3","seer":18.5,"starSeer":0,"volt":"220","price":19000},
