@@ -1,4 +1,4 @@
-{"source":"Google Sheets · AP Products · Products (gid 2112783391) · กรองกลุ่มแอร์ ไม่รวมงานโปรเจค","sourceRetrievedAt":"9 Dec 2026, 09:57:06 (Asia/Bangkok)","snapshotDate":"2026-12-09","recordCount":807,"filter":"trim(group)==\"แอร์\" และ trim(category)!=\"งานโปรเจค\"; ข้ามแถวที่ไม่มี APID; ไม่ซ้ำตาม APID","products":[
+{"source":"Google Sheets · AP Products · Products (gid 2112783391) · กรองกลุ่มแอร์ ไม่รวมงานโปรเจค","sourceRetrievedAt":"10 Dec 2026, 09:53:29 (Asia/Bangkok)","snapshotDate":"2026-12-10","recordCount":807,"filter":"trim(group)==\"แอร์\" และ trim(category)!=\"งานโปรเจค\"; ข้ามแถวที่ไม่มี APID; ไม่ซ้ำตาม APID","products":[
 {"id":"APID-2736","name":"FW12QHB4DI-0 / F12QHB4DI-0 12300 BTU","btu":12000,"pipe":"ท่อใน 2/3","seer":17.09,"starSeer":0,"volt":"220","price":7100},
 {"id":"APID-2737","name":"FW18QHE4DI-1 / F18QHE4DI-1 18900 BTU","btu":18000,"pipe":"ท่อใน 2/4","seer":18.56,"starSeer":1,"volt":"220","price":10200},
 {"id":"APID-2738","name":"FW24QHA4DI-1 / F24QHA4DI-1 25900 BTU","btu":24000,"pipe":"ท่อใน 2/4","seer":18.56,"starSeer":1,"volt":"220","price":13500},
