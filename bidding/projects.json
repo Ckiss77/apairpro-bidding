@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T10:30:00+07:00",
+  "updatedAt": "2026-12-12T10:45:00+07:00",
   "projects": [
     {
       "id": "AP-REAL-03",
@@ -7316,6 +7316,1090 @@
         }
       ],
       "lastUpdated": "2026-12-04T11:30:00+07:00"
+    },
+    {
+      "id": "EGP-69129171876",
+      "runCode": "APB-012",
+      "egpProjectNumber": "69129171876",
+      "title": "ประกวดราคาซื้อชุดครุภัณฑ์เครื่องปรับอากาศพร้อมติดตั้ง จำนวน 1 ชุด (13 เครื่อง) สำนักงานศาลปกครองขอนแก่น",
+      "agency": "สำนักงานศาลปกครองขอนแก่น",
+      "province": "ขอนแก่น",
+      "jobCategory": "buy-install",
+      "procurementMethod": "e-bidding",
+      "announce": "2026-12-11",
+      "announceMeta": {
+        "documentDate": "11 ธันวาคม 2569",
+        "publishedOnWeb": "11 ธันวาคม 2569 (ตราประทับ \"ประกาศขึ้นเว็บวันที่ ๑๑ ธันวาคม ๒๕๖๙\" โดย นางเพชรา ผานาค)",
+        "documentNumber": "เอกสารประกวดราคาซื้อด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding) เลขที่ ๒/๒๕๗๐ ลงวันที่ ๑๑ ธันวาคม ๒๕๖๙",
+        "sources": [
+          {
+            "file": "69129171876/annoudoc_2600400002_69129171876.pdf",
+            "page": "1-2",
+            "note": "ประกาศ ณ วันที่ ๑๑ ธันวาคม ๒๕๖๙; ไฟล์เดียวกันทุกไบต์กับ invitation_announcement.pdf (sha256 60fb771d…) จึงเผยแพร่ชื่อเดียว"
+          },
+          {
+            "file": "69129171876/doc_2600400002_69129171876.pdf",
+            "page": 1,
+            "note": "เลขที่ ๒/๒๕๗๐ ลงวันที่ ๑๑ ธันวาคม ๒๕๖๙"
+          }
+        ]
+      },
+      "deadline": "2026-12-22T12:00:00",
+      "bidSubmission": {
+        "date": "22 ธันวาคม 2569",
+        "time": "09:00–12:00 น.",
+        "place": "ระบบจัดซื้อจัดจ้างภาครัฐด้วยอิเล็กทรอนิกส์ (e-GP)",
+        "isDraft": false,
+        "questionsBy": null,
+        "questionsByNote": "ไม่พบในเอกสาร (ประกาศ/เอกสารประกวดราคาไม่ระบุวันสุดท้ายของการสอบถาม)",
+        "sources": [
+          {
+            "file": "69129171876/annoudoc_2600400002_69129171876.pdf",
+            "page": 1,
+            "note": "ยื่นข้อเสนอและเสนอราคาทาง e-GP วันที่ ๒๒ ธันวาคม ๒๕๖๙ ระหว่างเวลา ๐๙.๐๐ น. ถึง ๑๒.๐๐ น."
+          },
+          {
+            "file": "69129171876/doc_2600400002_69129171876.pdf",
+            "page": 8,
+            "note": "ข้อ ๔.๖"
+          }
+        ]
+      },
+      "qty": "13 เครื่อง",
+      "budget": 520900.0,
+      "budgetMeta": {
+        "amount": 520900.0,
+        "currency": "THB",
+        "breakdown": [
+          {
+            "item": "แขวน ≥ 24,000 BTU × 2 เครื่อง",
+            "amount": 64400.0
+          },
+          {
+            "item": "แขวน ≥ 30,000 BTU × 11 เครื่อง",
+            "amount": 456500.0
+          }
+        ],
+        "fiscalYear": 2570,
+        "source": {
+          "file": "69129171876/pB0.pdf",
+          "page": 1,
+          "note": "วงเงินงบประมาณ = ราคากลาง ๕๒๐,๙๐๐ บาท; ยอดรายการจาก Attach_TOR_1 ข้อ ๑๑ (หน้า 10–11, ตรวจจากภาพ); งบประมาณปี 2570 — ลงนามสัญญาได้เมื่อได้รับอนุมัติงบ (เอกสารประกวดราคาข้อ ๑๐.๑)"
+        }
+      },
+      "referencePrice": 520900.0,
+      "referencePriceMeta": {
+        "amount": 520900.0,
+        "currency": "THB",
+        "date": "3 ธันวาคม 2569",
+        "source_of_price": "ราคามาตรฐานครุภัณฑ์ สำนักงบประมาณ",
+        "source": {
+          "file": "69129171876/pB0.pdf",
+          "page": 1
+        }
+      },
+      "documentPrice": {
+        "amount": null,
+        "currency": "THB",
+        "status": "not found",
+        "note": "ไม่พบค่าซื้อเอกสารและไม่พบหลักประกันการเสนอราคาในประกาศ/เอกสารประกวดราคา",
+        "source": {
+          "file": "69129171876/doc_2600400002_69129171876.pdf",
+          "page": null
+        }
+      },
+      "tenderNo": "เอกสารประกวดราคาอิเล็กทรอนิกส์เลขที่ ๒/๒๕๗๐ ลงวันที่ ๑๑ ธันวาคม ๒๕๖๙",
+      "contact": null,
+      "govContact": {
+        "agency": "สำนักงานศาลปกครองขอนแก่น",
+        "agencyPhone": null,
+        "agencyEmail": null,
+        "agencyAddress": null,
+        "agencyWebsite": "www.admincourt.go.th",
+        "contacts": [
+          {
+            "name": "นางวิจิตรา งามสุข",
+            "position": "ผู้อำนวยการสำนักงานศาลปกครองขอนแก่น ปฏิบัติราชการแทน เลขาธิการสำนักงานศาลปกครอง",
+            "phone": null,
+            "email": null,
+            "role": "ผู้ลงนามประกาศเชิญชวน (11 ธ.ค. 2569)",
+            "source": {
+              "file": "69129171876/annoudoc_2600400002_69129171876.pdf",
+              "page": 1,
+              "note": "ลงนามท้ายประกาศ; ไม่มีเบอร์/อีเมล"
+            }
+          },
+          {
+            "name": "นางเพชรา ผานาค",
+            "position": "รักษาการในตำแหน่ง ผู้อำนวยการกลุ่มบริหารทั่วไป",
+            "phone": null,
+            "email": null,
+            "role": "ผู้รับรองสำเนาถูกต้อง/ผู้ประกาศขึ้นเว็บ 11 ธ.ค. 2569; ประธานกรรมการกำหนดราคากลาง (pB0) และประธานกรรมการ TOR",
+            "source": {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": 11,
+              "note": "ลงนามประธานกรรมการท้าย TOR (ตรวจจากภาพ); ตราประทับ \"ประกาศขึ้นเว็บวันที่ ๑๑ ธันวาคม ๒๕๖๙\" ท้ายประกาศ"
+            }
+          },
+          {
+            "name": "นายสนาม ม่วงหม้าย",
+            "position": "กรรมการ (กำหนดราคากลาง/TOR)",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการ",
+            "source": {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": 11,
+              "note": "ตรวจจากภาพ"
+            }
+          },
+          {
+            "name": "นายบัณฑิต สังวรสินธุ์",
+            "position": "กรรมการ (กำหนดราคากลาง/TOR)",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการ",
+            "source": {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": 11,
+              "note": "ตรวจจากภาพ"
+            }
+          },
+          {
+            "name": "นายณัฐวุฒ โอนรัมย์",
+            "position": "กรรมการ (กำหนดราคากลาง/TOR)",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการ",
+            "source": {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": 11,
+              "note": "ตรวจจากภาพ"
+            }
+          },
+          {
+            "name": "นายกานต์ แก้วดก",
+            "position": "กรรมการ (กำหนดราคากลาง/TOR)",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการ",
+            "source": {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": 11,
+              "note": "ตรวจจากภาพ"
+            }
+          },
+          {
+            "name": "นางอรทัย ภักดีสุวรรณ",
+            "position": "กรรมการและเลขานุการ (กำหนดราคากลาง/TOR)",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการและเลขานุการ",
+            "source": {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": 11,
+              "note": "ตรวจจากภาพ"
+            }
+          }
+        ],
+        "notes": "ไม่พบเบอร์โทร อีเมล หรือที่อยู่ (บ้านเลขที่/ถนน/รหัสไปรษณีย์) ของหน่วยงานหรือบุคคลในเอกสารทุกไฟล์ (null = ไม่พบในเอกสาร); ประกาศออกในนาม \"สำนักงานศาลปกครอง\" และให้ดูเอกสารที่ www.admincourt.go.th หรือ www.gprocurement.go.th; ส่งมอบ ณ สำนักงานศาลปกครองขอนแก่น; เอกสารไม่ระบุวันสุดท้ายของการสอบถาม; CSV e-GP ลงจังหวัดของหน่วยงานเป็น กรุงเทพมหานคร (ส่วนกลาง) แต่สถานที่ติดตั้งคือ ขอนแก่น"
+      },
+      "state": "active",
+      "stage": "new",
+      "owner": "unassigned",
+      "standard": "มอก. 2134-2553 + 1529-2561; ฉลากเบอร์ 5; MIT; โรงงาน ISO 9001/14001/45001 + TLS 8001-2566 + Green Industry ระดับ 4 + RoHS2; ยี่ห้อเดียวกันทั้งชุด + หนังสือแต่งตั้งตัวแทน; FCU/CDU โรงงานเดียวกัน; ของใหม่",
+      "equipmentGroups": [
+        {
+          "id": "item-1",
+          "itemNo": 1,
+          "label": "รายการ 1 · แขวน 24,000 BTU",
+          "formFactor": "ceiling-suspended",
+          "mode": null,
+          "inverterRequired": null,
+          "minBtu": 24000,
+          "btuNote": "ขนาดไม่น้อยกว่า ๒๔,๐๐๐ บีทียู (Attach_TOR_1 ข้อ ๕.1); เอกสารประกวดราคา/ป้ายงบใช้ถ้อยคำ \"แบบตั้งพื้นหรือแบบแขวน ขนาด ๒๔,๐๐๐ บีทียู\"",
+          "minSeer": 13.17,
+          "seerOrEnergyLabel": "SEER ไม่น้อยกว่า ๑๓.๑๗ (ตรวจภาพ 400 dpi) + ฉลากประหยัดไฟเบอร์ 5 + มอก. 2134-2553 และ มอก. 1529-2561 (ขนาดไม่เกิน 40,000 บีทียูต้องมีใบรับรอง มอก. — ข้อ ๔.๒)",
+          "minAirflowCfm": 900,
+          "quantity": 2,
+          "description": "ชุดครุภัณฑ์เครื่องปรับอากาศแบบแยกส่วน ชนิดแขวน ขนาดไม่น้อยกว่า ๒๔,๐๐๐ บีทียู จำนวน 2 เครื่อง พร้อมติดตั้งทดแทนเครื่องเดิม อาคารศาลปกครองขอนแก่น ชั้น 1 (Attach_TOR_2: จุดที่ 12–13)",
+          "typeNote": "แยกส่วน ชนิดแขวน; FCU+CDU จากโรงงานเดียวกัน; คอยล์ร้อนทองแดง; คอมเพรสเซอร์ Scroll หรือ Rotary + หน่วงเวลา + overload; เสียง FCU ≤ 45 dBA ที่พัดลมสูงสุด; พัดลม ≥ 3 ระดับ; สวิงขึ้น-ลง; แผ่นกรองถอดล้างได้; รีโมทดิจิทัลมีสาย/ไร้สาย",
+          "refrigerant": "R-32 หรือ R-410A (บรรจุมาจากโรงงาน)",
+          "voltagePhase": "1 Phase 220 Vac 50 Hz",
+          "certifications": [
+            "มอก. 2134-2553",
+            "มอก. 1529-2561",
+            "ฉลากประหยัดไฟเบอร์ 5",
+            "MIT (Made in Thailand) ส.อ.ท.",
+            "โรงงาน ISO 9001",
+            "โรงงาน ISO 14001",
+            "โรงงาน ISO 45001",
+            "มรท. 8001-2566 (TLS 8001/2023)",
+            "อุตสาหกรรมสีเขียวระดับ 4",
+            "RoHS2",
+            "ยี่ห้อเดียวกันทั้งชุด + หนังสือแต่งตั้งตัวแทนจำหน่าย",
+            "FCU และ CDU ผลิตจากโรงงานเดียวกัน",
+            "ของใหม่ไม่เคยใช้งาน"
+          ],
+          "warranty": {
+            "parts_years": 2,
+            "compressor_years": 5,
+            "onsite_service_years": 2,
+            "cleaning_every_months": 6,
+            "repair_within_days": 15,
+            "note": "Attach_TOR_1 ข้อ ๔.๓–๔.๔: เอกสารผู้ผลิตยืนยันรับประกันเครื่อง ≥ 2 ปี (ไม่รวมคอมเพรสเซอร์) และคอมเพรสเซอร์ ≥ 5 ปี; ข้อ ๘/๑๑: บริการ onsite 2 ปี ซ่อมภายใน 15 วัน ตรวจเช็ค/ล้างทุก 6 เดือนตลอด 2 ปี"
+          },
+          "installation": "รวมติดตั้ง; รื้อถอนและขนย้ายเครื่องเดิมออกจากพื้นที่; ใช้ท่อน้ำยาและท่อน้ำทิ้งเดิม — ล้างด้วยน้ำยา F-11 หรือกลุ่ม HCFC-141b แล้วทดสอบ Pressure & Leak Test ด้วยไนโตรเจน 400–550 PSI ≥ 4 ชั่วโมง (ซ่อมฉนวน/รอยรั่วหากพบ); ซ่อมฝ้ายิปซั่ม 9 มม. ≥ 60 ตร.ม., ซ่อมผนังพร้อมทาสี ≥ 50 ตร.ม., ทำช่อง Service 60×120 ซม. (เฉพาะแบบแขวน); CDU ติดตั้งชั้น B1 ใต้อาคาร (Attach_TOR_2); สำรวจ+ผังติดตั้ง และแผนงานภายใน 15 วันนับถัดจากวันลงนาม; ทำงานตามช่วงเวลาที่ TOR ข้อ ๖.๓ กำหนด (วันจันทร์–ศุกร์ เวลาราชการ 08.30–16.30 น. และนอกเวลา/วันหยุด); ทดสอบและออกหนังสือรับรองการติดตั้ง; คู่มือไทย/อังกฤษ (ไฟล์ docx) + ทะเบียน Serial A4; อบรมเจ้าหน้าที่ ≥ 5 คน 1 ครั้ง",
+          "pipeLength": "not found (ใช้ท่อน้ำยาเดิม ไม่ระบุความยาวเป็นเมตร)",
+          "unitReferencePrice": {
+            "amount": null,
+            "lineTotal": 64400.0,
+            "calculatedIfEqualSplit": 32200.0,
+            "currency": "THB",
+            "status": "not found as unit price",
+            "note": "64,400÷2 = 32,200 (คำนวณ); Attach_TOR_1 ข้อ ๑๑ ให้ยอดรวมรายการ",
+            "source": null
+          },
+          "sources": [
+            {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": "10–11 (ตรวจจากภาพสแกน 400 dpi)",
+              "note": "ข้อ ๕.1 คุณลักษณะ; ข้อ ๑๑ วงเงินรายการ"
+            },
+            {
+              "file": "69129171876/Attach_TOR_2.pdf",
+              "page": "1–2",
+              "note": "ผังจุดติดตั้งชั้น 1 และ CDU ชั้น B1"
+            },
+            {
+              "file": "69129171876/pB0.pdf",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "id": "item-2",
+          "itemNo": 2,
+          "label": "รายการ 2 · แขวน 30,000 BTU",
+          "formFactor": "ceiling-suspended",
+          "mode": null,
+          "inverterRequired": null,
+          "minBtu": 30000,
+          "btuNote": "ขนาดไม่น้อยกว่า ๓๐,๐๐๐ บีทียู (Attach_TOR_1 ข้อ ๕.2); เอกสารประกวดราคา/ป้ายงบใช้ถ้อยคำ \"แบบตั้งพื้นหรือแบบแขวน ขนาด ๓๐,๐๐๐ บีทียู\"",
+          "minSeer": 13.13,
+          "seerOrEnergyLabel": "SEER ไม่น้อยกว่า ๑๓.๑๓ (ตรวจภาพ 400 dpi) + ฉลากประหยัดไฟเบอร์ 5 + มอก. 2134-2553 และ มอก. 1529-2561 (ขนาดไม่เกิน 40,000 บีทียูต้องมีใบรับรอง มอก. — ข้อ ๔.๒)",
+          "minAirflowCfm": 900,
+          "quantity": 11,
+          "description": "ชุดครุภัณฑ์เครื่องปรับอากาศแบบแยกส่วน ชนิดแขวน ขนาดไม่น้อยกว่า ๓๐,๐๐๐ บีทียู จำนวน 11 เครื่อง พร้อมติดตั้งทดแทนเครื่องเดิม อาคารศาลปกครองขอนแก่น ชั้น 1 (Attach_TOR_2: จุดที่ 1–11)",
+          "typeNote": "แยกส่วน ชนิดแขวน; FCU+CDU จากโรงงานเดียวกัน; คอยล์ร้อนทองแดง; คอมเพรสเซอร์ Scroll หรือ Rotary + หน่วงเวลา + overload; เสียง FCU ≤ 45 dBA ที่พัดลมสูงสุด; พัดลม ≥ 3 ระดับ; สวิงขึ้น-ลง; แผ่นกรองถอดล้างได้; รีโมทดิจิทัลมีสาย/ไร้สาย",
+          "refrigerant": "R-32 หรือ R-410A (บรรจุมาจากโรงงาน)",
+          "voltagePhase": "1 Phase 220 Vac 50 Hz",
+          "certifications": [
+            "มอก. 2134-2553",
+            "มอก. 1529-2561",
+            "ฉลากประหยัดไฟเบอร์ 5",
+            "MIT (Made in Thailand) ส.อ.ท.",
+            "โรงงาน ISO 9001",
+            "โรงงาน ISO 14001",
+            "โรงงาน ISO 45001",
+            "มรท. 8001-2566 (TLS 8001/2023)",
+            "อุตสาหกรรมสีเขียวระดับ 4",
+            "RoHS2",
+            "ยี่ห้อเดียวกันทั้งชุด + หนังสือแต่งตั้งตัวแทนจำหน่าย",
+            "FCU และ CDU ผลิตจากโรงงานเดียวกัน",
+            "ของใหม่ไม่เคยใช้งาน"
+          ],
+          "warranty": {
+            "parts_years": 2,
+            "compressor_years": 5,
+            "onsite_service_years": 2,
+            "cleaning_every_months": 6,
+            "repair_within_days": 15,
+            "note": "Attach_TOR_1 ข้อ ๔.๓–๔.๔: เอกสารผู้ผลิตยืนยันรับประกันเครื่อง ≥ 2 ปี (ไม่รวมคอมเพรสเซอร์) และคอมเพรสเซอร์ ≥ 5 ปี; ข้อ ๘/๑๑: บริการ onsite 2 ปี ซ่อมภายใน 15 วัน ตรวจเช็ค/ล้างทุก 6 เดือนตลอด 2 ปี"
+          },
+          "installation": "รวมติดตั้ง; รื้อถอนและขนย้ายเครื่องเดิมออกจากพื้นที่; ใช้ท่อน้ำยาและท่อน้ำทิ้งเดิม — ล้างด้วยน้ำยา F-11 หรือกลุ่ม HCFC-141b แล้วทดสอบ Pressure & Leak Test ด้วยไนโตรเจน 400–550 PSI ≥ 4 ชั่วโมง (ซ่อมฉนวน/รอยรั่วหากพบ); ซ่อมฝ้ายิปซั่ม 9 มม. ≥ 60 ตร.ม., ซ่อมผนังพร้อมทาสี ≥ 50 ตร.ม., ทำช่อง Service 60×120 ซม. (เฉพาะแบบแขวน); CDU ติดตั้งชั้น B1 ใต้อาคาร (Attach_TOR_2); สำรวจ+ผังติดตั้ง และแผนงานภายใน 15 วันนับถัดจากวันลงนาม; ทำงานตามช่วงเวลาที่ TOR ข้อ ๖.๓ กำหนด (วันจันทร์–ศุกร์ เวลาราชการ 08.30–16.30 น. และนอกเวลา/วันหยุด); ทดสอบและออกหนังสือรับรองการติดตั้ง; คู่มือไทย/อังกฤษ (ไฟล์ docx) + ทะเบียน Serial A4; อบรมเจ้าหน้าที่ ≥ 5 คน 1 ครั้ง",
+          "pipeLength": "not found (ใช้ท่อน้ำยาเดิม ไม่ระบุความยาวเป็นเมตร)",
+          "unitReferencePrice": {
+            "amount": null,
+            "lineTotal": 456500.0,
+            "calculatedIfEqualSplit": 41500.0,
+            "currency": "THB",
+            "status": "not found as unit price",
+            "note": "456,500÷11 = 41,500 (คำนวณ); Attach_TOR_1 ข้อ ๑๑ ให้ยอดรวมรายการ",
+            "source": null
+          },
+          "sources": [
+            {
+              "file": "69129171876/Attach_TOR_1.pdf",
+              "page": "10–11 (ตรวจจากภาพสแกน 400 dpi)",
+              "note": "ข้อ ๕.2 คุณลักษณะ; ข้อ ๑๑ วงเงินรายการ"
+            },
+            {
+              "file": "69129171876/Attach_TOR_2.pdf",
+              "page": "1–2",
+              "note": "ผังจุดติดตั้งชั้น 1 และ CDU ชั้น B1"
+            },
+            {
+              "file": "69129171876/pB0.pdf",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "systemItems": [],
+      "skuRequirements": null,
+      "skuMatches": {
+        "generatedAt": "2026-12-12T10:45:00+07:00",
+        "method": "catalog-verified",
+        "skuSource": {
+          "spreadsheetId": "1BWrus5mF_pNvhwGNyILzdvEL1q1oHba96hsiqm5oxso",
+          "tab": "Products",
+          "gid": "2112783391",
+          "sheetRetrievedAt": "12 Dec 2026, 09:56 (Asia/Bangkok)",
+          "productsJsonSha256": "031a846c91a45567cce701e4ad71a4ef51742bf9e3deaea6494785ca75820059"
+        },
+        "rankingCriteria": "ผ่านพร้อมกัน: ประเภทแขวน + BTU จริง + SEER + R-32/R-410A + 1Ph 220V + ปริมาณลม ≥ 900 CFM + เสียง ≤ 45 dBA ที่พัดลมสูงสุด โดยยืนยันจากแคตตาล็อก cat1–cat4 — แล้วจัดอันดับด้วยราคาในชีทจากน้อยไปมาก; มอก./MIT/ISO/TLS/Green Industry/RoHS2/ใบรับประกัน/หนังสือแต่งตั้งตัวแทนที่แคตตาล็อกไม่แสดง ระบุเป็นเงื่อนไขใน checklist",
+        "groups": [
+          {
+            "itemNo": 1,
+            "equipmentGroupId": "item-1",
+            "requirementSummary": "แขวน ≥ 24,000 BTU ×2 เครื่อง; SEER ≥ 13.17; เบอร์ 5 + มอก. 2134/1529 + MIT; R-32/R-410A; 1Ph 220V; FCU ≥ 900 CFM และ ≤ 45 dBA ที่พัดลมสูงสุด; โรงงาน ISO 9001/14001/45001 + TLS 8001 + Green Industry 4 + RoHS2; ยี่ห้อเดียวกันทั้ง 13 เครื่อง + หนังสือแต่งตั้งตัวแทน; ราคากลางรายการ 64,400 (≈32,200/เครื่อง คำนวณ)",
+            "fullyCompliantCount": 2,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2329",
+                "name": "PCY-SM24KAL4 / SUY-SM24VA4-TH 24225 BTU (220v)",
+                "sheetRow": 679,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetBtu": "24000",
+                "sheetSeer": "",
+                "sheetPrice": 37300,
+                "cat1": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "PCY-Series-2025-Brochures.pdf (Mitsubishi Electric Mr.SLIM, 11 หน้า)",
+                  "driveId": "1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr",
+                  "url": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
+                  "pagesUsed": "หน้า 9 ตาราง CEILING SUSPENDED (ขยายภาพ 400 dpi: Airflow low-med2-med1-high, Noise level); หน้า 11 โลโก้ มอก. 1155-2557 / มอก. 2134-2553, 1529-2561, ISO9001/14001/45001, RoHS, รับประกันคอมเพรสเซอร์ 5 ปี"
+                },
+                "verifiedSpecs": {
+                  "type": "แขวนใต้ฝ้าเพดาน (ceiling suspended) PCY-SM24KAL4-TH / SUY-SM24VA4-TH",
+                  "btu": 24225,
+                  "seer": 24.64,
+                  "energyLabel": "EGAT Label 5 Star (หน้า 9)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "1ph 220V 50Hz",
+                  "airflowCfm": "742-812-918-1024 (low-med2-med1-high)",
+                  "noiseDbA": "33-36-39-42 (low-med2-med1-high)",
+                  "tis": "โลโก้ มอก. 1155-2557 / มอก. 2134-2553, 1529-2561 (หน้า 11)",
+                  "factoryIso": "ISO9001 / ISO14001 / ISO45001 (หน้า 11)",
+                  "compressor": "แคตตาล็อกไม่ระบุชนิดคอมเพรสเซอร์",
+                  "sheetVsCatalog": "ชีทบันทึก btu 24000, SEER ว่าง, volt 0 — แคตตาล็อก 24,225 BTU, SEER 24.64, 1ph 220V (ใช้ค่าแคตตาล็อก)"
+                },
+                "checklist": [
+                  {
+                    "requirement": "ประเภทแขวน (แยกส่วน แขวนใต้ฝ้า; FCU+CDU จากโรงงานเดียวกัน; TOR ข้อ ๕.1)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Ceiling suspended (แขวนใต้ฝ้าเพดาน) PCY-SM series"
+                  },
+                  {
+                    "requirement": "BTU ≥ 24,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "24,225 BTU (แคตตาล็อก)"
+                  },
+                  {
+                    "requirement": "SEER ≥ 13.17 (TOR ข้อ ๕.1.๓; ตรวจภาพ 400 dpi)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 24.64"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "EGAT Label 5 Star (หน้า 9 ตาราง CEILING SUSPENDED)"
+                  },
+                  {
+                    "requirement": "น้ำยา R-32 หรือ R-410A (TOR ข้อ ๕.x.๕.๒ e)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "R32 (หน้า 9: สารทำความเย็น (R32))"
+                  },
+                  {
+                    "requirement": "ไฟฟ้า 1 เฟส 220 Vac 50 Hz (TOR ข้อ ๕.x.๕.๒ f)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "1ph 220V 50Hz (indoor/outdoor)"
+                  },
+                  {
+                    "requirement": "ปริมาณลม FCU ≥ 900 CFM (TOR ข้อ ๕.x.๕.๓ a)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "สูงสุด 1024 CFM (742-812-918-1024 (low-med2-med1-high))"
+                  },
+                  {
+                    "requirement": "ระดับเสียง FCU ที่พัดลมสูงสุด ≤ 45 dBA (TOR ข้อ ๕.x.๕.๓ c)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "สูงสุด 42 dB(A) (33-36-39-42 (low-med2-med1-high))"
+                  },
+                  {
+                    "requirement": "พัดลม ≥ 3 ระดับ, สวิงขึ้น-ลง, รีโมทดิจิทัลมี/ไร้สาย, แผ่นกรองถอดล้างได้ (TOR ข้อ ๕.x.๕.๓ d–e)",
+                    "result": "ผ่าน (ตามแคตตาล็อก)",
+                    "ok": true,
+                    "evidence": "พัดลม 4 ระดับ (low-med2-med1-high); Operation control: Remote control and Built-in (หน้า 9) — ชนิดแผ่นกรอง/สวิงมอเตอร์ให้ยืนยันกับเอกสารผู้ผลิต"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553 และ มอก. 1529-2561 (TOR ข้อ ๕.x.๑; ขนาดไม่เกิน 40,000 BTU ต้องมี มอก. ข้อ ๔.๒)",
+                    "result": "มีโลโก้ในแคตตาล็อก — ต้องแนบสำเนาใบรับรอง",
+                    "ok": true,
+                    "evidence": "หน้า 11: โลโก้ มอก. 1155-2557 และ มอก. 2134-2553 / 1529-2561"
+                  },
+                  {
+                    "requirement": "MIT (Made in Thailand) จาก ส.อ.ท. (TOR ข้อ ๕.x.๑)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกไม่แสดงเครื่องหมาย MiT — ต้องขอหนังสือรับรอง MIT จากผู้ผลิต/ตัวแทน"
+                  },
+                  {
+                    "requirement": "โรงงานผู้ผลิต ISO 9001 / ISO 14001 / ISO 45001 (TOR ข้อ ๕.x.๔.๑–๓)",
+                    "result": "มีโลโก้ในแคตตาล็อก — ต้องแนบสำเนาใบรับรอง",
+                    "ok": true,
+                    "evidence": "หน้า 11: ผลิตจากโรงงานที่ได้รับมาตรฐาน ISO9001, ISO14001 และ ISO45001"
+                  },
+                  {
+                    "requirement": "มรท. 8001-2566 (TLS 8001/2023) และอุตสาหกรรมสีเขียวระดับ 4 (TOR ข้อ ๕.x.๔.๔–๕)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกไม่แสดง — ต้องขอเอกสารจากผู้ผลิต"
+                  },
+                  {
+                    "requirement": "RoHS2 (TOR ข้อ ๕.x.๔.๖)",
+                    "result": "มีโลโก้ RoHS ในแคตตาล็อก — ต้องขอเอกสารยืนยัน RoHS2",
+                    "ok": null,
+                    "evidence": "หน้า 11: โลโก้ RoHS (ไม่ระบุว่าเป็น RoHS2)"
+                  },
+                  {
+                    "requirement": "ใบรับประกันเครื่อง ≥ 2 ปี และคอมเพรสเซอร์ ≥ 5 ปี จากผู้ผลิต + หนังสือแต่งตั้งตัวแทนจำหน่าย (Attach_TOR_1 ข้อ ๓.๑๕, ๔.๓–๔.๔; เอกสารประกวดราคาข้อ ๒.๑๓)",
+                    "result": "ต้องขอเอกสารจากผู้ผลิต/ตัวแทน",
+                    "ok": null,
+                    "evidence": "หน้า 11: รับประกันคอมเพรสเซอร์ 5 ปี; หนังสือแต่งตั้งตัวแทนและใบรับประกันเครื่อง 2 ปีไม่อยู่ในแคตตาล็อก"
+                  },
+                  {
+                    "requirement": "คอมเพรสเซอร์ Scroll หรือ Rotary + หน่วงเวลา (TOR ข้อ ๕.x.๕.๒ b–c)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "ตารางสเปกไม่ระบุชนิดคอมเพรสเซอร์/หน่วงเวลา"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 37300,
+                  "referencePricePerUnitUsed": 32200,
+                  "referenceLineTotalUsed": 64400,
+                  "sheetLineTotal": 74600,
+                  "marginPerUnit": -5100,
+                  "marginTotal": -10200,
+                  "note": "ส่วนต่าง = ราคากลางรวมรายการ (ยอดจาก TOR ข้อ ๑๑ / Attach_TOR_1 หน้า 10–11; ต่อหน่วย = ยอด÷จำนวน เป็นค่าคำนวณ) ลบด้วยราคาในชีท×จำนวน; ค่าลบ = ราคาชีทสูงกว่าราคากลาง; ราคากลางรวมค่าติดตั้ง รื้อถอน/ขนย้ายเครื่องเดิม ล้างท่อเดิม+ทดสอบแรงดัน ซ่อมฝ้า/ผนัง/ช่อง Service — ยังไม่หักค่าติดตั้งหากราคาชีทเป็นแค่ตัวเครื่อง"
+                },
+                "reason": null
+              },
+              {
+                "rank": 2,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2330",
+                "name": "PCY-SM30KAL4 / SUY-SM30VA4-TH 30026 BTU (220v)",
+                "sheetRow": 680,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetBtu": "30000",
+                "sheetSeer": "",
+                "sheetPrice": 41500,
+                "cat1": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "PCY-Series-2025-Brochures.pdf (Mitsubishi Electric Mr.SLIM, 11 หน้า)",
+                  "driveId": "1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr",
+                  "url": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
+                  "pagesUsed": "หน้า 9 ตาราง CEILING SUSPENDED (ขยายภาพ 400 dpi: Airflow low-med2-med1-high, Noise level); หน้า 11 โลโก้ มอก. 1155-2557 / มอก. 2134-2553, 1529-2561, ISO9001/14001/45001, RoHS, รับประกันคอมเพรสเซอร์ 5 ปี"
+                },
+                "verifiedSpecs": {
+                  "type": "แขวนใต้ฝ้าเพดาน (ceiling suspended) PCY-SM30KAL4-TH / SUY-SM30VA4-TH",
+                  "btu": 30026,
+                  "seer": 22.28,
+                  "energyLabel": "EGAT Label 5 Star (หน้า 9)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "1ph 220V 50Hz",
+                  "airflowCfm": "812-883-953-1024 (low-med2-med1-high)",
+                  "noiseDbA": "37-39-41-43 (low-med2-med1-high)",
+                  "tis": "โลโก้ มอก. 1155-2557 / มอก. 2134-2553, 1529-2561 (หน้า 11)",
+                  "factoryIso": "ISO9001 / ISO14001 / ISO45001 (หน้า 11)",
+                  "compressor": "แคตตาล็อกไม่ระบุชนิดคอมเพรสเซอร์",
+                  "sheetVsCatalog": "ชีทบันทึก btu 30000, SEER ว่าง, volt 0 — แคตตาล็อก 30,026 BTU, SEER 22.28, 1ph 220V (ใช้ค่าแคตตาล็อก)"
+                },
+                "checklist": [
+                  {
+                    "requirement": "ประเภทแขวน (แยกส่วน แขวนใต้ฝ้า; FCU+CDU จากโรงงานเดียวกัน; TOR ข้อ ๕.1)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Ceiling suspended (แขวนใต้ฝ้าเพดาน) PCY-SM series"
+                  },
+                  {
+                    "requirement": "BTU ≥ 24,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "30,026 BTU (แคตตาล็อก)"
+                  },
+                  {
+                    "requirement": "SEER ≥ 13.17 (TOR ข้อ ๕.1.๓; ตรวจภาพ 400 dpi)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 22.28"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "EGAT Label 5 Star (หน้า 9 ตาราง CEILING SUSPENDED)"
+                  },
+                  {
+                    "requirement": "น้ำยา R-32 หรือ R-410A (TOR ข้อ ๕.x.๕.๒ e)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "R32 (หน้า 9: สารทำความเย็น (R32))"
+                  },
+                  {
+                    "requirement": "ไฟฟ้า 1 เฟส 220 Vac 50 Hz (TOR ข้อ ๕.x.๕.๒ f)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "1ph 220V 50Hz (indoor/outdoor)"
+                  },
+                  {
+                    "requirement": "ปริมาณลม FCU ≥ 900 CFM (TOR ข้อ ๕.x.๕.๓ a)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "สูงสุด 1024 CFM (812-883-953-1024 (low-med2-med1-high))"
+                  },
+                  {
+                    "requirement": "ระดับเสียง FCU ที่พัดลมสูงสุด ≤ 45 dBA (TOR ข้อ ๕.x.๕.๓ c)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "สูงสุด 43 dB(A) (37-39-41-43 (low-med2-med1-high))"
+                  },
+                  {
+                    "requirement": "พัดลม ≥ 3 ระดับ, สวิงขึ้น-ลง, รีโมทดิจิทัลมี/ไร้สาย, แผ่นกรองถอดล้างได้ (TOR ข้อ ๕.x.๕.๓ d–e)",
+                    "result": "ผ่าน (ตามแคตตาล็อก)",
+                    "ok": true,
+                    "evidence": "พัดลม 4 ระดับ (low-med2-med1-high); Operation control: Remote control and Built-in (หน้า 9) — ชนิดแผ่นกรอง/สวิงมอเตอร์ให้ยืนยันกับเอกสารผู้ผลิต"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553 และ มอก. 1529-2561 (TOR ข้อ ๕.x.๑; ขนาดไม่เกิน 40,000 BTU ต้องมี มอก. ข้อ ๔.๒)",
+                    "result": "มีโลโก้ในแคตตาล็อก — ต้องแนบสำเนาใบรับรอง",
+                    "ok": true,
+                    "evidence": "หน้า 11: โลโก้ มอก. 1155-2557 และ มอก. 2134-2553 / 1529-2561"
+                  },
+                  {
+                    "requirement": "MIT (Made in Thailand) จาก ส.อ.ท. (TOR ข้อ ๕.x.๑)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกไม่แสดงเครื่องหมาย MiT — ต้องขอหนังสือรับรอง MIT จากผู้ผลิต/ตัวแทน"
+                  },
+                  {
+                    "requirement": "โรงงานผู้ผลิต ISO 9001 / ISO 14001 / ISO 45001 (TOR ข้อ ๕.x.๔.๑–๓)",
+                    "result": "มีโลโก้ในแคตตาล็อก — ต้องแนบสำเนาใบรับรอง",
+                    "ok": true,
+                    "evidence": "หน้า 11: ผลิตจากโรงงานที่ได้รับมาตรฐาน ISO9001, ISO14001 และ ISO45001"
+                  },
+                  {
+                    "requirement": "มรท. 8001-2566 (TLS 8001/2023) และอุตสาหกรรมสีเขียวระดับ 4 (TOR ข้อ ๕.x.๔.๔–๕)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกไม่แสดง — ต้องขอเอกสารจากผู้ผลิต"
+                  },
+                  {
+                    "requirement": "RoHS2 (TOR ข้อ ๕.x.๔.๖)",
+                    "result": "มีโลโก้ RoHS ในแคตตาล็อก — ต้องขอเอกสารยืนยัน RoHS2",
+                    "ok": null,
+                    "evidence": "หน้า 11: โลโก้ RoHS (ไม่ระบุว่าเป็น RoHS2)"
+                  },
+                  {
+                    "requirement": "ใบรับประกันเครื่อง ≥ 2 ปี และคอมเพรสเซอร์ ≥ 5 ปี จากผู้ผลิต + หนังสือแต่งตั้งตัวแทนจำหน่าย (Attach_TOR_1 ข้อ ๓.๑๕, ๔.๓–๔.๔; เอกสารประกวดราคาข้อ ๒.๑๓)",
+                    "result": "ต้องขอเอกสารจากผู้ผลิต/ตัวแทน",
+                    "ok": null,
+                    "evidence": "หน้า 11: รับประกันคอมเพรสเซอร์ 5 ปี; หนังสือแต่งตั้งตัวแทนและใบรับประกันเครื่อง 2 ปีไม่อยู่ในแคตตาล็อก"
+                  },
+                  {
+                    "requirement": "คอมเพรสเซอร์ Scroll หรือ Rotary + หน่วงเวลา (TOR ข้อ ๕.x.๕.๒ b–c)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "ตารางสเปกไม่ระบุชนิดคอมเพรสเซอร์/หน่วงเวลา"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 41500,
+                  "referencePricePerUnitUsed": 32200,
+                  "referenceLineTotalUsed": 64400,
+                  "sheetLineTotal": 83000,
+                  "marginPerUnit": -9300,
+                  "marginTotal": -18600,
+                  "note": "ส่วนต่าง = ราคากลางรวมรายการ (ยอดจาก TOR ข้อ ๑๑ / Attach_TOR_1 หน้า 10–11; ต่อหน่วย = ยอด÷จำนวน เป็นค่าคำนวณ) ลบด้วยราคาในชีท×จำนวน; ค่าลบ = ราคาชีทสูงกว่าราคากลาง; ราคากลางรวมค่าติดตั้ง รื้อถอน/ขนย้ายเครื่องเดิม ล้างท่อเดิม+ทดสอบแรงดัน ซ่อมฝ้า/ผนัง/ช่อง Service — ยังไม่หักค่าติดตั้งหากราคาชีทเป็นแค่ตัวเครื่อง"
+                },
+                "reason": null
+              }
+            ],
+            "nearMisses": [
+              {
+                "apid": "APID-1520",
+                "name": "CFH-32IVSA24 / CCS-32IVSA24-H 25200 BTU (220v)",
+                "sheetRow": 566,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 26200,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "reason": "Central Air CFH-32IVSA24: 25,200 BTU, SEER 18.73, 45 dB(A) ผ่าน, มี MiT + ISO 9001/14001/45001 ในแคตตาล็อก แต่ Air Flow 820 CFM < 900 CFM",
+                "verifiedFrom": "Central Air IVSA Floor & Ceiling Inverter catalog 2024 (2 หน้า)"
+              },
+              {
+                "apid": "APID-2846",
+                "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
+                "sheetRow": 567,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 30100,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "reason": "Central Air CFH-32IVSA30 (ถ้าเสนอขนาดใหญ่กว่าในรายการ 1): 30,700 BTU, SEER 17.09, 1,000 CFM ผ่าน, มี MiT แต่ Sound Level สูงสุด 46 dB(A) > 45 dBA (เกิน 1 dB)",
+                "verifiedFrom": "Central Air IVSA Floor & Ceiling Inverter catalog 2024 (2 หน้า)"
+              },
+              {
+                "apid": "APID-262",
+                "name": "PCY-M24KAL2 / SUY-M24VA2-TH 24225 BTU ไฟ 220v",
+                "sheetRow": 669,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 31600,
+                "cat1": "https://drive.google.com/file/d/1og3_hPfB_ZlWS3KR5wj_PXAwkO0ggFP2/view?usp=sharing",
+                "reason": "Mitsubishi Electric PCY-M24KAL2: 24,225 BTU, เสียงสูงสุด 42 dB(A) ผ่าน แต่ลมสูงสุด 775 CFM < 900 CFM",
+                "verifiedFrom": "Mitsubishi Electric PCY-M (KAL2) catalog (3 หน้า)"
+              },
+              {
+                "apid": "APID-263",
+                "name": "PCY-M30KAL2 / SUY-M30VA2-TH 30026 BTU ไฟ 220v",
+                "sheetRow": 670,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 35100,
+                "cat1": "https://drive.google.com/file/d/1og3_hPfB_ZlWS3KR5wj_PXAwkO0ggFP2/view?usp=sharing",
+                "reason": "Mitsubishi Electric PCY-M30KAL2 (ถ้าเสนอขนาดใหญ่กว่า): 30,026 BTU, ลมสูงสุด 1,060 CFM ผ่าน แต่เสียงสูงสุด 46 dB(A) > 45 dBA",
+                "verifiedFrom": "Mitsubishi Electric PCY-M (KAL2) catalog (3 หน้า)"
+              }
+            ],
+            "closestNonCompliant": [
+              {
+                "apid": "APID-242",
+                "name": "AUV24 TRAA2T 24000 BTU",
+                "sheetRow": 635,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 22000,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "reason": "Hisense AUV24TRAA2T ถูกที่สุดที่มีแคตตาล็อก: 24,000 BTU SEER 18.77 แต่ลม Hi 705 CFM < 900 และเสียง Hi 48 dB(A) > 45",
+                "verifiedFrom": "Hisense LCAC Catalog (TH Edit, 15 หน้า)"
+              },
+              {
+                "apid": "APID-288",
+                "name": "TC-24CE1P 24000 BTU",
+                "sheetRow": 727,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 24800,
+                "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
+                "reason": "TCL TC-24CE1P: 24,000 BTU (SEER ชีท 17.20) แต่เสียง Turbo/High 64/61 dB(A) > 45 และแคตตาล็อกไม่ระบุปริมาณลม",
+                "verifiedFrom": "TCL Floor & Ceiling (แคตตาล็อกภาพ 1 หน้า)"
+              },
+              {
+                "apid": "APID-198",
+                "name": "42TGEV0241CP / 38TGEV0241A1 24200 BTU ไฟ 220V (รีโมทแยก)",
+                "sheetRow": 552,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 28300,
+                "cat1": "https://drive.google.com/file/d/1kpcZE_9blF9LyvXtY9sV5He88_OWvsB_/view?usp=drive_link",
+                "reason": "Carrier 42TGEV0241CP: 24,200 BTU SEER ชีท 17.80 — ยังไม่ยืนยัน: ไฟล์แคตตาล็อก cat1 ใหญ่เกิน 100 MB ดึงผ่าน Drive connector ไม่ได้ (ไม่ทราบ CFM/dBA)"
+              },
+              {
+                "apid": "APID-269",
+                "name": "FDE71YA-W1 / FDC71YNA-W1 25087 BTU (220v)",
+                "sheetRow": 692,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 33600,
+                "cat1": "https://drive.google.com/file/d/1Q3eHpJ_Vi7ose9dLrfa8ElgzGSH-wovx/view?usp=drive_link",
+                "reason": "MHI FDE71YA-W1: 25,087 BTU SEER 19.99 แต่ลม P-Hi 20 m³/min ≈ 706 CFM < 900 และเสียง P-Hi 47 dB(A) > 45",
+                "verifiedFrom": "Mitsubishi Heavy Industries FDE (YA) catalog"
+              }
+            ],
+            "note": "เกณฑ์รอบนี้ (TOR Attach_TOR_1 ข้อ ๕.๑): ประเภทแขวน + BTU จริง ≥ 24,000 + SEER ≥ 13.17 + R-32/R-410A + 1Ph 220V + ปริมาณลม ≥ 900 CFM + เสียง ≤ 45 dBA ที่พัดลมสูงสุด ต้องผ่านและยืนยันจากแคตตาล็อก แล้วเรียงตามราคาในชีท; มอก./MIT/ISO/TLS/Green Industry/RoHS2/ใบรับประกัน/หนังสือแต่งตั้งตัวแทนที่แคตตาล็อกไม่แสดงเป็นเงื่อนไขใน checklist (ต้องขอเอกสาร) ไม่ใช้ตัดออก (แนวทางเดียวกับ APB-004/007). ข้อ CFM และ dBA ทำให้รุ่นราคาถูก (Hisense, TCL, Central IVSA24, PCY-M24) ตกเกณฑ์. ยี่ห้อเดียวกันทั้งชุด (ข้อ ๒.๑๓): ถ้าเสนอ Mitsubishi Electric PCY-SM ต้องใช้ PCY-SM ทั้ง 2 รายการ. ช่องว่างข้อมูลชีท (ไม่มีลิงก์ cat1 จึงไม่นับยืนยัน): APID-245 Midea ME-24CRN8-PC5 แถว 641 (19,800฿), APID-271 Saijo SSU-25 แถว 706 (20,000฿), APID-224 Haier HCFU-25ASR32F แถว 620 (20,500฿), APID-2829 AUX ALCF-24/4DR3FA-T แถว 522 (23,200฿; แคตตาล็อก AUX ของ APID-1927 แสดง ALCF-24 ลม SH 1,400 m³/h ≈ 824 CFM, 47 dB(A) — ไม่ผ่านอยู่แล้ว), APID-186 Carrier 42TGV0241CP แถว 541 (31,300฿). Daikin APID-2317 FHNQ24MV2S แถว 584 (27,100฿) cat1 เป็นโฟลเดอร์ Drive — ยังไม่ได้เปิดยืนยัน."
+          },
+          {
+            "itemNo": 2,
+            "equipmentGroupId": "item-2",
+            "requirementSummary": "แขวน ≥ 30,000 BTU ×11 เครื่อง; SEER ≥ 13.13; เบอร์ 5 + มอก. 2134/1529 + MIT; R-32/R-410A; 1Ph 220V; FCU ≥ 900 CFM และ ≤ 45 dBA ที่พัดลมสูงสุด; โรงงาน ISO 9001/14001/45001 + TLS 8001 + Green Industry 4 + RoHS2; ยี่ห้อเดียวกันทั้ง 13 เครื่อง; ราคากลางรายการ 456,500 (=41,500/เครื่อง คำนวณ)",
+            "fullyCompliantCount": 1,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2330",
+                "name": "PCY-SM30KAL4 / SUY-SM30VA4-TH 30026 BTU (220v)",
+                "sheetRow": 680,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetBtu": "30000",
+                "sheetSeer": "",
+                "sheetPrice": 41500,
+                "cat1": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "PCY-Series-2025-Brochures.pdf (Mitsubishi Electric Mr.SLIM, 11 หน้า)",
+                  "driveId": "1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr",
+                  "url": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
+                  "pagesUsed": "หน้า 9 ตาราง CEILING SUSPENDED (ขยายภาพ 400 dpi: Airflow low-med2-med1-high, Noise level); หน้า 11 โลโก้ มอก. 1155-2557 / มอก. 2134-2553, 1529-2561, ISO9001/14001/45001, RoHS, รับประกันคอมเพรสเซอร์ 5 ปี"
+                },
+                "verifiedSpecs": {
+                  "type": "แขวนใต้ฝ้าเพดาน (ceiling suspended) PCY-SM30KAL4-TH / SUY-SM30VA4-TH",
+                  "btu": 30026,
+                  "seer": 22.28,
+                  "energyLabel": "EGAT Label 5 Star (หน้า 9)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "1ph 220V 50Hz",
+                  "airflowCfm": "812-883-953-1024 (low-med2-med1-high)",
+                  "noiseDbA": "37-39-41-43 (low-med2-med1-high)",
+                  "tis": "โลโก้ มอก. 1155-2557 / มอก. 2134-2553, 1529-2561 (หน้า 11)",
+                  "factoryIso": "ISO9001 / ISO14001 / ISO45001 (หน้า 11)",
+                  "compressor": "แคตตาล็อกไม่ระบุชนิดคอมเพรสเซอร์",
+                  "sheetVsCatalog": "ชีทบันทึก btu 30000, SEER ว่าง, volt 0 — แคตตาล็อก 30,026 BTU, SEER 22.28, 1ph 220V (ใช้ค่าแคตตาล็อก)"
+                },
+                "checklist": [
+                  {
+                    "requirement": "ประเภทแขวน (แยกส่วน แขวนใต้ฝ้า; FCU+CDU จากโรงงานเดียวกัน; TOR ข้อ ๕.2)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Ceiling suspended (แขวนใต้ฝ้าเพดาน) PCY-SM series"
+                  },
+                  {
+                    "requirement": "BTU ≥ 30,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "30,026 BTU (แคตตาล็อก)"
+                  },
+                  {
+                    "requirement": "SEER ≥ 13.13 (TOR ข้อ ๕.2.๓; ตรวจภาพ 400 dpi)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 22.28"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "EGAT Label 5 Star (หน้า 9 ตาราง CEILING SUSPENDED)"
+                  },
+                  {
+                    "requirement": "น้ำยา R-32 หรือ R-410A (TOR ข้อ ๕.x.๕.๒ e)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "R32 (หน้า 9: สารทำความเย็น (R32))"
+                  },
+                  {
+                    "requirement": "ไฟฟ้า 1 เฟส 220 Vac 50 Hz (TOR ข้อ ๕.x.๕.๒ f)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "1ph 220V 50Hz (indoor/outdoor)"
+                  },
+                  {
+                    "requirement": "ปริมาณลม FCU ≥ 900 CFM (TOR ข้อ ๕.x.๕.๓ a)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "สูงสุด 1024 CFM (812-883-953-1024 (low-med2-med1-high))"
+                  },
+                  {
+                    "requirement": "ระดับเสียง FCU ที่พัดลมสูงสุด ≤ 45 dBA (TOR ข้อ ๕.x.๕.๓ c)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "สูงสุด 43 dB(A) (37-39-41-43 (low-med2-med1-high))"
+                  },
+                  {
+                    "requirement": "พัดลม ≥ 3 ระดับ, สวิงขึ้น-ลง, รีโมทดิจิทัลมี/ไร้สาย, แผ่นกรองถอดล้างได้ (TOR ข้อ ๕.x.๕.๓ d–e)",
+                    "result": "ผ่าน (ตามแคตตาล็อก)",
+                    "ok": true,
+                    "evidence": "พัดลม 4 ระดับ (low-med2-med1-high); Operation control: Remote control and Built-in (หน้า 9) — ชนิดแผ่นกรอง/สวิงมอเตอร์ให้ยืนยันกับเอกสารผู้ผลิต"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553 และ มอก. 1529-2561 (TOR ข้อ ๕.x.๑; ขนาดไม่เกิน 40,000 BTU ต้องมี มอก. ข้อ ๔.๒)",
+                    "result": "มีโลโก้ในแคตตาล็อก — ต้องแนบสำเนาใบรับรอง",
+                    "ok": true,
+                    "evidence": "หน้า 11: โลโก้ มอก. 1155-2557 และ มอก. 2134-2553 / 1529-2561"
+                  },
+                  {
+                    "requirement": "MIT (Made in Thailand) จาก ส.อ.ท. (TOR ข้อ ๕.x.๑)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกไม่แสดงเครื่องหมาย MiT — ต้องขอหนังสือรับรอง MIT จากผู้ผลิต/ตัวแทน"
+                  },
+                  {
+                    "requirement": "โรงงานผู้ผลิต ISO 9001 / ISO 14001 / ISO 45001 (TOR ข้อ ๕.x.๔.๑–๓)",
+                    "result": "มีโลโก้ในแคตตาล็อก — ต้องแนบสำเนาใบรับรอง",
+                    "ok": true,
+                    "evidence": "หน้า 11: ผลิตจากโรงงานที่ได้รับมาตรฐาน ISO9001, ISO14001 และ ISO45001"
+                  },
+                  {
+                    "requirement": "มรท. 8001-2566 (TLS 8001/2023) และอุตสาหกรรมสีเขียวระดับ 4 (TOR ข้อ ๕.x.๔.๔–๕)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกไม่แสดง — ต้องขอเอกสารจากผู้ผลิต"
+                  },
+                  {
+                    "requirement": "RoHS2 (TOR ข้อ ๕.x.๔.๖)",
+                    "result": "มีโลโก้ RoHS ในแคตตาล็อก — ต้องขอเอกสารยืนยัน RoHS2",
+                    "ok": null,
+                    "evidence": "หน้า 11: โลโก้ RoHS (ไม่ระบุว่าเป็น RoHS2)"
+                  },
+                  {
+                    "requirement": "ใบรับประกันเครื่อง ≥ 2 ปี และคอมเพรสเซอร์ ≥ 5 ปี จากผู้ผลิต + หนังสือแต่งตั้งตัวแทนจำหน่าย (Attach_TOR_1 ข้อ ๓.๑๕, ๔.๓–๔.๔; เอกสารประกวดราคาข้อ ๒.๑๓)",
+                    "result": "ต้องขอเอกสารจากผู้ผลิต/ตัวแทน",
+                    "ok": null,
+                    "evidence": "หน้า 11: รับประกันคอมเพรสเซอร์ 5 ปี; หนังสือแต่งตั้งตัวแทนและใบรับประกันเครื่อง 2 ปีไม่อยู่ในแคตตาล็อก"
+                  },
+                  {
+                    "requirement": "คอมเพรสเซอร์ Scroll หรือ Rotary + หน่วงเวลา (TOR ข้อ ๕.x.๕.๒ b–c)",
+                    "result": "ยืนยันไม่ได้จากแคตตาล็อก",
+                    "ok": null,
+                    "evidence": "ตารางสเปกไม่ระบุชนิดคอมเพรสเซอร์/หน่วงเวลา"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 41500,
+                  "referencePricePerUnitUsed": 41500,
+                  "referenceLineTotalUsed": 456500,
+                  "sheetLineTotal": 456500,
+                  "marginPerUnit": 0,
+                  "marginTotal": 0,
+                  "note": "ส่วนต่าง = ราคากลางรวมรายการ (ยอดจาก TOR ข้อ ๑๑ / Attach_TOR_1 หน้า 10–11; ต่อหน่วย = ยอด÷จำนวน เป็นค่าคำนวณ) ลบด้วยราคาในชีท×จำนวน; ค่าลบ = ราคาชีทสูงกว่าราคากลาง; ราคากลางรวมค่าติดตั้ง รื้อถอน/ขนย้ายเครื่องเดิม ล้างท่อเดิม+ทดสอบแรงดัน ซ่อมฝ้า/ผนัง/ช่อง Service — ยังไม่หักค่าติดตั้งหากราคาชีทเป็นแค่ตัวเครื่อง"
+                },
+                "reason": null
+              }
+            ],
+            "nearMisses": [
+              {
+                "apid": "APID-2846",
+                "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
+                "sheetRow": 567,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 30100,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "reason": "Central Air CFH-32IVSA30: 30,700 BTU, SEER 17.09, 1,000 CFM ผ่าน, มี MiT + ISO 9001/14001/45001 แต่เสียงสูงสุด 46 dB(A) > 45 dBA (เกิน 1 dB) — ถ้าหน่วยงานยอมรับ/ชี้แจงได้ จะเป็นตัวเลือกกำไรสูง (30,100฿ vs 41,500฿)",
+                "verifiedFrom": "Central Air IVSA Floor & Ceiling Inverter catalog 2024 (2 หน้า)"
+              },
+              {
+                "apid": "APID-263",
+                "name": "PCY-M30KAL2 / SUY-M30VA2-TH 30026 BTU ไฟ 220v",
+                "sheetRow": 670,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 35100,
+                "cat1": "https://drive.google.com/file/d/1og3_hPfB_ZlWS3KR5wj_PXAwkO0ggFP2/view?usp=sharing",
+                "reason": "Mitsubishi Electric PCY-M30KAL2: 30,026 BTU, ลมสูงสุด 1,060 CFM ผ่าน แต่เสียงสูงสุด 46 dB(A) > 45 dBA",
+                "verifiedFrom": "Mitsubishi Electric PCY-M (KAL2) catalog (3 หน้า)"
+              },
+              {
+                "apid": "APID-1316",
+                "name": "CFH-32IVSA36 / CCS-32IVSA36-H 36800 BTU (220v)",
+                "sheetRow": 568,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 35000,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "reason": "Central Air CFH-32IVSA36: 36,800 BTU, SEER 18.19, 1,200 CFM แต่เสียงสูงสุด 46 dB(A) > 45",
+                "verifiedFrom": "Central Air IVSA Floor & Ceiling Inverter catalog 2024 (2 หน้า)"
+              }
+            ],
+            "closestNonCompliant": [
+              {
+                "apid": "APID-241",
+                "name": "AUV30 TRBA2T 30000 BTU",
+                "sheetRow": 636,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 28100,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "reason": "Hisense AUV30TRBA2T ถูกที่สุดที่มีแคตตาล็อก: 30,000 BTU SEER 16.92 แต่ลม Hi 883 CFM < 900 และเสียง Hi 51 dB(A) > 45",
+                "verifiedFrom": "Hisense LCAC Catalog (TH Edit, 15 หน้า)"
+              },
+              {
+                "apid": "APID-289",
+                "name": "TC-30CE1P 30000 BTU",
+                "sheetRow": 728,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 30200,
+                "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
+                "reason": "TCL TC-30CE1P: 30,000 BTU แต่เสียง Turbo/High 63/61 dB(A) > 45 (แคตตาล็อกไม่ระบุปริมาณลม)",
+                "verifiedFrom": "TCL Floor & Ceiling (แคตตาล็อกภาพ 1 หน้า)"
+              },
+              {
+                "apid": "APID-244",
+                "name": "AUV36 TRCA2T 38500 BTU",
+                "sheetRow": 637,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 30500,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "reason": "Hisense AUV36TRCA2T: 38,500 BTU, ลม 1,205 CFM แต่เสียง Hi 53 dB(A) > 45",
+                "verifiedFrom": "Hisense LCAC Catalog (TH Edit, 15 หน้า)"
+              },
+              {
+                "apid": "APID-1927",
+                "name": "ALCF-36/4DR3FA-T / AL-36/4DR3A-T(U) 38000 BTU (220v)",
+                "sheetRow": 524,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 32000,
+                "cat1": "https://drive.google.com/file/d/1K0fNF_7ufuse9NAbCHIE6_MG5VapdYNj/view?usp=drive_link",
+                "reason": "AUX ALCF-36/4DR3FA-T: 38,000 BTU, ลม SH 1,900 m³/h ≈ 1,118 CFM แต่เสียง SH 50 dB(A) > 45",
+                "verifiedFrom": "AUX ALCF catalog"
+              },
+              {
+                "apid": "APID-2331",
+                "name": "PCY-SM36KAL4 / PUY-SM36VKA4-TH 36167 BTU (220v)",
+                "sheetRow": 681,
+                "sheetRowAsOf": "2026-12-12",
+                "sheetPrice": 49700,
+                "cat1": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
+                "reason": "Mitsubishi Electric PCY-SM36KAL4: 36,167 BTU, ลม 1,201 CFM แต่เสียงสูงสุด 48 dB(A) > 45",
+                "verifiedFrom": "PCY-Series-2025-Brochures.pdf (Mitsubishi Electric Mr.SLIM, 11 หน้า)"
+              }
+            ],
+            "note": "เกณฑ์รอบนี้ (TOR Attach_TOR_1 ข้อ ๕.๒): ประเภทแขวน + BTU จริง ≥ 30,000 + SEER ≥ 13.13 (ตรวจภาพ 400 dpi: ๑๓.๑๓ — รายการ 1 คือ ๑๓.๑๗) + R-32/R-410A + 1Ph 220V + ลม ≥ 900 CFM + เสียง ≤ 45 dBA ที่พัดลมสูงสุด ยืนยันจากแคตตาล็อก แล้วเรียงตามราคาในชีท; ใบรับรองที่แคตตาล็อกไม่แสดงอยู่ใน checklist. มีรุ่นผ่านครบเพียง 1 รุ่น (PCY-SM30KAL4 ราคาชีท = ราคากลางต่อเครื่อง ส่วนต่าง 0 ก่อนหักค่าติดตั้ง). ช่องว่างข้อมูลชีท (ไม่มีลิงก์ cat1): APID-273 Saijo SSU-30 แถว 708 (24,000฿), APID-246 Midea ME-30CRN8-PC4 แถว 642 (24,900฿), APID-225 Haier HCFU-30ASR32F แถว 622 (25,600฿), APID-2830 AUX ALCF-30/4DR3FA-T แถว 523 (29,600฿; แคตตาล็อก AUX แสดง ALCF-30 ลม SH 1,450 m³/h ≈ 853 CFM, 48 dB(A) — ไม่ผ่านอยู่แล้ว). Daikin APID-2318 FHNQ30MAV2S แถว 586 (33,400฿) cat1 เป็นโฟลเดอร์ Drive — ยังไม่ได้เปิดยืนยัน."
+          }
+        ]
+      },
+      "docs": [
+        "annoudoc_2600400002_69129171876.pdf",
+        "doc_2600400002_69129171876.pdf",
+        "tor_69129171876_84131934-e8f9-4f23-8de2-e63443255af7.pdf",
+        "Attach_TOR_1.pdf",
+        "Attach_TOR_2.pdf",
+        "pB0.pdf",
+        "bidding noltice.pdf",
+        "Document Part1.pdf",
+        "Document Part2.pdf",
+        "quotation.pdf",
+        "contract_01.pdf",
+        "definition_1.pdf",
+        "definition_2.pdf",
+        "performance.pdf",
+        "Advance Payment Bond.pdf",
+        "Bid Bond.pdf",
+        "Performance Bond.pdf",
+        "action_plan.xlsx"
+      ],
+      "folder": "files/69129171876/",
+      "source": "e-GP 69129171876",
+      "specs": {
+        "ประเภทแอร์": "รายการ 1 · แขวน ×2; รายการ 2 · แขวน ×11",
+        "BTU": "≥24,000×2; ≥30,000×11",
+        "สายไฟ": "ไม่ระบุในเอกสาร",
+        "ค่า SEER": "13.17 (รายการ 1); 13.13 (รายการ 2)",
+        "ระยะท่อน้ำยา": "ใช้ท่อเดิม (ล้าง+ทดสอบแรงดัน 400–550 PSI ≥ 4 ชม.)",
+        "ฉนวนหุ้มท่อน้ำยา": "ซ่อมเมื่อพบชำรุด",
+        "ลูก circuit ควบคุมแอร์": "ไม่ระบุในเอกสาร",
+        "แรงลม": "FCU ≥ 900 CFM (ทั้ง 2 รายการ)",
+        "เสียง": "≤ 45 dBA ที่พัดลมสูงสุด",
+        "Remote": "ชุดควบคุมดิจิทัล มีสายหรือไร้สาย",
+        "อุณหภูมิ": "ไม่ระบุในเอกสาร",
+        "การควบคุมอุณหภูมิ": "ไม่ระบุในเอกสาร",
+        "บาน swing / Auto": "มอเตอร์สวิง + บานส่ายลมขึ้น-ลง",
+        "พัดลม": "≥ 3 ระดับ (Low-Mid-High)",
+        "แผ่นกรอง": "ถอดล้างได้",
+        "คอมเพรสเซอร์": "Scroll หรือ Rotary + หน่วงเวลา + overload",
+        "น้ำยา": "R-32 หรือ R-410A",
+        "ไฟฟ้า": "1 Phase 220 Vac 50 Hz",
+        "ระบบฟอกอากาศ": "ไม่ระบุในเอกสาร"
+      },
+      "qual": {
+        "juristicPersonOnly": true,
+        "pastWork": "ผลงานประเภทเดียวกัน ≥ 1 สัญญา มูลค่าไม่น้อยกว่า 250,000 บาท เป็นคู่สัญญาโดยตรงกับส่วนราชการ/หน่วยงานของรัฐ หรือหน่วยงานเอกชนที่น่าเชื่อถือ + สำเนาสัญญาและหนังสือรับรองผลงาน (เอกสารประกวดราคาข้อ ๒.๑๔ หน้า 5; Attach_TOR_1 ข้อ ๓.๑๔)",
+        "dealerAppointment": "หนังสือแต่งตั้งตัวแทนจำหน่ายจากผู้ผลิตหรือผู้แทนในประเทศ ยื่นพร้อมข้อเสนอ ยี่ห้อเดียวกันทั้งหมด (ข้อ ๒.๑๓ หน้า 5; TOR ข้อ ๓.๑๕)",
+        "netWorth": "มูลค่าสุทธิของกิจการตามเกณฑ์เอกสารประกวดราคาข้อ ๒.๑๒",
+        "catalogs": "แคตตาล็อกครบถ้วน + สำเนาใบรับรอง มอก./ฉลากเบอร์ 5 + เอกสารรับประกันจากผู้ผลิต (Attach_TOR_1 ข้อ ๔.๑–๔.๔); ส่งต้นฉบับภายใน 1 วันเมื่อร้องขอ"
+      },
+      "eval": {
+        "criterion": "price",
+        "note": "เอกสารประกวดราคาข้อ ๕.๒ (หน้า 10) พิจารณา \"ราคาต่อรายการ\" แต่ Attach_TOR_1 ข้อ ๑๐.๑ ระบุพิจารณาจากราคารวม — ขัดกัน; สิทธิพิเศษ SMEs ร้อยละ 10 และ Made in Thailand ร้อยละ 5 (ข้อ ๕.๘ และ ๕.๙ หน้า 11)"
+      },
+      "security": {
+        "bidBond": "ไม่พบข้อกำหนดหลักประกันการเสนอราคา",
+        "performanceBond": "ร้อยละ 5 ของราคาค่าพัสดุ วางภายใน 7 วันนับถัดจากวันได้รับแจ้ง (เอกสารประกวดราคาข้อ ๖.๒ หน้า 11–12)"
+      },
+      "delivery": "ณ สำนักงานศาลปกครองขอนแก่น ภายใน 90 วัน — จุดเริ่มนับขัดกัน: เอกสารประกวดราคาข้อ ๔.๓ / e-GP TOR ข้อ ๔ นับจากหนังสือแจ้งให้ส่งมอบ/เริ่มงาน แต่ Attach_TOR_1 ข้อ ๙ และ ๑๒ นับจากหนังสืออนุญาตให้เข้าพื้นที่; จ่ายเงินงวดเดียว",
+      "otherTerms": {
+        "price_validity_days": 90,
+        "delivery_days": 90,
+        "defect_warranty": "บริการ onsite 2 ปี; เครื่อง ≥ 2 ปี (ไม่รวมคอมเพรสเซอร์); คอมเพรสเซอร์ ≥ 5 ปี; ตรวจเช็ค/ล้างทุก 6 เดือนตลอด 2 ปี; ซ่อมภายใน 15 วัน",
+        "compressor_warranty_years": 5,
+        "penalty": "ขัดกัน: ร้อยละ 0.10 ต่อวัน (เอกสารประกวดราคาข้อ ๘ หน้า 12; e-GP TOR ข้อ ๗ หน้า 3) vs ร้อยละ 0.20 ต่อวัน (Attach_TOR_1 ข้อ ๑๓, ตรวจจากภาพ 400 dpi) — ควรถามหน่วยงาน/คิดต้นทุนที่ 0.20",
+        "selection": "เกณฑ์ราคา (ข้อ ๕.๒ ราคาต่อรายการ vs Attach_TOR_1 ข้อ ๑๐.๑ ราคารวม)",
+        "payment": "งวดเดียว",
+        "delivery_place": "ณ สำนักงานศาลปกครองขอนแก่น (ไม่ระบุที่อยู่)",
+        "budget_condition": "ลงนามสัญญาได้เมื่อได้รับอนุมัติงบประมาณปี 2570 (ข้อ ๑๐.๑ หน้า 13)",
+        "pB0_vs_TOR_type_wording": "เอกสารประกวดราคา/ป้ายงบใช้ \"แบบตั้งพื้นหรือแบบแขวน ขนาด ๒๔,๐๐๐/๓๐,๐๐๐ บีทียู\" แต่ TOR ข้อ ๕ ใช้ \"ชนิดแขวน ขนาดไม่น้อยกว่า\" และกำหนดช่อง Service เฉพาะแบบแขวน — ใช้ชนิดแขวนเป็นข้อกำหนด",
+        "tor_draft_page": "Attach_TOR_1 หน้า 2 เป็นหน้า 1 ฉบับมีตรา \"-ร่าง-\" (ถ้อยคำต่างเล็กน้อย) — ใช้หน้า 1 ฉบับจริง",
+        "manual_training": "คู่มือไทย/อังกฤษไฟล์ docx + ทะเบียน Serial A4; อบรม ≥ 5 คน 1 ครั้ง",
+        "work_plan_days": 15,
+        "bid_bond": "ไม่พบข้อกำหนดหลักประกันการเสนอราคา",
+        "performance_bond": "ร้อยละ 5 ภายใน 7 วัน"
+      },
+      "next": null,
+      "risk": null,
+      "confidence": "สกัดจากเอกสาร e-GP ฉบับจริงที่ดาวน์โหลด 12 ธ.ค. 2569 (ประกาศ + เอกสารประกวดราคา 14 หน้า + e-GP TOR 3 หน้า อ่านจากข้อความ; Attach_TOR_1 11 หน้า/Attach_TOR_2 2 หน้า/pB0 เป็นภาพสแกน อ่านด้วย OCR และตรวจตัวเลขสำคัญจากภาพ 400 dpi: SEER 13.17/13.13, 900 CFM, 45 dBA, วงเงินรายการ, ค่าปรับ 0.20, ล้างทุก 6 เดือน, 60/50 ตร.ม., 400–550 PSI ≥ 4 ชม.); SKU top 3 ยืนยันจากแคตตาล็อก cat1 (รายละเอียดใน skuMatches)",
+      "notes": null,
+      "sources": [
+        {
+          "file": "69129171876/annoudoc_2600400002_69129171876.pdf",
+          "page": "1-2",
+          "note": "ประกาศเชิญชวน 11 ธ.ค. 2569; วงเงิน ๕๒๐,๙๐๐; ยื่น ๒๒ ธ.ค. ๒๕๖๙ ๐๙.๐๐–๑๒.๐๐ น."
+        },
+        {
+          "file": "69129171876/doc_2600400002_69129171876.pdf",
+          "page": "1-14",
+          "note": "เอกสารประกวดราคาเลขที่ ๒/๒๕๗๐"
+        },
+        {
+          "file": "69129171876/tor_69129171876_84131934-e8f9-4f23-8de2-e63443255af7.pdf",
+          "page": "1-3",
+          "note": "TOR ที่กรอกในระบบ e-GP (ค่าปรับ 0.10%)"
+        },
+        {
+          "file": "69129171876/Attach_TOR_1.pdf",
+          "page": "1-11",
+          "note": "TOR ฉบับสแกน (คุณลักษณะ ข้อ ๕, เงื่อนไข ข้อ ๖–๑๓, วงเงิน ข้อ ๑๑, ลายเซ็นคณะกรรมการหน้า 11)"
+        },
+        {
+          "file": "69129171876/Attach_TOR_2.pdf",
+          "page": "1-2",
+          "note": "ผังจุดติดตั้ง ชั้น 1 / ชั้น B1"
+        },
+        {
+          "file": "69129171876/pB0.pdf",
+          "page": 1,
+          "note": "แบบ บก.๐๖ ราคากลาง ณ 3 ธ.ค. 2569"
+        },
+        {
+          "file": "CSV ขอนแก่น__เครื่องปรับอากาศ.csv (12 ธ.ค. 2569)",
+          "page": null,
+          "note": "สถานะ หนังสือเชิญชวน/ประกาศเชิญชวน, วันที่ 11/12/2569, งบ 520,900; คอลัมน์จังหวัด = กรุงเทพมหานคร"
+        }
+      ],
+      "lastUpdated": "2026-12-12T10:45:00+07:00"
     }
   ]
 }
