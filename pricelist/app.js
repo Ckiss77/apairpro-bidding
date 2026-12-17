@@ -25,7 +25,7 @@ const state = {
   q: "",
   brand: "all",
   airtype: "all",
-  btus: new Set(),
+  btu: "all",
   star: "all",
   priceMin: "",
   priceMax: "",
@@ -160,7 +160,7 @@ function passes(item, ignore) {
   }
   if (ignore !== "brand" && state.brand !== "all" && item.brandname !== state.brand) return false;
   if (ignore !== "airtype" && state.airtype !== "all" && item.airtype !== state.airtype) return false;
-  if (ignore !== "btu" && state.btus.size && !state.btus.has(item.btu)) return false;
+  if (ignore !== "btu" && state.btu !== "all" && item.btu !== Number(state.btu)) return false;
   if (ignore !== "star" && state.star !== "all" && item.starSeer !== Number(state.star)) return false;
   if (ignore !== "price" && !matchesPrice(item)) return false;
   return true;
@@ -322,85 +322,70 @@ function pill(filter, value, label, pressed) {
   return `<button type="button" class="pill" data-filter="${esc(filter)}" data-value="${esc(value)}" aria-pressed="${pressed ? "true" : "false"}">${label}</button>`;
 }
 
+function optionLabel(name, count) {
+  return `${name} (${formatInt(count)})`;
+}
+
+function fillSelect(select, options, current) {
+  const value = String(current);
+  select.innerHTML = options.map((opt) => {
+    const selected = String(opt.value) === value ? " selected" : "";
+    return `<option value="${esc(opt.value)}"${selected}>${esc(opt.label)}</option>`;
+  }).join("");
+  select.value = value;
+  const selected = options.find((opt) => String(opt.value) === value);
+  select.title = selected ? selected.label : "";
+}
+
 function buildFilters() {
+  $("preset-pills").innerHTML = PRESETS
+    .map((preset) => pill("preset", preset.id, esc(preset.label), false))
+    .join("");
+}
+
+function updateFilterStates() {
   const brands = [...new Set(items.map((item) => item.brandname))]
     .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
   const btus = [...new Set(items.map((item) => item.btu).filter((btu) => btu > 0))].sort((a, b) => a - b);
 
-  const typeHtml = [
+  fillSelect($("filter-type"), [
     ["all", "ทั้งหมด"],
     ["Inverter", "Inverter"],
     ["Fix-Speed", "Fix-Speed"]
-  ].map(([value, label]) => pill("airtype", value, `${esc(label)} <span class="count"></span>`, value === "all")).join("");
-
-  const starHtml = [["all", "ทั้งหมด"], ["1", "1★"], ["2", "2★"], ["3", "3★"], ["4", "4★"], ["5", "5★"]]
-    .map(([value, label]) => pill("star", value, `${esc(label)} <span class="count"></span>`, value === "all"))
-    .join("");
-
-  const brandHtml = [pill("brand", "all", `ทั้งหมด <span class="count"></span>`, true)]
-    .concat(brands.map((brand) => pill("brand", brand, `${esc(brand)} <span class="count"></span>`, false)))
-    .join("");
-
-  const btuHtml = [pill("btu", "all", `ทุกขนาด <span class="count"></span>`, true)]
-    .concat(btus.map((btu) => pill("btu", String(btu), `${formatInt(btu)} <span class="count"></span>`, false)))
-    .join("");
-
-  const presetHtml = PRESETS
-    .map((preset) => pill("preset", preset.id, esc(preset.label), false))
-    .join("");
-
-  $("type-pills").innerHTML = typeHtml;
-  $("star-pills").innerHTML = starHtml;
-  $("brand-pills").innerHTML = brandHtml;
-  $("btu-pills").innerHTML = btuHtml;
-  $("preset-pills").innerHTML = presetHtml;
-}
-
-function setCount(button, count) {
-  const node = button.querySelector(".count");
-  if (node) node.textContent = String(count);
-  button.dataset.empty = count === 0 ? "true" : "false";
-}
-
-function updateFilterStates() {
-  document.querySelectorAll("#type-pills .pill").forEach((button) => {
-    const value = button.dataset.value;
-    button.setAttribute("aria-pressed", value === state.airtype ? "true" : "false");
-    const count = value === "all"
+  ].map(([value, label]) => ({
+    value,
+    label: optionLabel(label, value === "all"
       ? countWhere("airtype", () => true)
-      : countWhere("airtype", (item) => item.airtype === value);
-    setCount(button, count);
-  });
+      : countWhere("airtype", (item) => item.airtype === value))
+  })), state.airtype);
 
-  document.querySelectorAll("#star-pills .pill").forEach((button) => {
-    const value = button.dataset.value;
-    button.setAttribute("aria-pressed", value === state.star ? "true" : "false");
-    const count = value === "all"
+  fillSelect($("filter-star"), [
+    ["all", "ทั้งหมด"],
+    ["1", "1★"],
+    ["2", "2★"],
+    ["3", "3★"],
+    ["4", "4★"],
+    ["5", "5★"]
+  ].map(([value, label]) => ({
+    value,
+    label: optionLabel(label, value === "all"
       ? countWhere("star", () => true)
-      : countWhere("star", (item) => item.starSeer === Number(value));
-    setCount(button, count);
-  });
+      : countWhere("star", (item) => item.starSeer === Number(value)))
+  })), state.star);
 
-  document.querySelectorAll("#brand-pills .pill").forEach((button) => {
-    const value = button.dataset.value;
-    button.setAttribute("aria-pressed", value === state.brand ? "true" : "false");
-    const count = value === "all"
-      ? countWhere("brand", () => true)
-      : countWhere("brand", (item) => item.brandname === value);
-    setCount(button, count);
-  });
+  fillSelect($("filter-brand"), [
+    { value: "all", label: optionLabel("ทุกยี่ห้อ", countWhere("brand", () => true)) }
+  ].concat(brands.map((brand) => ({
+    value: brand,
+    label: optionLabel(brand, countWhere("brand", (item) => item.brandname === brand))
+  }))), state.brand);
 
-  document.querySelectorAll("#btu-pills .pill").forEach((button) => {
-    const value = button.dataset.value;
-    if (value === "all") {
-      button.setAttribute("aria-pressed", state.btus.size ? "false" : "true");
-      setCount(button, countWhere("btu", () => true));
-      return;
-    }
-    const btu = Number(value);
-    button.setAttribute("aria-pressed", state.btus.has(btu) ? "true" : "false");
-    setCount(button, countWhere("btu", (item) => item.btu === btu));
-  });
+  fillSelect($("filter-btu"), [
+    { value: "all", label: optionLabel("ทุกขนาด", countWhere("btu", () => true)) }
+  ].concat(btus.map((btu) => ({
+    value: String(btu),
+    label: optionLabel(`${formatInt(btu)} BTU`, countWhere("btu", (item) => item.btu === btu))
+  }))), state.btu);
 
   const activePreset = PRESETS.find((preset) => preset.min === state.priceMin && preset.max === state.priceMax);
   document.querySelectorAll("#preset-pills .pill").forEach((button) => {
@@ -422,7 +407,7 @@ function isDirty() {
     state.q ||
     state.brand !== "all" ||
     state.airtype !== "all" ||
-    state.btus.size ||
+    state.btu !== "all" ||
     state.star !== "all" ||
     state.priceMin ||
     state.priceMax ||
@@ -434,7 +419,7 @@ function activeFilterCount() {
   let count = 0;
   if (state.brand !== "all") count += 1;
   if (state.airtype !== "all") count += 1;
-  if (state.btus.size) count += 1;
+  if (state.btu !== "all") count += 1;
   if (state.star !== "all") count += 1;
   if (state.priceMin || state.priceMax) count += 1;
   return count;
@@ -452,9 +437,7 @@ function updateToolbar(shown) {
   if (state.q) bits.push(`ค้นหา “${state.q.trim()}”`);
   if (state.brand !== "all") bits.push(state.brand);
   if (state.airtype !== "all") bits.push(state.airtype);
-  if (state.btus.size) {
-    bits.push([...state.btus].sort((a, b) => a - b).map((btu) => formatInt(btu)).join(", ") + " BTU");
-  }
+  if (state.btu !== "all") bits.push(`${formatInt(state.btu)} BTU`);
   if (state.star !== "all") bits.push(`${state.star}★`);
   if (state.priceMin || state.priceMax) {
     const min = state.priceMin ? `฿${formatInt(state.priceMin)}` : "ไม่จำกัด";
@@ -492,7 +475,7 @@ function clearAll() {
   state.q = "";
   state.brand = "all";
   state.airtype = "all";
-  state.btus.clear();
+  state.btu = "all";
   state.star = "all";
   state.priceMin = "";
   state.priceMax = "";
@@ -510,18 +493,6 @@ function onFilterClick(event) {
   const filter = button.dataset.filter;
   const value = button.dataset.value;
 
-  if (filter === "brand") state.brand = value;
-  if (filter === "airtype") state.airtype = value;
-  if (filter === "star") state.star = value;
-  if (filter === "btu") {
-    if (value === "all") {
-      state.btus.clear();
-    } else {
-      const btu = Number(value);
-      if (state.btus.has(btu)) state.btus.delete(btu);
-      else state.btus.add(btu);
-    }
-  }
   if (filter === "preset") {
     const preset = PRESETS.find((item) => item.id === value);
     if (!preset) return;
@@ -619,6 +590,22 @@ function bind() {
   $("price-max").addEventListener("input", () => onPriceInput("max", $("price-max").value));
   $("sort").addEventListener("change", () => {
     state.sort = $("sort").value;
+    apply();
+  });
+  $("filter-type").addEventListener("change", () => {
+    state.airtype = $("filter-type").value;
+    apply();
+  });
+  $("filter-star").addEventListener("change", () => {
+    state.star = $("filter-star").value;
+    apply();
+  });
+  $("filter-brand").addEventListener("change", () => {
+    state.brand = $("filter-brand").value;
+    apply();
+  });
+  $("filter-btu").addEventListener("change", () => {
+    state.btu = $("filter-btu").value;
     apply();
   });
   $("filter-panel").addEventListener("click", onFilterClick);

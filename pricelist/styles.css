@@ -233,7 +233,7 @@ h1 {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 10px;
-  margin: 22px 0 20px;
+  margin: 22px 0 0;
 }
 
 .stat {
@@ -276,8 +276,6 @@ h1 {
   font-weight: 600;
   color: rgba(255, 255, 255, 0.82);
 }
-
-.hero-cta { min-width: 220px; }
 
 .catalog { padding: 22px 0 28px; }
 
@@ -384,14 +382,50 @@ h1 {
   to { opacity: 1; transform: none; }
 }
 
-.filter-grid,
-.filter-panel > div + div { margin-top: 14px; }
+.filter-panel > div + div { margin-top: 12px; }
+
+.select-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 10px;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
 
 .filter-label {
   margin: 0 0 8px;
   font-size: 0.82rem;
   font-weight: 700;
   color: var(--muted);
+}
+
+.filter-field .filter-label {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.25;
+}
+
+.filter-field select,
+.sort select {
+  appearance: none;
+  min-height: 44px;
+  padding: 0 36px 0 12px;
+  border-radius: 12px;
+  border: 1px solid #d5dee6;
+  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%235E6A75' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 10px center;
+  font-weight: 700;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.filter-field select {
+  width: 100%;
+  text-overflow: ellipsis;
 }
 
 .pills {
@@ -412,22 +446,11 @@ h1 {
   line-height: 1.2;
 }
 
-.pill .count {
-  margin-left: 4px;
-  color: var(--blue-deep);
-  font-variant-numeric: tabular-nums;
-  font-weight: 700;
-}
-
 .pill[aria-pressed="true"] {
   background: var(--ink);
   border-color: var(--ink);
   color: white;
 }
-
-.pill[aria-pressed="true"] .count { color: #8fd4f5; }
-
-.pill[data-empty="true"]:not([aria-pressed="true"]) { opacity: 0.48; }
 
 .price-row {
   display: flex;
@@ -551,17 +574,6 @@ h1 {
   gap: 8px;
   font-weight: 700;
   color: var(--muted);
-}
-
-.sort select {
-  appearance: none;
-  min-height: 44px;
-  padding: 0 36px 0 12px;
-  border-radius: 12px;
-  border: 1px solid #d5dee6;
-  background: white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6' fill='none' stroke='%235E6A75' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 10px center;
-  font-weight: 700;
-  color: var(--ink);
 }
 
 .summary {
@@ -907,13 +919,10 @@ body.modal-open { overflow: hidden; }
   .hero { min-height: 440px; display: flex; align-items: center; }
   .filter-toggle { display: none; }
   .filter-panel { display: block; animation: none; }
-  .filter-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
-    gap: 18px 28px;
-    margin-top: 16px;
+  .select-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px 14px;
   }
-  .filter-grid > div { margin-top: 0; }
   .table-wrap { display: block; margin-top: 16px; }
   .cards { display: none; }
   .panel { padding: 22px 22px 18px; }
@@ -936,6 +945,10 @@ body.modal-open { overflow: hidden; }
   .price-to { display: none; }
 }
 
+@media (max-width: 359px) {
+  .select-grid { grid-template-columns: 1fr; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after {
@@ -946,7 +959,6 @@ body.modal-open { overflow: hidden; }
 
 @media print {
   .nav-inner .cta,
-  .hero-cta,
   .filter-toggle,
   .filter-panel,
   .toolbar,
