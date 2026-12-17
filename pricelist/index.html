@@ -94,10 +94,6 @@
         <div class="stat"><b id="stat-fix">—</b><span>Fix-Speed</span></div>
         <div class="stat stat-date"><b id="stat-updated">—</b><span>อัปเดตล่าสุด</span></div>
       </div>
-      <button type="button" class="cta js-promo hero-cta">
-        <span class="cta-dot" aria-hidden="true"></span>
-        ตรวจสอบโปรโมชั่น
-      </button>
     </div>
   </section>
 
@@ -129,25 +125,23 @@
         </button>
 
         <div id="filter-panel" class="filter-panel">
-          <div class="filter-grid">
-            <div>
-              <p class="filter-label" id="label-type">ระบบ</p>
-              <div class="pills" id="type-pills" role="group" aria-labelledby="label-type"></div>
-            </div>
-            <div>
-              <p class="filter-label" id="label-star">ฉลากเบอร์ 5 / ดาว</p>
-              <div class="pills" id="star-pills" role="group" aria-labelledby="label-star"></div>
-            </div>
-          </div>
-
-          <div>
-            <p class="filter-label" id="label-brand">ยี่ห้อ</p>
-            <div class="pills" id="brand-pills" role="group" aria-labelledby="label-brand"></div>
-          </div>
-
-          <div>
-            <p class="filter-label" id="label-btu">ขนาด BTU</p>
-            <div class="pills" id="btu-pills" role="group" aria-labelledby="label-btu"></div>
+          <div class="select-grid">
+            <label class="filter-field">
+              <span class="filter-label" id="label-type">ระบบ</span>
+              <select id="filter-type" aria-labelledby="label-type"></select>
+            </label>
+            <label class="filter-field">
+              <span class="filter-label" id="label-star">ฉลากเบอร์ 5 / ดาว</span>
+              <select id="filter-star" aria-labelledby="label-star"></select>
+            </label>
+            <label class="filter-field">
+              <span class="filter-label" id="label-brand">ยี่ห้อ</span>
+              <select id="filter-brand" aria-labelledby="label-brand"></select>
+            </label>
+            <label class="filter-field">
+              <span class="filter-label" id="label-btu">ขนาด BTU</span>
+              <select id="filter-btu" aria-labelledby="label-btu"></select>
+            </label>
           </div>
 
           <div>
