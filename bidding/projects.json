@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T11:00:00+07:00",
+  "updatedAt": "2026-12-18T10:35:00+07:00",
   "projects": [
     {
       "id": "AP-REAL-03",
@@ -9024,6 +9024,734 @@
         }
       ],
       "lastUpdated": "2026-12-16T11:00:00+07:00"
+    },
+    {
+      "id": "EGP-69129230127",
+      "runCode": "APB-014",
+      "egpProjectNumber": "69129230127",
+      "title": "ประกวดราคาซื้อเครื่องปรับอากาศ สำนักงานศึกษาธิการจังหวัดสุรินทร์ ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+      "agency": "สำนักงานศึกษาธิการจังหวัดสุรินทร์ (สำนักงานปลัดกระทรวงศึกษาธิการ)",
+      "province": "สุรินทร์",
+      "jobCategory": "buy-install",
+      "procurementMethod": "e-bidding",
+      "announce": "2026-12-17",
+      "announceMeta": {
+        "documentDate": "17 ธันวาคม 2569",
+        "publishedOnWeb": "17 ธันวาคม 2569 (ตราประทับ \"ประกาศขึ้นเว็บวันที่ ๑๗ ธันวาคม ๒๕๖๙\" โดย นางราณี สิมมา นักจัดการงานทั่วไปชำนาญการพิเศษ)",
+        "documentNumber": "เอกสารประกวดราคาซื้อด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding) เลขที่ ๐๑/๒๕๗๐ ลงวันที่ ๑๗ ธันวาคม ๒๕๖๙",
+        "sources": [
+          {
+            "file": "69129230127/annoudoc_2000201128_69129230127.pdf",
+            "page": "1-2",
+            "note": "ประกาศ ณ วันที่ ๑๗ ธันวาคม ๒๕๖๙; ไฟล์เดียวกับ 69129230127_ประกาศเชิญชวน.pdf ทุกไบต์ (sha256 112c2950…)"
+          },
+          {
+            "file": "69129230127/doc_2000201128_69129230127.pdf",
+            "page": 1,
+            "note": "เลขที่ ๐๑/๒๕๗๐ ลงวันที่ ๑๗ ธันวาคม ๒๕๖๙"
+          }
+        ]
+      },
+      "deadline": "2026-12-25T16:00:00",
+      "bidSubmission": {
+        "date": "25 ธันวาคม 2569",
+        "time": "13:00–16:00 น.",
+        "place": "ระบบจัดซื้อจัดจ้างภาครัฐด้วยอิเล็กทรอนิกส์ (e-GP)",
+        "isDraft": false,
+        "questionsBy": "2026-12-22",
+        "questionsByNote": "สอบถามผ่าน www.gprocurement.go.th / e-GP ภายในวันที่ 22 ธันวาคม 2569; ชี้แจงผ่าน www.gprocurement.go.th วันที่ 22 ธันวาคม 2569",
+        "sources": [
+          {
+            "file": "69129230127/annoudoc_2000201128_69129230127.pdf",
+            "page": 1,
+            "note": "ยื่นเสนอราคาทาง e-GP วันที่ ๒๕ ธันวาคม ๒๕๖๙ เวลา ๑๓.๐๐–๑๖.๐๐ น.; สอบถามภายใน ๒๒ ธ.ค. ๒๕๖๙"
+          },
+          {
+            "file": "69129230127/doc_2000201128_69129230127.pdf",
+            "page": 1,
+            "note": "เอกสารประกวดราคาเลขที่ ๐๑/๒๕๗๐"
+          }
+        ]
+      },
+      "qty": "14 เครื่อง",
+      "budget": 611900.0,
+      "budgetMeta": {
+        "amount": 611900.0,
+        "currency": "THB",
+        "breakdown": [
+          {
+            "item": "แขวน Inverter ≥ 13,000 BTU × 3 เครื่อง (30,900/เครื่อง)",
+            "amount": 92700.0
+          },
+          {
+            "item": "แขวน Inverter ≥ 30,000 BTU × 11 เครื่อง (47,200/เครื่อง)",
+            "amount": 519200.0
+          }
+        ],
+        "fiscalYear": 2570,
+        "source": {
+          "file": "69129230127/pB0.pdf",
+          "page": 1,
+          "note": "วงเงินงบประมาณ = ราคากลาง ๖๑๑,๙๐๐ บาท; ยอดรายการจาก Attach_TOR_1 ข้อ ๗ (หน้า 3) และ pB0 ข้อ ๔ (ตรวจจากภาพ 300 dpi)"
+        }
+      },
+      "referencePrice": 611900.0,
+      "referencePriceMeta": {
+        "amount": 611900.0,
+        "currency": "THB",
+        "date": "24 พฤศจิกายน 2569",
+        "source_of_price": "บัญชีราคามาตรฐานครุภัณฑ์ กองมาตรฐานงบประมาณ 1 สำนักงบประมาณ ฉบับเดือน ธันวาคม 2568",
+        "source": {
+          "file": "69129230127/pB0.pdf",
+          "page": 1
+        }
+      },
+      "documentPrice": {
+        "amount": 0,
+        "currency": "THB",
+        "status": "free",
+        "note": "ดาวน์โหลดฟรีผ่าน www.gprocurement.go.th หรือ www.srnpeo.go.th ไม่พบค่าซื้อเอกสาร"
+      },
+      "tenderNo": "01/2570",
+      "contact": "สำนักงานศึกษาธิการจังหวัดสุรินทร์ โทร. 044-511-014 (จากหน้ารายละเอียด e-GP), เว็บไซต์ www.srnpeo.go.th; สอบถามเพิ่มเติมผ่านระบบ e-GP ภายใน 22 ธ.ค. 2569",
+      "govContact": {
+        "agency": "สำนักงานศึกษาธิการจังหวัดสุรินทร์ (สำนักงานปลัดกระทรวงศึกษาธิการ)",
+        "agencyPhone": "044511014",
+        "agencyEmail": null,
+        "agencyAddress": null,
+        "agencyWebsite": "www.srnpeo.go.th",
+        "inquiryChannel": "สอบถามรายละเอียดคุณลักษณะเฉพาะผ่าน www.gprocurement.go.th หรือระบบ e-GP ภายในวันที่ 22 ธันวาคม 2569 (ชี้แจง 22 ธันวาคม 2569)",
+        "contacts": [
+          {
+            "name": "นางสาววราภรณ์ บุญเจียม",
+            "position": "ศึกษาธิการจังหวัดสุรินทร์",
+            "phone": null,
+            "email": null,
+            "role": "ผู้ลงนามประกาศเชิญชวน (17 ธ.ค. 2569)",
+            "source": {
+              "file": "69129230127/annoudoc_2000201128_69129230127.pdf",
+              "page": 1,
+              "note": "ลงนามท้ายประกาศ; ไม่มีเบอร์/อีเมล"
+            }
+          },
+          {
+            "name": "นางราณี สิมมา",
+            "position": "นักจัดการงานทั่วไปชำนาญการพิเศษ",
+            "phone": null,
+            "email": null,
+            "role": "ผู้รับรองสำเนาถูกต้องและประกาศขึ้นเว็บ (17 ธ.ค. 2569)",
+            "source": {
+              "file": "69129230127/annoudoc_2000201128_69129230127.pdf",
+              "page": 2,
+              "note": "ตราประทับสำเนาถูกต้องและประกาศขึ้นเว็บ; ไม่มีเบอร์/อีเมล"
+            }
+          },
+          {
+            "name": "นางวันเพ็ญ โสกรรณิตย์",
+            "position": "รองศึกษาธิการจังหวัดสุรินทร์",
+            "phone": null,
+            "email": null,
+            "role": "ประธานกรรมการจัดทำร่าง TOR และคณะกรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69129230127/Attach_TOR_1.pdf",
+              "page": 4,
+              "note": "ลงนามประธานกรรมการร่าง TOR และ pB0 ข้อ ๖.๑; ไม่มีเบอร์/อีเมล"
+            }
+          },
+          {
+            "name": "นายเมธี คนึงเพียร",
+            "position": "นิติกรชำนาญการพิเศษ",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการจัดทำร่าง TOR และคณะกรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69129230127/Attach_TOR_1.pdf",
+              "page": 4,
+              "note": "ลงนามกรรมการร่าง TOR และ pB0 ข้อ ๖.๒; ไม่มีเบอร์/อีเมล"
+            }
+          },
+          {
+            "name": "ส.ต.ต.หญิงอรุณี สุขสมเพียร",
+            "position": "นักจัดการงานทั่วไปชำนาญการ",
+            "phone": null,
+            "email": null,
+            "role": "กรรมการจัดทำร่าง TOR และคณะกรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69129230127/Attach_TOR_1.pdf",
+              "page": 4,
+              "note": "ลงนามกรรมการร่าง TOR และ pB0 ข้อ ๖.๓; ไม่มีเบอร์/อีเมล"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "file": "69129230127/annoudoc_2000201128_69129230127.pdf",
+            "page": "1-2",
+            "note": "ผู้ลงนาม, เว็บไซต์ www.srnpeo.go.th, ช่องทางสอบถาม e-GP"
+          },
+          {
+            "file": "69129230127/Attach_TOR_1.pdf",
+            "page": 4,
+            "note": "คณะกรรมการร่าง TOR"
+          },
+          {
+            "file": "69129230127/pB0.pdf",
+            "page": 1,
+            "note": "คณะกรรมการกำหนดราคากลาง; เบอร์โทร 044511014 จากหน้ารายละเอียดโครงการ e-GP"
+          }
+        ]
+      },
+      "state": "active",
+      "stage": "new",
+      "owner": "unassigned",
+      "standard": "บัญชีราคามาตรฐานครุภัณฑ์ สำนักงบประมาณ ธ.ค. 2568 (มอก. + ฉลากประหยัดไฟเบอร์ 5)",
+      "equipmentGroups": [
+        {
+          "id": "item-1",
+          "itemNo": 1,
+          "label": "รายการ 1 · แขวน Inverter 13,000 BTU",
+          "formFactor": "ceiling-suspended",
+          "mode": "inverter",
+          "inverterRequired": true,
+          "minBtu": 13000,
+          "btuNote": "ขนาดไม่ต่ำกว่า 13,000 บีทียู (Attach_TOR_1 ข้อ 4.1.1)",
+          "minSeer": null,
+          "seerOrEnergyLabel": "ฉลากประหยัดไฟฟ้าเบอร์ 5 + มอก. (ขนาดไม่เกิน 40,000 BTU; ข้อ 4.1.6 แนะนำพิจารณาค่า SEER สูงกว่า)",
+          "minAirflowCfm": null,
+          "quantity": 3,
+          "description": "เครื่องปรับอากาศแบบแยกส่วน (ราคารวมติดตั้ง) แบบแขวน ระบบ Inverter ขนาดไม่ต่ำกว่า 13,000 บีทียู จำนวน 3 เครื่อง พร้อมรื้อถอนเครื่องเดิม",
+          "typeNote": "แบบแยกส่วน แบบแขวน (ข้อ 1 ระบุแบบตั้งพื้นหรือแบบแขวน, ข้อ 4.1 ระบุแบบแขวน); ประกอบสำเร็จรูปทั้งชุดจากโรงงานเดียวกัน; มีหน่วงเวลาคอมเพรสเซอร์; สวิตช์ 1 ตัว, ท่อทองแดงหุ้มฉนวนไปกลับ 4 ม., สายไฟไม่เกิน 15 ม., รีโมทคอนโทรล; พร้อมรื้อถอนเครื่องเดิม",
+          "refrigerant": null,
+          "voltagePhase": null,
+          "certifications": [
+            "มอก.",
+            "ฉลากประหยัดไฟฟ้าเบอร์ 5",
+            "ประกอบสำเร็จรูปทั้งชุดจากโรงงานเดียวกัน"
+          ],
+          "warranty": {
+            "parts_years": 1,
+            "compressor_years": null,
+            "onsite_service_years": 1,
+            "repair_within_days": 30,
+            "note": "รับประกันความชำรุดบกพร่อง 1 ปี ซ่อมแก้ไขภายใน 30 วัน"
+          },
+          "unitRefPrice": 30900.0,
+          "lineRefTotal": 92700.0
+        },
+        {
+          "id": "item-2",
+          "itemNo": 2,
+          "label": "รายการ 2 · แขวน Inverter 30,000 BTU",
+          "formFactor": "ceiling-suspended",
+          "mode": "inverter",
+          "inverterRequired": true,
+          "minBtu": 30000,
+          "btuNote": "ขนาดไม่ต่ำกว่า 30,000 บีทียู (Attach_TOR_1 ข้อ 4.2.1)",
+          "minSeer": null,
+          "seerOrEnergyLabel": "ฉลากประหยัดไฟฟ้าเบอร์ 5 + มอก. (ขนาดไม่เกิน 40,000 BTU; ข้อ 4.2.6 แนะนำพิจารณาค่า SEER สูงกว่า)",
+          "minAirflowCfm": null,
+          "quantity": 11,
+          "description": "เครื่องปรับอากาศแบบแยกส่วน (ราคารวมติดตั้ง) แบบแขวน ระบบ Inverter ขนาดไม่ต่ำกว่า 30,000 บีทียู จำนวน 11 เครื่อง พร้อมรื้อถอนเครื่องเดิม",
+          "typeNote": "แบบแยกส่วน แบบแขวน (ข้อ 1 ระบุแบบตั้งพื้นหรือแบบแขวน, ข้อ 4.2 ระบุแบบแขวน); ประกอบสำเร็จรูปทั้งชุดจากโรงงานเดียวกัน; มีหน่วงเวลาคอมเพรสเซอร์; สวิตช์ 1 ตัว, ท่อทองแดงหุ้มฉนวนไปกลับ 4 ม., สายไฟไม่เกิน 15 ม., รีโมทคอนโทรล; พร้อมรื้อถอนเครื่องเดิม",
+          "refrigerant": null,
+          "voltagePhase": null,
+          "certifications": [
+            "มอก.",
+            "ฉลากประหยัดไฟฟ้าเบอร์ 5",
+            "ประกอบสำเร็จรูปทั้งชุดจากโรงงานเดียวกัน"
+          ],
+          "warranty": {
+            "parts_years": 1,
+            "compressor_years": null,
+            "onsite_service_years": 1,
+            "repair_within_days": 30,
+            "note": "รับประกันความชำรุดบกพร่อง 1 ปี ซ่อมแก้ไขภายใน 30 วัน"
+          },
+          "unitRefPrice": 47200.0,
+          "lineRefTotal": 519200.0
+        }
+      ],
+      "systemItems": null,
+      "skuRequirements": null,
+      "skuMatches": {
+        "generatedAt": "2026-12-18T10:35:00+07:00",
+        "method": "catalog-verified",
+        "skuSource": {
+          "spreadsheetId": "1BWrus5mF_pNvhwGNyILzdvEL1q1oHba96hsiqm5oxso",
+          "tab": "Products",
+          "gid": "2112783391",
+          "sheetRetrievedAt": "18 Dec 2026, 09:58 (Asia/Bangkok)",
+          "productsJsonSha256": "01995706278cec7ea79bf048a32187a07f68a3b59ae8bf1bf4cc985c3ba8e14a"
+        },
+        "rankingCriteria": "SOP v2.9 หมวด 6.3: กลุ่ม แอร์ ไม่รวม งานโปรเจค, ตัดแถว volt=0/ว่าง หรือ seer ว่าง (คัดออก 394 จาก 807 เหลือ 413 รุ่น), ผ่านแบบแขวน/ตั้งแขวน Inverter + BTU ตาม TOR + ฉลากเบอร์ 5/มอก. ยืนยันจากแคตตาล็อก แล้วจัดอันดับราคาชีทน้อยไปมาก (ราคาชีทเป็นราคาตัวเครื่องรวม VAT ไม่รวมติดตั้ง)",
+        "groups": [
+          {
+            "itemNo": 1,
+            "equipmentGroupId": "item-1",
+            "requirementSummary": "แขวน Inverter ≥ 13,000 BTU × 3 เครื่อง พร้อมรื้อถอนและติดตั้ง; มอก. + เบอร์ 5; ราคากลาง 30,900/เครื่อง (รวม 92,700 บาท)",
+            "fullyCompliantCount": 16,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-243",
+                "name": "AUV18 TRAA2T 18000 BTU",
+                "sheetRow": 634,
+                "sheetRowAsOf": "2026-12-18",
+                "sheetBtu": "18000",
+                "sheetSeer": "18.94",
+                "sheetPrice": 19400,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "LCAC Catalogue_ (Reduce).pdf (Hisense, 15 หน้า)",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "หน้า 5 ตาราง FLOOR/CEILING INVERTER R-32; หน้า 14 ตาราง EGAT 1 Star"
+                },
+                "verifiedSpecs": {
+                  "type": "Floor / Ceiling Type Inverter R-32 (AUV18TRAA2T-IDU / AUV18TRAA2T-ODU)",
+                  "btu": 18000,
+                  "seer": 18.94,
+                  "energyLabel": "เบอร์ 5 (1 Star)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "220V/1Ph/50Hz",
+                  "stock": "มีสต็อกรวม 15 เครื่อง (อุบล 10, บุรีรัมย์ 5)",
+                  "pipe": "ท่อ 2/4 (ไม่แถมท่อ)",
+                  "missingCertsInSheet": "ว่าง 4 ช่อง: 2.เอกสารฉลากเบอร์5, 3.IDU+ODU, 4.Installation Manual, 5.Compressor (มี 1.ใบรับรอง มอก. และ 6.รับรองตัวแทนจำหน่าย) — ขอเอกสารเพิ่มจากผู้ผลิต"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวน/ตั้งพื้น Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Floor/Ceiling Type Inverter R-32 (แคตตาล็อก หน้า 5)"
+                  },
+                  {
+                    "requirement": "BTU ≥ 13,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "18,000 BTU (แคตตาล็อก หน้า 5)"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5 + มอก.",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 18.94, เบอร์ 5 (1 Star หน้า 14); ชีทมีลิงก์ 1.ใบรับรอง มอก."
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 19400,
+                  "referencePricePerUnitUsed": 30900,
+                  "referenceLineTotalUsed": 92700,
+                  "sheetLineTotal": 58200,
+                  "marginPerUnit": 11500,
+                  "marginTotal": 34500,
+                  "note": "ราคาชีทรวม VAT เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้งและรื้อถอนเครื่องเดิม (TOR ระบุค่าติดตั้งมาตรฐาน 4,000 บาท/เครื่อง)"
+                },
+                "reason": null
+              },
+              {
+                "rank": 2,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2828",
+                "name": "ALCF-18/4DR3FA-T / AL-18/4DR3A-T(U) 18690 BTU (220v)",
+                "sheetRow": 521,
+                "sheetRowAsOf": "2026-12-18",
+                "sheetBtu": "18000",
+                "sheetSeer": "17.5",
+                "sheetPrice": 21500,
+                "cat1": "https://drive.google.com/file/d/1K0fNF_7ufuse9NAbCHIE6_MG5VapdYNj/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "Aux-ALCF_FA-T-SERIES-Brochure_compressed.pdf (AUX, 2 หน้า)",
+                  "driveId": "1K0fNF_7ufuse9NAbCHIE6_MG5VapdYNj",
+                  "url": "https://drive.google.com/file/d/1K0fNF_7ufuse9NAbCHIE6_MG5VapdYNj/view?usp=drive_link",
+                  "pagesUsed": "หน้า 2 ตารางสเปก ALCF-18/4DR3FA-T และโลโก้ มอก. 2134-2553, 1529-2561"
+                },
+                "verifiedSpecs": {
+                  "type": "Floor/Ceiling Inverter R32 (ALCF-18/4DR3FA-T / AL-18/4DR3A-T(U))",
+                  "btu": 18690,
+                  "seer": 17.5,
+                  "energyLabel": "เบอร์ 5 (★ seer=0 ในชีท = ยังไม่กรอกจำนวนดาว)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "220-240V/1Ph/50Hz",
+                  "tis": "มอก. 2134-2553, มอก. 1529-2561 (แคตตาล็อก หน้า 2)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "pipe": "ท่อ 2/4 (ไม่แถมท่อ)",
+                  "missingCertsInSheet": "ว่างทั้ง 6 ช่องเอกสารรับรองในชีท — ขอเอกสาร มอก./เบอร์ 5/ตัวแทนเพิ่มจากผู้ผลิต"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวน/ตั้งพื้น Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Floor/Ceiling Inverter R32 (แคตตาล็อก หน้า 2)"
+                  },
+                  {
+                    "requirement": "BTU ≥ 13,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "18,690 BTU (แคตตาล็อก หน้า 2)"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5 + มอก.",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 17.50, มอก. 2134-2553 & 1529-2561 (หน้า 2); ขอไฟล์ใบรับรองเพิ่ม"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 21500,
+                  "referencePricePerUnitUsed": 30900,
+                  "referenceLineTotalUsed": 92700,
+                  "sheetLineTotal": 64500,
+                  "marginPerUnit": 9400,
+                  "marginTotal": 28200,
+                  "note": "ราคาชีทรวม VAT เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้งและรื้อถอนเครื่องเดิม"
+                },
+                "reason": null
+              },
+              {
+                "rank": 3,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-242",
+                "name": "AUV24 TRAA2T 24000 BTU",
+                "sheetRow": 635,
+                "sheetRowAsOf": "2026-12-18",
+                "sheetBtu": "24000",
+                "sheetSeer": "18.77",
+                "sheetPrice": 22000,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "LCAC Catalogue_ (Reduce).pdf (Hisense, 15 หน้า)",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "หน้า 5 ตาราง FLOOR/CEILING INVERTER R-32; หน้า 14 ตาราง EGAT 1 Star"
+                },
+                "verifiedSpecs": {
+                  "type": "Floor / Ceiling Type Inverter R-32 (AUV24TRAA2T-IDU / AUV24TRAA2T-ODU)",
+                  "btu": 24000,
+                  "seer": 18.77,
+                  "energyLabel": "เบอร์ 5 (1 Star)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "220V/1Ph/50Hz",
+                  "stock": "มีสต็อกรวม 9 เครื่อง (อุบล 8, บุรีรัมย์ 1)",
+                  "pipe": "ท่อ 3/5 (ไม่แถมท่อ)",
+                  "missingCertsInSheet": "ว่าง 4 ช่อง: 2.เอกสารฉลากเบอร์5, 3.IDU+ODU, 4.Installation Manual, 5.Compressor (มี 1.ใบรับรอง มอก. และ 6.รับรองตัวแทนจำหน่าย)"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวน/ตั้งพื้น Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Floor/Ceiling Type Inverter R-32 (แคตตาล็อก หน้า 5)"
+                  },
+                  {
+                    "requirement": "BTU ≥ 13,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "24,000 BTU (สูงกว่าเกณฑ์ 13,000 BTU)"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5 + มอก.",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 18.77, เบอร์ 5 (1 Star หน้า 14); ชีทมีลิงก์ 1.ใบรับรอง มอก."
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 22000,
+                  "referencePricePerUnitUsed": 30900,
+                  "referenceLineTotalUsed": 92700,
+                  "sheetLineTotal": 66000,
+                  "marginPerUnit": 8900,
+                  "marginTotal": 26700,
+                  "note": "ราคาชีทรวม VAT เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้งและรื้อถอนเครื่องเดิม"
+                },
+                "reason": null
+              }
+            ]
+          },
+          {
+            "itemNo": 2,
+            "equipmentGroupId": "item-2",
+            "requirementSummary": "แขวน Inverter ≥ 30,000 BTU × 11 เครื่อง พร้อมรื้อถอนและติดตั้ง; มอก. + เบอร์ 5; ราคากลาง 47,200/เครื่อง (รวม 519,200 บาท)",
+            "fullyCompliantCount": 23,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-241",
+                "name": "AUV30 TRBA2T 30000 BTU",
+                "sheetRow": 636,
+                "sheetRowAsOf": "2026-12-18",
+                "sheetBtu": "30000",
+                "sheetSeer": "16.92",
+                "sheetPrice": 28100,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "LCAC Catalogue_ (Reduce).pdf (Hisense, 15 หน้า)",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "หน้า 5 ตาราง FLOOR/CEILING INVERTER R-32; หน้า 14 ตาราง EGAT 0 Star"
+                },
+                "verifiedSpecs": {
+                  "type": "Floor / Ceiling Type Inverter R-32 (AUV30TRBA2T-IDU / AUV30TRBA2T-ODU)",
+                  "btu": 30000,
+                  "seer": 16.92,
+                  "energyLabel": "เบอร์ 5 (0 Star หน้า 14)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "220V/1Ph/50Hz",
+                  "sheetVsCatalog": "ชีทระบุ ★ seer = 1 แต่แคตตาล็อกหน้า 14 ระบุ 0 Star (ยังเป็นเบอร์ 5)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "pipe": "ท่อ 3/5 (ไม่แถมท่อ)",
+                  "missingCertsInSheet": "ว่าง 4 ช่อง: 2.เอกสารฉลากเบอร์5, 3.IDU+ODU, 4.Installation Manual, 5.Compressor (มี 1.ใบรับรอง มอก. และ 6.รับรองตัวแทนจำหน่าย)"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวน/ตั้งพื้น Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Floor/Ceiling Type Inverter R-32 (แคตตาล็อก หน้า 5)"
+                  },
+                  {
+                    "requirement": "BTU ≥ 30,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "30,000 BTU (แคตตาล็อก หน้า 5)"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5 + มอก.",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 16.92, เบอร์ 5 (0 Star หน้า 14); ชีทมีลิงก์ 1.ใบรับรอง มอก."
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 28100,
+                  "referencePricePerUnitUsed": 47200,
+                  "referenceLineTotalUsed": 519200,
+                  "sheetLineTotal": 309100,
+                  "marginPerUnit": 19100,
+                  "marginTotal": 210100,
+                  "note": "ราคาชีทรวม VAT เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้งและรื้อถอนเครื่องเดิม (หากต้องการรุ่นมีสต็อกพร้อมส่ง ดู APID-244 Hisense 36,000 BTU แถว 637 ราคา 30,500 สต็อกอุบล 8 เครื่อง)"
+                },
+                "reason": null
+              },
+              {
+                "rank": 2,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2830",
+                "name": "ALCF-30/4DR3FA-T / AL-30/4DR3A-T(U) 31000 BTU (220v)",
+                "sheetRow": 523,
+                "sheetRowAsOf": "2026-12-18",
+                "sheetBtu": "30000",
+                "sheetSeer": "17.13",
+                "sheetPrice": 29600,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "Aux-ALCF_FA-T-SERIES-Brochure_compressed.pdf (AUX, 2 หน้า — ซีรีส์เดียวกันจากแถว 521; ชีทแถว 523 ยังว่าง cat1)",
+                  "driveId": "1K0fNF_7ufuse9NAbCHIE6_MG5VapdYNj",
+                  "url": "https://drive.google.com/file/d/1K0fNF_7ufuse9NAbCHIE6_MG5VapdYNj/view?usp=drive_link",
+                  "pagesUsed": "หน้า 2 ตารางสเปก ALCF-30/4DR3FA-T (31,000 BTU, มอก. 2134-2553, 1529-2561)"
+                },
+                "verifiedSpecs": {
+                  "type": "Floor/Ceiling Inverter R32 (ALCF-30/4DR3FA-T / AL-30/4DR3A-T(U))",
+                  "btu": 31000,
+                  "seer": 17.13,
+                  "energyLabel": "เบอร์ 5 (★ seer=0 ในชีท = ยังไม่กรอก)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "220-240V/1Ph/50Hz",
+                  "tis": "มอก. 2134-2553, มอก. 1529-2561 (แคตตาล็อก หน้า 2)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "pipe": "ท่อ 3/5 (ไม่แถมท่อ)",
+                  "missingCertsInSheet": "ว่าง cat1 และว่างทั้ง 6 ช่องเอกสารรับรองในชีท — ขอเอกสารเพิ่มจากผู้ผลิต"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวน/ตั้งพื้น Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Floor/Ceiling Inverter R32 (แคตตาล็อกซีรีส์ ALCF หน้า 2)"
+                  },
+                  {
+                    "requirement": "BTU ≥ 30,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "31,000 BTU (แคตตาล็อก หน้า 2)"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5 + มอก.",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 17.13, มอก. 2134-2553 & 1529-2561; ขอไฟล์ใบรับรองเพิ่ม"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 29600,
+                  "referencePricePerUnitUsed": 47200,
+                  "referenceLineTotalUsed": 519200,
+                  "sheetLineTotal": 325600,
+                  "marginPerUnit": 17600,
+                  "marginTotal": 193600,
+                  "note": "ราคาชีทรวม VAT เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้งและรื้อถอนเครื่องเดิม; ชีทแถว 523 ยังไม่มีลิงก์ cat1 (ยืนยันจากโบรชัวร์ซีรีส์เดียวกัน)"
+                },
+                "reason": null
+              },
+              {
+                "rank": 3,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2846",
+                "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
+                "sheetRow": 567,
+                "sheetRowAsOf": "2026-12-18",
+                "sheetBtu": "30000",
+                "sheetSeer": "17.09",
+                "sheetPrice": 30100,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "verifiedFrom": {
+                  "name": "CentralAir-IVSA-Series-Brochure.pdf (Central Air, 2 หน้า)",
+                  "driveId": "1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS",
+                  "url": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                  "pagesUsed": "หน้า 2 ตารางสเปก CFH-32IVSA30 / CCS-32IVSA30-H"
+                },
+                "verifiedSpecs": {
+                  "type": "แบบตั้ง-แขวน ระบบ Inverter R32 (CFH-32IVSA30 / CCS-32IVSA30-H)",
+                  "btu": 30700,
+                  "seer": 17.09,
+                  "energyLabel": "เบอร์ 5 (★ seer=0 ในชีท = ยังไม่กรอก)",
+                  "inverter": true,
+                  "refrigerant": "R32",
+                  "voltage": "220V/1Ph/50Hz",
+                  "tis": "มอก. 2134-2553, มอก. 1529-2561 (แคตตาล็อก หน้า 2)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "pipe": "ท่อ 3/5 (ไม่แถมท่อ)",
+                  "missingCertsInSheet": "ว่างทั้ง 6 ช่องเอกสารรับรองในชีท — ขอเอกสารเพิ่มจากผู้ผลิต"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวน/ตั้งพื้น Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "Floor & Ceiling Type Inverter R32 (แคตตาล็อก หน้า 2)"
+                  },
+                  {
+                    "requirement": "BTU ≥ 30,000",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "30,700 BTU (แคตตาล็อก หน้า 2)"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5 + มอก.",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "SEER 17.09, มอก. 2134-2553 & 1529-2561 (หน้า 2); ขอไฟล์ใบรับรองเพิ่ม"
+                  }
+                ],
+                "margin": {
+                  "sheetPricePerUnit": 30100,
+                  "referencePricePerUnitUsed": 47200,
+                  "referenceLineTotalUsed": 519200,
+                  "sheetLineTotal": 331100,
+                  "marginPerUnit": 17100,
+                  "marginTotal": 188100,
+                  "note": "ราคาชีทรวม VAT เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้งและรื้อถอนเครื่องเดิม"
+                },
+                "reason": null
+              }
+            ]
+          }
+        ]
+      },
+      "docs": [
+        "Advance Payment Bond.pdf",
+        "Attach_TOR_1.pdf",
+        "Bid Bond.pdf",
+        "Document Part1.pdf",
+        "Document Part2.pdf",
+        "Performance Bond.pdf",
+        "action_plan.xlsx",
+        "annoudoc_2000201128_69129230127.pdf",
+        "bidding noltice.pdf",
+        "contract_01.pdf",
+        "definition_1.pdf",
+        "definition_2.pdf",
+        "doc_2000201128_69129230127.pdf",
+        "performance.pdf",
+        "quotation.pdf",
+        "pB0.pdf"
+      ],
+      "folder": "69129230127",
+      "source": "e-GP (process5.gprocurement.go.th) ค้นพบและดาวน์โหลดเอกสารครบเมื่อ 18 ธ.ค. 2569",
+      "specs": "จัดซื้อเครื่องปรับอากาศแบบแยกส่วน แบบแขวน ระบบ Inverter พร้อมรื้อถอนเครื่องเดิมและติดตั้ง รวม 14 เครื่อง: (1) ≥13,000 BTU จำนวน 3 เครื่อง (30,900/เครื่อง), (2) ≥30,000 BTU จำนวน 11 เครื่อง (47,200/เครื่อง); มอก. + ฉลากเบอร์ 5; ประกอบสำเร็จรูปจากโรงงานเดียวกัน; หน่วงเวลาคอมเพรสเซอร์; สวิตช์ 1 ตัว, ท่อทองแดงหุ้มฉนวน 4 ม., สายไฟไม่เกิน 15 ม., รีโมท",
+      "qual": "คุณสมบัติมาตรฐาน e-bidding + นิติบุคคลจดทะเบียนเกิน 1 ปีต้องมีมูลค่าสุทธิของกิจการเป็นบวก (งบแสดงฐานะการเงินปีสุดท้ายก่อนยื่นข้อเสนอ); ไม่พบข้อกำหนดผลงานหรือหนังสือแต่งตั้งตัวแทนจำหน่ายใน TOR",
+      "eval": "เกณฑ์ราคา พิจารณาตัดสินจากราคารวม",
+      "security": "หลักประกันสัญญา ร้อยละ 5 ของราคาค่าสิ่งของที่ประกวดราคาได้ (ทำสัญญาภายใน 7 วันนับถัดจากได้รับแจ้ง); ไม่ระบุหลักประกันการเสนอราคา (วงเงินไม่เกิน 5 ล้านบาท)",
+      "delivery": "ส่งมอบและติดตั้ง ณ สำนักงานศึกษาธิการจังหวัดสุรินทร์ ภายใน 60 วัน นับถัดจากวันที่ลงนามในสัญญา; จ่ายเงินงวดเดียวเมื่อส่งมอบครบถ้วนถูกต้อง",
+      "otherTerms": {
+        "price_validity_days": 60,
+        "price_validity_note": "เอกสารประกวดราคา (doc_) หน้า 7 กำหนดยืนราคาไม่น้อยกว่า 60 วัน (ขัดกับ Attach_TOR_1 ข้อ 10 หน้า 3 ที่ระบุไม่น้อยกว่า 30 วัน — ยึด 60 วันตามเอกสารประกวดราคา)",
+        "delivery_days": 60,
+        "defect_warranty": "รับประกันความชำรุดบกพร่อง 1 ปี นับถัดจากวันรับมอบ ซ่อมแซมแก้ไขภายใน 30 วัน โดยไม่คิดค่าใช้จ่าย",
+        "penalty_per_day_pct": 0.1,
+        "installation_included": true,
+        "dismantle_old_units": true
+      },
+      "next": null,
+      "risk": null,
+      "confidence": "สกัดจากเอกสาร e-GP ฉบับจริงครบทุกไฟล์เมื่อ 18 ธ.ค. 2569 (ประกาศเชิญชวน 2 หน้า, เอกสารประกวดราคา 14 หน้า อ่านข้อความตรง; Attach_TOR_1 4 หน้า และ pB0 1 หน้า เป็นภาพสแกน อ่าน OCR และตรวจตัวเลขสำคัญทุกตัวจากภาพ 300 dpi); แมตช์ SKU และยืนยันสเปกจากแคตตาล็อก PDF ครบทั้ง 3 ยี่ห้อ",
+      "notes": null,
+      "sources": [
+        {
+          "file": "69129230127/annoudoc_2000201128_69129230127.pdf",
+          "page": "1-2",
+          "note": "ประกาศเชิญชวน 17 ธ.ค. 2569"
+        },
+        {
+          "file": "69129230127/doc_2000201128_69129230127.pdf",
+          "page": "1-14",
+          "note": "เอกสารประกวดราคาเลขที่ 01/2570"
+        },
+        {
+          "file": "69129230127/Attach_TOR_1.pdf",
+          "page": "1-4",
+          "note": "รายละเอียดคุณลักษณะเฉพาะ TOR (สแกน — ตรวจภาพ 300 dpi)"
+        },
+        {
+          "file": "69129230127/pB0.pdf",
+          "page": 1,
+          "note": "ตารางวงเงินและราคากลาง บก.06 (สแกน — ตรวจภาพ 300 dpi)"
+        }
+      ],
+      "lastUpdated": "2026-12-18T10:35:00+07:00"
     }
   ]
 }
