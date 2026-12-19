@@ -614,10 +614,7 @@ h1 {
   font-weight: 700;
 }
 
-.table-wrap {
-  display: none;
-  overflow-x: auto;
-}
+.table-wrap { display: none; }
 
 .cards {
   display: grid;
