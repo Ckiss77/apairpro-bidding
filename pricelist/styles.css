@@ -428,6 +428,10 @@ h1 {
   text-overflow: ellipsis;
 }
 
+.filter-field-model {
+  grid-column: 1 / -1;
+}
+
 .pills {
   display: flex;
   flex-wrap: wrap;
@@ -943,6 +947,11 @@ body.modal-open { overflow: hidden; }
 @media (max-width: 520px) {
   .price-row { flex-direction: column; align-items: stretch; }
   .price-to { display: none; }
+  .filter-field select {
+    padding: 0 28px 0 10px;
+    background-position: right 8px center;
+    font-size: 0.9rem;
+  }
 }
 
 @media (max-width: 359px) {
