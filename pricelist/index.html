@@ -231,7 +231,7 @@
     <p class="noscript">กรุณาเปิดใช้งาน JavaScript เพื่อค้นหาและกรองตารางราคา</p>
   </noscript>
 
-  <!-- Promotion link: edit promotionUrl in config.json. Leave it empty until the link is ready. -->
+  <!-- Promotion link: app.js reads config.json, then the live promotion API, then the static promotionUrl fallback. -->
   <script src="./app.js"></script>
 </body>
 </html>
