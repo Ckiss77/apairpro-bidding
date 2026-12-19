@@ -1,3 +1,5 @@
 {
-  "promotionUrl": ""
+  "promotionUrl": "",
+  "promotionApiUrl": "https://promo-link.apps.grok.bot/api/promo",
+  "promotionAdminUrl": "https://promo-link.apps.grok.bot"
 }

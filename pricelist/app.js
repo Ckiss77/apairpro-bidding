@@ -1,8 +1,10 @@
 /* AP AIRPRO wall-type price list.
-   The promotion button reads promotionUrl from ./config.json at runtime.
-   Leave that value as "" until a real link is ready.
+   The promotion button prefers a live URL from config.promotionApiUrl.
+   If that request fails or returns no usable link, it falls back to
+   config.promotionUrl. Leave promotionUrl as "" until a static link is ready.
    PROMOTION_URL is used only when config.json cannot be loaded. */
 const PROMOTION_URL = "";
+const PROMO_API_TIMEOUT_MS = 5000;
 
 const MONTHS = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.", "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."];
 
@@ -578,13 +580,47 @@ function showLoadError() {
 
 async function loadConfig() {
   try {
-    const response = await fetch("./config.json", { cache: "no-cache" });
+    const response = await fetch("./config.json", { cache: "no-store" });
     if (!response.ok) throw new Error("config");
     const data = await response.json();
-    return typeof data.promotionUrl === "string" ? data.promotionUrl.trim() : "";
+    return {
+      promotionUrl: typeof data.promotionUrl === "string" ? data.promotionUrl.trim() : "",
+      promotionApiUrl: typeof data.promotionApiUrl === "string" ? data.promotionApiUrl.trim() : ""
+    };
   } catch (err) {
-    return String(PROMOTION_URL || "").trim();
+    return {
+      promotionUrl: String(PROMOTION_URL || "").trim(),
+      promotionApiUrl: ""
+    };
   }
+}
+
+async function fetchPromotionFromApi(apiUrl) {
+  const endpoint = safeUrl(apiUrl);
+  if (!endpoint) return "";
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), PROMO_API_TIMEOUT_MS);
+  try {
+    const response = await fetch(endpoint, { cache: "no-store", signal: controller.signal });
+    if (response.status !== 200) return "";
+    const data = await response.json();
+    const url = data && typeof data.promotionUrl === "string" ? data.promotionUrl.trim() : "";
+    return isHttpUrl(url) ? safeUrl(url) : "";
+  } catch (err) {
+    return "";
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function resolvePromotionUrl() {
+  const config = await loadConfig();
+  if (config.promotionApiUrl) {
+    const liveUrl = await fetchPromotionFromApi(config.promotionApiUrl);
+    if (liveUrl) return liveUrl;
+  }
+  return config.promotionUrl;
 }
 
 async function loadProducts() {
@@ -681,7 +717,7 @@ function bind() {
 
 async function init() {
   bind();
-  promotionUrl = await loadConfig();
+  promotionUrl = await resolvePromotionUrl();
   let data;
   try {
     data = await loadProducts();
