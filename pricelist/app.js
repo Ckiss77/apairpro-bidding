@@ -13,12 +13,14 @@ const PRESETS = [
   { id: "ge25", label: "฿25,000 ขึ้นไป", min: "25000", max: "" }
 ];
 
+const DEFAULT_SORT = "brand-az";
+
 const SORTS = {
+  "brand-az": "ยี่ห้อ A–Z",
   "price-asc": "ราคาต่ำ → สูง",
   "price-desc": "ราคาสูง → ต่ำ",
   "btu-asc": "BTU ต่ำ → สูง",
-  "seer-desc": "SEER สูง → ต่ำ",
-  "brand-az": "ยี่ห้อ A–Z"
+  "seer-desc": "SEER สูง → ต่ำ"
 };
 
 const state = {
@@ -29,7 +31,7 @@ const state = {
   star: "all",
   priceMin: "",
   priceMax: "",
-  sort: "price-asc"
+  sort: DEFAULT_SORT
 };
 
 let items = [];
@@ -411,7 +413,7 @@ function isDirty() {
     state.star !== "all" ||
     state.priceMin ||
     state.priceMax ||
-    state.sort !== "price-asc"
+    state.sort !== DEFAULT_SORT
   );
 }
 
@@ -479,11 +481,11 @@ function clearAll() {
   state.star = "all";
   state.priceMin = "";
   state.priceMax = "";
-  state.sort = "price-asc";
+  state.sort = DEFAULT_SORT;
   $("q").value = "";
   $("price-min").value = "";
   $("price-max").value = "";
-  $("sort").value = "price-asc";
+  $("sort").value = DEFAULT_SORT;
   apply();
 }
 
