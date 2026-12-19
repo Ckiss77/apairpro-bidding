@@ -425,10 +425,11 @@ h1 {
 
 .filter-field select {
   width: 100%;
+  min-width: 0;
   text-overflow: ellipsis;
 }
 
-.filter-field-model {
+.filter-field-star {
   grid-column: 1 / -1;
 }
 
@@ -978,8 +979,17 @@ body.modal-open { overflow: hidden; }
   .filter-toggle { display: none; }
   .filter-panel { display: block; animation: none; }
   .select-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 10px 14px;
+  }
+  .filter-field-brand,
+  .filter-field-type,
+  .filter-field-btu,
+  .filter-field-star {
+    grid-column: span 2;
+  }
+  .filter-field-model {
+    grid-column: span 4;
   }
   .table-wrap { display: block; margin-top: 16px; }
   .cards { display: none; }
@@ -1010,6 +1020,7 @@ body.modal-open { overflow: hidden; }
 
 @media (max-width: 359px) {
   .select-grid { grid-template-columns: 1fr; }
+  .filter-field-star { grid-column: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
