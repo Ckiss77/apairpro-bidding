@@ -12,7 +12,6 @@ const MSG = {
   connect: "ไม่สามารถเชื่อมต่อระบบหลังบ้านได้ในขณะนี้ กรุณาตรวจสอบว่าระบบเปิดสิทธิ์เป็นสาธารณะ (Public) แล้ว",
   pinRequired: "กรุณากรอกรหัส PIN",
   urlInvalid: "กรุณากรอกลิงก์ที่ขึ้นต้นด้วย http:// หรือ https://",
-  urlMissing: "ยังไม่มีลิงก์ให้เปิด กรุณากรอกหรือบันทึกลิงก์ก่อน",
   promoSaved: "บันทึกลิงก์เรียบร้อยแล้ว",
   pinChanged: "เปลี่ยนรหัส PIN เรียบร้อยแล้ว",
   pinMismatch: "รหัส PIN ใหม่และช่องยืนยันไม่ตรงกัน",
@@ -98,7 +97,7 @@ function showBanner(id, message) {
 
 function setBusy(isBusy) {
   busy = isBusy;
-  ["login-btn", "save-promo-btn", "test-promo-btn", "change-pin-btn", "logout-btn"].forEach((id) => {
+  ["login-btn", "save-promo-btn", "change-pin-btn", "logout-btn"].forEach((id) => {
     const el = $(id);
     if (el) el.disabled = isBusy;
   });
@@ -332,21 +331,6 @@ async function onSavePromo(event) {
   }
 }
 
-function onTestPromo() {
-  showBanner("promo-error", "");
-  const draft = currentDraftUrl();
-  const target = safeHttpUrl(draft) || savedPromotionUrl;
-  if (!target) {
-    showBanner("promo-error", draft ? MSG.urlInvalid : MSG.urlMissing);
-    return;
-  }
-  const link = document.createElement("a");
-  link.href = target;
-  link.target = "_blank";
-  link.rel = "noopener noreferrer";
-  link.click();
-}
-
 function onTogglePin() {
   const toggle = $("pin-toggle");
   const panel = $("pin-panel");
@@ -433,7 +417,6 @@ function onLogout() {
 function bind() {
   $("login-form").addEventListener("submit", onLogin);
   $("promo-form").addEventListener("submit", onSavePromo);
-  $("test-promo-btn").addEventListener("click", onTestPromo);
   $("pin-toggle").addEventListener("click", onTogglePin);
   $("pin-form").addEventListener("submit", onChangePin);
   $("logout-btn").addEventListener("click", onLogout);

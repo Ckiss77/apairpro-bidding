@@ -318,8 +318,7 @@ button { cursor: pointer; }
 
 .field input::placeholder { color: #6b7784; font-weight: 500; }
 
-.btn-primary,
-.btn-ghost {
+.btn-primary {
   min-height: 48px;
   padding: 0 18px;
   border-radius: 12px;
@@ -335,28 +334,10 @@ button { cursor: pointer; }
 
 .btn-primary:hover { background: #000; }
 
-.btn-primary:disabled,
-.btn-ghost:disabled {
+.btn-primary:disabled {
   opacity: 0.55;
   cursor: default;
 }
-
-.btn-ghost {
-  background: white;
-  border: 1px solid #d5dee6;
-  color: var(--ink);
-}
-
-.btn-ghost:hover { background: var(--paper); }
-
-.btn-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.btn-row .btn-primary,
-.btn-row .btn-ghost { flex: 1 1 180px; }
 
 .banner {
   margin: 0;
