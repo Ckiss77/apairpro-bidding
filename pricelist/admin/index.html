@@ -5,100 +5,168 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#1C1F24">
-  <meta http-equiv="refresh" content="0; url=https://promo-link.apps.grok.bot">
-  <title>AP AIRPRO — หน้าจัดการโปรโมชั่น</title>
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+  <title>AP AIRPRO — ระบบหลังบ้านปุ่มตรวจสอบโปรโมชั่น</title>
   <link rel="canonical" href="https://apairpro.com/pricelist/admin/">
   <link rel="icon" href="../assets/logo.jpg">
+  <link rel="apple-touch-icon" href="../assets/logo.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --ink: #1c1f24;
-      --paper: #f4f7fa;
-      --blue: #1b8cc4;
-      --blue-deep: #0e6a96;
-      --white: #ffffff;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Plus Jakarta Sans", "Prompt", "Noto Sans Thai", "Segoe UI", sans-serif;
-      line-height: 1.55;
-    }
-    .card {
-      width: min(440px, 100%);
-      background: var(--white);
-      border-radius: 20px;
-      padding: 32px 28px;
-      box-shadow: 0 16px 40px rgba(28, 31, 36, 0.08);
-      text-align: center;
-    }
-    .logo-wrap {
-      width: 72px;
-      height: 72px;
-      margin: 0 auto 16px;
-      border-radius: 50%;
-      overflow: hidden;
-      background: #232323;
-      box-shadow: 0 0 0 2px rgba(27, 140, 196, 0.28);
-    }
-    .logo-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transform: scale(1.26);
-    }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 1.35rem;
-      letter-spacing: -0.02em;
-    }
-    p { margin: 0 0 22px; color: #5e6a75; }
-    .cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 48px;
-      padding: 0 22px;
-      border-radius: 999px;
-      background: var(--ink);
-      color: white;
-      font-weight: 700;
-      text-decoration: none;
-      box-shadow: 0 0 0 2px var(--blue), 0 8px 20px rgba(0, 0, 0, 0.12);
-    }
-    .cta:hover { background: #000; }
-    .cta:focus-visible {
-      outline: 3px solid #0ea5e9;
-      outline-offset: 3px;
-    }
-    .brand {
-      margin: 18px 0 0;
-      font-size: 0.86rem;
-      color: var(--blue-deep);
-      font-weight: 600;
-    }
-  </style>
-  <script>
-    window.location.replace("https://promo-link.apps.grok.bot");
-  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./admin.css">
 </head>
 <body>
-  <main class="card">
-    <div class="logo-wrap">
-      <img src="../assets/logo.jpg" alt="โลโก้ AP AIRPRO เอพีแอร์โปร" width="447" height="447">
+  <a class="skip" href="#admin-main">ข้ามไปที่เนื้อหาหลัก</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <div class="nav-brand">
+        <span class="logo-wrap">
+          <img src="../assets/logo.jpg" alt="โลโก้ AP AIRPRO เอพีแอร์โปร" width="447" height="447">
+        </span>
+        <span class="nav-text">
+          <span class="nav-title">AP AIRPRO · เอพีแอร์โปร</span>
+          <span class="nav-sub">ระบบหลังบ้านปุ่มตรวจสอบโปรโมชั่น</span>
+        </span>
+      </div>
+      <div class="nav-actions">
+        <a class="nav-link" href="../">กลับหน้าตารางราคา</a>
+        <button type="button" class="btn-logout" id="logout-btn" hidden>ออกจากระบบ</button>
+      </div>
     </div>
-    <h1>กำลังเปิดหน้าจัดการโปรโมชั่น</h1>
-    <p>หากหน้าไม่เปลี่ยนอัตโนมัติ ให้กดปุ่มด้านล่างเพื่อไปยังระบบจัดการลิงก์โปรโมชั่น</p>
-    <a class="cta" href="https://promo-link.apps.grok.bot">เปิดหน้าจัดการโปรโมชั่น</a>
-    <p class="brand">AP AIRPRO · เอพีแอร์โปร</p>
+  </header>
+
+  <main id="admin-main" class="admin-main">
+    <div class="wrap admin-wrap">
+      <p id="boot-status" class="boot-status" role="status">กำลังตรวจสอบสิทธิ์การเข้าใช้งาน…</p>
+
+      <section id="lock-view" class="panel lock-panel" hidden aria-labelledby="lock-title">
+        <div class="lock-logo">
+          <span class="logo-wrap lg">
+            <img src="../assets/logo.jpg" alt="" width="447" height="447">
+          </span>
+        </div>
+        <h1 id="lock-title">ระบบหลังบ้าน · <span class="nowrap">ปุ่มตรวจสอบโปรโมชั่น</span> <span class="nowrap">(AP AIRPRO)</span></h1>
+        <p class="lede-admin">กรอกรหัส PIN เพื่อจัดการลิงก์ปลายทางของปุ่มตรวจสอบโปรโมชั่น</p>
+
+        <form id="login-form" class="stack-form" novalidate>
+          <label class="field" for="pin-input">
+            <span>รหัส PIN</span>
+            <input
+              id="pin-input"
+              name="pin"
+              type="password"
+              autocomplete="current-password"
+              inputmode="text"
+              required
+              maxlength="64"
+              aria-describedby="login-error"
+            >
+          </label>
+          <p id="login-error" class="banner banner-error" hidden role="alert"></p>
+          <button type="submit" class="btn-primary" id="login-btn">เข้าสู่ระบบ</button>
+        </form>
+      </section>
+
+      <section id="editor-view" class="editor-view" hidden>
+        <div class="section-intro">
+          <h1>จัดการปุ่มตรวจสอบโปรโมชั่น</h1>
+          <p>ตั้งค่าลิงก์ปลายทางที่ลูกค้าจะเปิดเมื่อกดปุ่มตรวจสอบโปรโมชั่นบนตารางราคา</p>
+        </div>
+
+        <article class="panel" aria-labelledby="promo-card-title">
+          <div class="section-head">
+            <h2 id="promo-card-title">จัดการลิงก์ปุ่มตรวจสอบโปรโมชั่น</h2>
+            <p>บันทึกลิงก์ใหม่แล้วปุ่มบนหน้าตารางราคาจะใช้ลิงก์นี้ทันที</p>
+          </div>
+
+          <dl class="meta-grid">
+            <div>
+              <dt>ลิงก์ที่บันทึกไว้</dt>
+              <dd id="current-url">ยังไม่ได้ตั้งค่าลิงก์โปรโมชั่น</dd>
+            </div>
+            <div>
+              <dt>อัปเดตล่าสุด</dt>
+              <dd id="updated-at">—</dd>
+            </div>
+          </dl>
+
+          <form id="promo-form" class="stack-form" novalidate>
+            <label class="field" for="promo-url">
+              <span>ลิงก์ปลายทางใหม่</span>
+              <input
+                id="promo-url"
+                name="promotionUrl"
+                type="url"
+                inputmode="url"
+                autocomplete="off"
+                placeholder="https://..."
+                spellcheck="false"
+              >
+            </label>
+            <p id="promo-error" class="banner banner-error" hidden role="alert"></p>
+            <p id="promo-success" class="banner banner-success" hidden role="status"></p>
+            <div class="btn-row">
+              <button type="submit" class="btn-primary" id="save-promo-btn">บันทึกลิงก์</button>
+              <button type="button" class="btn-ghost" id="test-promo-btn">ทดสอบเปิดลิงก์</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="panel pin-card" aria-labelledby="pin-card-title">
+          <button type="button" class="collapse-toggle" id="pin-toggle" aria-expanded="false" aria-controls="pin-panel">
+            <span>
+              <strong id="pin-card-title">เปลี่ยนรหัส PIN</strong>
+              <span class="collapse-sub">อัปเดตรหัสสำหรับเข้าสู่ระบบหลังบ้าน</span>
+            </span>
+            <svg class="chevron" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <div id="pin-panel" class="collapse-panel" hidden>
+            <form id="pin-form" class="stack-form" novalidate>
+              <label class="field" for="current-pin">
+                <span>รหัส PIN ปัจจุบัน</span>
+                <input id="current-pin" name="currentPin" type="password" autocomplete="current-password" required maxlength="64">
+              </label>
+              <label class="field" for="new-pin">
+                <span>รหัส PIN ใหม่ (4–32 ตัวอักษร)</span>
+                <input id="new-pin" name="newPin" type="password" autocomplete="new-password" required minlength="4" maxlength="32">
+              </label>
+              <label class="field" for="confirm-pin">
+                <span>ยืนยันรหัส PIN ใหม่</span>
+                <input id="confirm-pin" name="confirmPin" type="password" autocomplete="new-password" required minlength="4" maxlength="32">
+              </label>
+              <p id="pin-error" class="banner banner-error" hidden role="alert"></p>
+              <p id="pin-success" class="banner banner-success" hidden role="status"></p>
+              <button type="submit" class="btn-primary" id="change-pin-btn">บันทึกรหัส PIN ใหม่</button>
+            </form>
+          </div>
+        </article>
+      </section>
+    </div>
   </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <span class="logo-wrap sm">
+          <img src="../assets/logo.jpg" alt="" width="447" height="447">
+        </span>
+        <div>
+          <strong>AP AIRPRO · เอพีแอร์โปร</strong>
+          <p>ระบบหลังบ้านปุ่มตรวจสอบโปรโมชั่น</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">กรุณาเปิดใช้งาน JavaScript เพื่อเข้าสู่ระบบหลังบ้าน</p>
+  </noscript>
+
+  <script src="./admin.js"></script>
 </body>
 </html>
