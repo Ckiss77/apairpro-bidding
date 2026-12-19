@@ -127,6 +127,10 @@
         <div id="filter-panel" class="filter-panel">
           <div class="select-grid">
             <label class="filter-field">
+              <span class="filter-label" id="label-brand">ยี่ห้อ</span>
+              <select id="filter-brand" aria-labelledby="label-brand"></select>
+            </label>
+            <label class="filter-field">
               <span class="filter-label" id="label-type">ระบบ</span>
               <select id="filter-type" aria-labelledby="label-type"></select>
             </label>
@@ -135,12 +139,12 @@
               <select id="filter-star" aria-labelledby="label-star"></select>
             </label>
             <label class="filter-field">
-              <span class="filter-label" id="label-brand">ยี่ห้อ</span>
-              <select id="filter-brand" aria-labelledby="label-brand"></select>
-            </label>
-            <label class="filter-field">
               <span class="filter-label" id="label-btu">ขนาด BTU</span>
               <select id="filter-btu" aria-labelledby="label-btu"></select>
+            </label>
+            <label class="filter-field filter-field-model">
+              <span class="filter-label" id="label-model">รุ่น</span>
+              <select id="filter-model" aria-labelledby="label-model"></select>
             </label>
           </div>
 
@@ -175,11 +179,11 @@
             <span class="sr" for="sort">เรียงลำดับ</span>
             <span class="sort-label" aria-hidden="true">เรียง</span>
             <select id="sort">
+              <option value="brand-az" selected>ยี่ห้อ A–Z</option>
               <option value="price-asc">ราคาต่ำ → สูง</option>
               <option value="price-desc">ราคาสูง → ต่ำ</option>
               <option value="btu-asc">BTU ต่ำ → สูง</option>
               <option value="seer-desc">SEER สูง → ต่ำ</option>
-              <option value="brand-az">ยี่ห้อ A–Z</option>
             </select>
           </label>
         </div>

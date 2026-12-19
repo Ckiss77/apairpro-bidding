@@ -13,12 +13,14 @@ const PRESETS = [
   { id: "ge25", label: "฿25,000 ขึ้นไป", min: "25000", max: "" }
 ];
 
+const DEFAULT_SORT = "brand-az";
+
 const SORTS = {
+  "brand-az": "ยี่ห้อ A–Z",
   "price-asc": "ราคาต่ำ → สูง",
   "price-desc": "ราคาสูง → ต่ำ",
   "btu-asc": "BTU ต่ำ → สูง",
-  "seer-desc": "SEER สูง → ต่ำ",
-  "brand-az": "ยี่ห้อ A–Z"
+  "seer-desc": "SEER สูง → ต่ำ"
 };
 
 const state = {
@@ -27,9 +29,10 @@ const state = {
   airtype: "all",
   btu: "all",
   star: "all",
+  model: "all",
   priceMin: "",
   priceMax: "",
-  sort: "price-asc"
+  sort: DEFAULT_SORT
 };
 
 let items = [];
@@ -162,6 +165,7 @@ function passes(item, ignore) {
   if (ignore !== "airtype" && state.airtype !== "all" && item.airtype !== state.airtype) return false;
   if (ignore !== "btu" && state.btu !== "all" && item.btu !== Number(state.btu)) return false;
   if (ignore !== "star" && state.star !== "all" && item.starSeer !== Number(state.star)) return false;
+  if (ignore !== "model" && state.model !== "all" && item.name !== state.model) return false;
   if (ignore !== "price" && !matchesPrice(item)) return false;
   return true;
 }
@@ -387,6 +391,16 @@ function updateFilterStates() {
     label: optionLabel(`${formatInt(btu)} BTU`, countWhere("btu", (item) => item.btu === btu))
   }))), state.btu);
 
+  const models = [...new Set(items.map((item) => item.name))]
+    .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
+  fillSelect($("filter-model"), [
+    { value: "all", label: optionLabel("ทุกรุ่น", countWhere("model", () => true)) }
+  ].concat(models.flatMap((name) => {
+    const count = countWhere("model", (item) => item.name === name);
+    if (count === 0 && name !== state.model) return [];
+    return [{ value: name, label: optionLabel(name, count) }];
+  })), state.model);
+
   const activePreset = PRESETS.find((preset) => preset.min === state.priceMin && preset.max === state.priceMax);
   document.querySelectorAll("#preset-pills .pill").forEach((button) => {
     button.setAttribute("aria-pressed", activePreset && button.dataset.value === activePreset.id ? "true" : "false");
@@ -409,9 +423,10 @@ function isDirty() {
     state.airtype !== "all" ||
     state.btu !== "all" ||
     state.star !== "all" ||
+    state.model !== "all" ||
     state.priceMin ||
     state.priceMax ||
-    state.sort !== "price-asc"
+    state.sort !== DEFAULT_SORT
   );
 }
 
@@ -421,6 +436,7 @@ function activeFilterCount() {
   if (state.airtype !== "all") count += 1;
   if (state.btu !== "all") count += 1;
   if (state.star !== "all") count += 1;
+  if (state.model !== "all") count += 1;
   if (state.priceMin || state.priceMax) count += 1;
   return count;
 }
@@ -439,6 +455,7 @@ function updateToolbar(shown) {
   if (state.airtype !== "all") bits.push(state.airtype);
   if (state.btu !== "all") bits.push(`${formatInt(state.btu)} BTU`);
   if (state.star !== "all") bits.push(`${state.star}★`);
+  if (state.model !== "all") bits.push(state.model);
   if (state.priceMin || state.priceMax) {
     const min = state.priceMin ? `฿${formatInt(state.priceMin)}` : "ไม่จำกัด";
     const max = state.priceMax ? `฿${formatInt(state.priceMax)}` : "ไม่จำกัด";
@@ -477,13 +494,14 @@ function clearAll() {
   state.airtype = "all";
   state.btu = "all";
   state.star = "all";
+  state.model = "all";
   state.priceMin = "";
   state.priceMax = "";
-  state.sort = "price-asc";
+  state.sort = DEFAULT_SORT;
   $("q").value = "";
   $("price-min").value = "";
   $("price-max").value = "";
-  $("sort").value = "price-asc";
+  $("sort").value = DEFAULT_SORT;
   apply();
 }
 
@@ -606,6 +624,10 @@ function bind() {
   });
   $("filter-btu").addEventListener("change", () => {
     state.btu = $("filter-btu").value;
+    apply();
+  });
+  $("filter-model").addEventListener("change", () => {
+    state.model = $("filter-model").value;
     apply();
   });
   $("filter-panel").addEventListener("click", onFilterClick);
