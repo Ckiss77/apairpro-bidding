@@ -29,6 +29,7 @@ const state = {
   airtype: "all",
   btu: "all",
   star: "all",
+  model: "all",
   priceMin: "",
   priceMax: "",
   sort: DEFAULT_SORT
@@ -104,6 +105,7 @@ function isHttpUrl(url) {
 function haystack(item) {
   const bits = [
     item.brandname,
+    item.model,
     item.airtype,
     item.airtype === "Inverter" ? "อินเวอร์เตอร์" : "ฟิกซ์สปีด ธรรมดา",
     item.name
@@ -164,6 +166,7 @@ function passes(item, ignore) {
   if (ignore !== "airtype" && state.airtype !== "all" && item.airtype !== state.airtype) return false;
   if (ignore !== "btu" && state.btu !== "all" && item.btu !== Number(state.btu)) return false;
   if (ignore !== "star" && state.star !== "all" && item.starSeer !== Number(state.star)) return false;
+  if (ignore !== "model" && state.model !== "all" && item.model !== state.model) return false;
   if (ignore !== "price" && !matchesPrice(item)) return false;
   return true;
 }
@@ -235,6 +238,17 @@ function typeBadge(airtype) {
   return `<span class="badge-type ${kind}">${esc(airtype)}</span>`;
 }
 
+function modelText(item) {
+  const model = String(item.model || "").trim();
+  return model || "-";
+}
+
+function modelHtml(item) {
+  const model = modelText(item);
+  if (model === "-") return '<span class="muted">-</span>';
+  return `<span class="model-name">${esc(model)}</span>`;
+}
+
 function docLinks(item) {
   const links = [];
   const add = (url, label) => {
@@ -257,6 +271,7 @@ function renderTable(rows) {
   const body = rows.map((item) => `
     <tr class="product">
       <td><span class="brand">${esc(item.brandname)}</span></td>
+      <td class="model">${modelHtml(item)}</td>
       <td class="name">${esc(item.name)}</td>
       <td>${typeBadge(item.airtype)}</td>
       <td class="num">${item.btu > 0 ? esc(btuText(item.btu)) : '<span class="muted">-</span>'}</td>
@@ -271,19 +286,21 @@ function renderTable(rows) {
     <table>
       <caption class="sr">ตารางราคาแอร์ติดผนัง AP AIRPRO</caption>
       <colgroup>
-        <col style="width:12%">
-        <col style="width:22%">
         <col style="width:11%">
-        <col style="width:12%">
-        <col style="width:7%">
+        <col style="width:16%">
+        <col style="width:20%">
         <col style="width:10%">
+        <col style="width:9%">
+        <col style="width:6%">
+        <col style="width:8%">
+        <col style="width:9%">
         <col style="width:11%">
-        <col style="width:15%">
       </colgroup>
       <thead>
         <tr>
           <th scope="col">ยี่ห้อ</th>
           <th scope="col">รุ่น</th>
+          <th scope="col" class="sku">รหัสสินค้า / รายละเอียด</th>
           <th scope="col">ระบบ</th>
           <th scope="col" class="num">BTU</th>
           <th scope="col" class="num">SEER</th>
@@ -307,6 +324,10 @@ function renderCards(rows) {
           <span class="brand">${esc(item.brandname)}</span>
           ${typeBadge(item.airtype)}
         </div>
+        <p class="card-model">
+          <span class="card-model-label">รุ่น</span>
+          <span class="card-model-name">${esc(modelText(item))}</span>
+        </p>
         <h3>${esc(item.name)}</h3>
         ${priceHtml(item.price, true)}
         <ul class="chips">
@@ -389,6 +410,16 @@ function updateFilterStates() {
     label: optionLabel(`${formatInt(btu)} BTU`, countWhere("btu", (item) => item.btu === btu))
   }))), state.btu);
 
+  const models = [...new Set(items.map((item) => String(item.model || "").trim()).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
+  fillSelect($("filter-model"), [
+    { value: "all", label: optionLabel("ทุกรุ่น", countWhere("model", () => true)) }
+  ].concat(models.flatMap((model) => {
+    const count = countWhere("model", (item) => item.model === model);
+    if (count === 0 && model !== state.model) return [];
+    return [{ value: model, label: optionLabel(model, count) }];
+  })), state.model);
+
   const activePreset = PRESETS.find((preset) => preset.min === state.priceMin && preset.max === state.priceMax);
   document.querySelectorAll("#preset-pills .pill").forEach((button) => {
     button.setAttribute("aria-pressed", activePreset && button.dataset.value === activePreset.id ? "true" : "false");
@@ -411,6 +442,7 @@ function isDirty() {
     state.airtype !== "all" ||
     state.btu !== "all" ||
     state.star !== "all" ||
+    state.model !== "all" ||
     state.priceMin ||
     state.priceMax ||
     state.sort !== DEFAULT_SORT
@@ -423,6 +455,7 @@ function activeFilterCount() {
   if (state.airtype !== "all") count += 1;
   if (state.btu !== "all") count += 1;
   if (state.star !== "all") count += 1;
+  if (state.model !== "all") count += 1;
   if (state.priceMin || state.priceMax) count += 1;
   return count;
 }
@@ -441,6 +474,7 @@ function updateToolbar(shown) {
   if (state.airtype !== "all") bits.push(state.airtype);
   if (state.btu !== "all") bits.push(`${formatInt(state.btu)} BTU`);
   if (state.star !== "all") bits.push(`${state.star}★`);
+  if (state.model !== "all") bits.push(state.model);
   if (state.priceMin || state.priceMax) {
     const min = state.priceMin ? `฿${formatInt(state.priceMin)}` : "ไม่จำกัด";
     const max = state.priceMax ? `฿${formatInt(state.priceMax)}` : "ไม่จำกัด";
@@ -479,6 +513,7 @@ function clearAll() {
   state.airtype = "all";
   state.btu = "all";
   state.star = "all";
+  state.model = "all";
   state.priceMin = "";
   state.priceMax = "";
   state.sort = DEFAULT_SORT;
@@ -608,6 +643,10 @@ function bind() {
   });
   $("filter-btu").addEventListener("change", () => {
     state.btu = $("filter-btu").value;
+    apply();
+  });
+  $("filter-model").addEventListener("change", () => {
+    state.model = $("filter-model").value;
     apply();
   });
   $("filter-panel").addEventListener("click", onFilterClick);

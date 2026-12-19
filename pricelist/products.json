@@ -1,9 +1,25 @@
 {
-  "updatedAt": "2026-12-19T05:35:10+07:00",
-  "count": 111,
+  "updatedAt": "2026-12-19T17:53:59+07:00",
+  "count": 113,
   "items": [
     {
       "brandname": "Aufit by Aux",
+      "model": "NEO COOL (Inverter)",
+      "airtype": "Inverter",
+      "name": "FW09QHB4DI-0 / F09QHB4DI-0 9000 BTU (ท่อนอก 2/3)",
+      "btu": 9000,
+      "seer": "17.09",
+      "seerNum": 17.09,
+      "starSeer": 0,
+      "price": 6100,
+      "cat1": "https://drive.google.com/file/d/1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p/view?usp=drive_link",
+      "cat4": "",
+      "installationManual": "",
+      "compressor": ""
+    },
+    {
+      "brandname": "Aufit by Aux",
+      "model": "NEO COOL (Inverter)",
       "airtype": "Inverter",
       "name": "FW12QHB4DI-0 / F12QHB4DI-0 12300 BTU",
       "btu": 12000,
@@ -18,6 +34,7 @@
     },
     {
       "brandname": "Aufit by Aux",
+      "model": "NEO COOL (Inverter)",
       "airtype": "Inverter",
       "name": "FW18QHE4DI-1 / F18QHE4DI-1 18900 BTU",
       "btu": 18000,
@@ -32,6 +49,7 @@
     },
     {
       "brandname": "Aufit by Aux",
+      "model": "NEO COOL (Inverter)",
       "airtype": "Inverter",
       "name": "FW24QHA4DI-1 / F24QHA4DI-1 25900 BTU",
       "btu": 24000,
@@ -46,6 +64,7 @@
     },
     {
       "brandname": "AUX",
+      "model": "ME Series (Inverter) ★",
       "airtype": "Inverter",
       "name": "ASW-09/DIM-1S 9500 BTU",
       "btu": 9000,
@@ -60,6 +79,7 @@
     },
     {
       "brandname": "AUX",
+      "model": "MA-3S Series (Inverter) ★★★",
       "airtype": "Inverter",
       "name": "ASW-09/DIMA-3S 9000 BTU",
       "btu": 9000,
@@ -74,6 +94,7 @@
     },
     {
       "brandname": "AUX",
+      "model": "ME Series (Inverter) ★",
       "airtype": "Inverter",
       "name": "ASW-13/DIM-1S 12400 BTU",
       "btu": 12000,
@@ -88,6 +109,7 @@
     },
     {
       "brandname": "AUX",
+      "model": "MA , C Series (Inverter)",
       "airtype": "Inverter",
       "name": "ASW-18 18000 BTU กล่องปลวกกิน",
       "btu": 18000,
@@ -102,6 +124,7 @@
     },
     {
       "brandname": "AUX",
+      "model": "ME Series (Inverter) ★",
       "airtype": "Inverter",
       "name": "ASW-18/DIM-1S 18700 BTU",
       "btu": 18000,
@@ -116,6 +139,7 @@
     },
     {
       "brandname": "AUX",
+      "model": "ME Series (Inverter) ★",
       "airtype": "Inverter",
       "name": "ASW-24/DIM-1S 24600 BTU",
       "btu": 24000,
@@ -130,6 +154,7 @@
     },
     {
       "brandname": "Candy",
+      "model": "Inverter",
       "airtype": "Inverter",
       "name": "CE-24VPGT 24000 BTU",
       "btu": 24000,
@@ -144,6 +169,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "TECH S (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "NSAA013 12000 BTU (2/4)",
       "btu": 12000,
@@ -158,6 +184,22 @@
     },
     {
       "brandname": "Carrier",
+      "model": "TECH S (Fix Speed)",
+      "airtype": "Fix-Speed",
+      "name": "NSAA018 18000 BTU (2/4)",
+      "btu": 18000,
+      "seer": "13.65",
+      "seerNum": 13.65,
+      "starSeer": 0,
+      "price": 14000,
+      "cat1": "https://carrierthailand.com/wp-content/uploads/2026/05/PDF-Catalog-TECH-VTECH-S-2026.pdf",
+      "cat4": "",
+      "installationManual": "",
+      "compressor": ""
+    },
+    {
+      "brandname": "Carrier",
+      "model": "TECH S (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "NSAA024 24500 BTU (3/5)",
       "btu": 24000,
@@ -172,6 +214,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "TECH V (Inverter)",
       "airtype": "Inverter",
       "name": "NVAA010 9000 BTU (ท่อ 2/3)",
       "btu": 9000,
@@ -186,6 +229,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "TECH V (Inverter)",
       "airtype": "Inverter",
       "name": "NVAA013 12000 BTU (ท่อ 2/3)",
       "btu": 12000,
@@ -200,6 +244,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "TECH V (Inverter)",
       "airtype": "Inverter",
       "name": "NVAA018 18000 BTU (ท่อ 2/4)",
       "btu": 18000,
@@ -214,6 +259,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "Copper 7 (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "TSAA18 A 18000 BTU (ท่อ 2/4)",
       "btu": 18000,
@@ -228,6 +274,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "X-Inverter Plus (ดำ)",
       "airtype": "Inverter",
       "name": "TVAB010A-B-I 9200 BTU (ท่อ 2/3)",
       "btu": 9000,
@@ -242,6 +289,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "X-Inverter Plus (ดำ)",
       "airtype": "Inverter",
       "name": "TVAB013A-B-I 12200 BTU (ท่อ 2/3)",
       "btu": 12000,
@@ -256,6 +304,22 @@
     },
     {
       "brandname": "Carrier",
+      "model": "X-Inverter Plus (เขียว)",
+      "airtype": "Inverter",
+      "name": "TVAB013A-G-I  12200 BTU (ท่อ2/3)",
+      "btu": 12000,
+      "seer": "",
+      "seerNum": null,
+      "starSeer": 0,
+      "price": 19600,
+      "cat1": "",
+      "cat4": "",
+      "installationManual": "",
+      "compressor": ""
+    },
+    {
+      "brandname": "Carrier",
+      "model": "X-Inverter Plus (ดำ)",
       "airtype": "Inverter",
       "name": "TVAB018-B-I 18000 BTU (ท่อ 2/4)",
       "btu": 18000,
@@ -270,6 +334,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "X-Inverter Plus (ขาว)",
       "airtype": "Inverter",
       "name": "TVAB036B-I 36000 BTU (ท่อ 3/5)",
       "btu": 36000,
@@ -284,6 +349,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "ION Strike (Inverter)",
       "airtype": "Inverter",
       "name": "TVBA013 12200 BTU (ท่อ 2/3)",
       "btu": 12000,
@@ -298,6 +364,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "ION Strike (Inverter)",
       "airtype": "Inverter",
       "name": "TVBA018 18000 BTU (ท่อ 2/4)",
       "btu": 18000,
@@ -312,6 +379,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "ION Strike (Inverter)",
       "airtype": "Inverter",
       "name": "TVBA024 20400 BTU (ท่อ 2/4)",
       "btu": 20000,
@@ -326,6 +394,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "Copper 10 (Inverter)",
       "airtype": "Inverter",
       "name": "TVDA13 12100 BTU (ท่อ 2/3)",
       "btu": 12000,
@@ -340,6 +409,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "Copper 10 (Inverter)",
       "airtype": "Inverter",
       "name": "TVDA24 20400 BTU (ท่อ 2/4)",
       "btu": 20000,
@@ -354,6 +424,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "Copper 11 (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TVEA10B 9200 BTU (ท่อ 2/3)",
       "btu": 9000,
@@ -368,6 +439,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "Copper 11 (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TVEA24A 20400 BTU (ท่อ 2/4)",
       "btu": 20000,
@@ -382,6 +454,7 @@
     },
     {
       "brandname": "Carrier",
+      "model": "Copper 11 (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TVEA28B 25200 BTU (ท่อ 2/4)",
       "btu": 24000,
@@ -396,6 +469,7 @@
     },
     {
       "brandname": "Daikin",
+      "model": "FTKB-AV2S (Inverter)",
       "airtype": "Inverter",
       "name": "FTKB12 AV2S 12300 BTU (ท่อนอก2/3)",
       "btu": 12000,
@@ -410,6 +484,7 @@
     },
     {
       "brandname": "Daikin",
+      "model": "FTKB-ZV2S (Inverter)",
       "airtype": "Inverter",
       "name": "FTKB18 ZV2S 18100 BTU (ท่อนอก2/4)",
       "btu": 18000,
@@ -424,6 +499,7 @@
     },
     {
       "brandname": "Daikin",
+      "model": "FTKB-ZV2S (Inverter)",
       "airtype": "Inverter",
       "name": "FTKB24 ZV2S 20500 BTU (ท่อนอก 2/4)",
       "btu": 20000,
@@ -438,6 +514,7 @@
     },
     {
       "brandname": "Haier",
+      "model": "VQ Series (Inverter)",
       "airtype": "Inverter",
       "name": "09VQAC 9200 BTU",
       "btu": 9000,
@@ -452,6 +529,7 @@
     },
     {
       "brandname": "Haier",
+      "model": "VQ Series (Inverter)",
       "airtype": "Inverter",
       "name": "18VQEC 18000 BTU",
       "btu": 18000,
@@ -466,6 +544,7 @@
     },
     {
       "brandname": "Haier",
+      "model": "VQ Series (Inverter)",
       "airtype": "Inverter",
       "name": "36VQAC 36000 BTU (ท่อ 9.52 / 15.88)",
       "btu": 36000,
@@ -480,6 +559,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "DJ Series (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "AS-10CR DJ 2T 9500 BTU",
       "btu": 9000,
@@ -494,6 +574,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "UA series (Inverter)",
       "airtype": "Inverter",
       "name": "AS10TR UA 2T 10000 BTU ★★",
       "btu": 9000,
@@ -508,6 +589,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "KD Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS10TRKD2T 9500 BTU",
       "btu": 9000,
@@ -522,6 +604,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "LB Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS10TRLB2T 9500 BTU",
       "btu": 9000,
@@ -536,6 +619,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "LB Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS13TRLB2T 12000 BTU",
       "btu": 12000,
@@ -550,6 +634,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "X6 Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "AS13X6HBA 12500 BTU",
       "btu": 12000,
@@ -564,6 +649,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "KD Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS18TRKD2T 18000 BTU",
       "btu": 18000,
@@ -578,6 +664,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "LB Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS18TRLB2T 18300 BTU",
       "btu": 18000,
@@ -592,6 +679,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "TG Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS18TRTG2T 18000 BTU (มี WIFI) ★★★★",
       "btu": 18000,
@@ -606,6 +694,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "X6 Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "AS18X6HBA 18000 BTU",
       "btu": 18000,
@@ -620,6 +709,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "CE Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS24TRCE2T 23500 BTU",
       "btu": 24000,
@@ -634,6 +724,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "KD Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS24TRKD2T 23500 BTU",
       "btu": 24000,
@@ -648,6 +739,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "LB Series (Inverter)",
       "airtype": "Inverter",
       "name": "AS24TRLB2T 22860 BTU",
       "btu": 24000,
@@ -662,6 +754,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "X6 Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "AS24X6HBA 23200 BTU",
       "btu": 24000,
@@ -676,6 +769,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "X6 Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "AS30X6HBA 30700 BTU",
       "btu": 30000,
@@ -690,6 +784,7 @@
     },
     {
       "brandname": "Hisense",
+      "model": "KC Series (Inverter)",
       "airtype": "Inverter",
       "name": "KC18 18000 BTU",
       "btu": 18000,
@@ -704,6 +799,7 @@
     },
     {
       "brandname": "LG",
+      "model": "ISC Series (Inverter)",
       "airtype": "Inverter",
       "name": "ISC18 18000 BTU",
       "btu": 18000,
@@ -718,6 +814,7 @@
     },
     {
       "brandname": "LG",
+      "model": "S Series (Inverter)",
       "airtype": "Inverter",
       "name": "S3NQ18SJ510 18084 BTU",
       "btu": 18000,
@@ -732,6 +829,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "ECO EASY 2 (Inverter)",
       "airtype": "Inverter",
       "name": "MSAF24 CRDN 22000 BTU (ท่อ2/4)",
       "btu": 24000,
@@ -746,6 +844,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "TORNADO EASY (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "MSAG 09 CRN8 9300 BTU (ท่อ2/3)",
       "btu": 9000,
@@ -760,6 +859,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "TORNADO EASY (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "MSAG 18 CRN8 18200 BTU(2/4)",
       "btu": 18000,
@@ -774,6 +874,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "Celest Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSCE-10CRFN8 9360 BTU",
       "btu": 9000,
@@ -788,6 +889,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "Celest Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSCE-13CRFN8 12000 BTU",
       "btu": 12000,
@@ -802,6 +904,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "Celest Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSCE-19CRFN8 18000 BTU",
       "btu": 18000,
@@ -816,6 +919,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "mPro EASY (Inverter)",
       "airtype": "Inverter",
       "name": "MSEPB-09CRFN8 8800 BTU (ท่อ2/3)",
       "btu": 9000,
@@ -830,6 +934,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "ICY EASY (Inverter)",
       "airtype": "Inverter",
       "name": "MSEPC-18CRF-F1 18000 BTU (ท่อ2/3)",
       "btu": 18000,
@@ -844,6 +949,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "NUMEN Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSNE-19CRFN8 18000 BTU(2/4)",
       "btu": 18000,
@@ -858,6 +964,7 @@
     },
     {
       "brandname": "Midea",
+      "model": "NUMEN Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSNE-22CRFN8 22000 BTU(2/4)",
       "btu": 0,
@@ -872,6 +979,7 @@
     },
     {
       "brandname": "Mitsubishi Electric",
+      "model": "KA Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSY-KA13VF 12283 BTU  (ท่อนอก 2/3)",
       "btu": 12000,
@@ -886,6 +994,7 @@
     },
     {
       "brandname": "Mitsubishi Electric",
+      "model": "KA Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSY-KA15VF 15013 BTU  (ท่อนอก 2/3)",
       "btu": 15000,
@@ -900,6 +1009,7 @@
     },
     {
       "brandname": "Mitsubishi Electric",
+      "model": "KA Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSY-KA18VF 17742 BTU  (ท่อนอก 2/4)",
       "btu": 18000,
@@ -914,6 +1024,7 @@
     },
     {
       "brandname": "Mitsubishi Electric",
+      "model": "KA Series (Inverter)",
       "airtype": "Inverter",
       "name": "MSY-KA24VF 21154 BTU  (ท่อนอก 2/4)",
       "btu": 24000,
@@ -928,6 +1039,7 @@
     },
     {
       "brandname": "Mitsubishi Electric",
+      "model": "KY Series HAPPY (Inverter)",
       "airtype": "Inverter",
       "name": "MSY-KY09 9200 BTU (ท่อ 2/3)",
       "btu": 9000,
@@ -942,6 +1054,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "YYS Series YUKI (Inverter)",
       "airtype": "Inverter",
       "name": "SRK10YYS 9633 BTU (ท่อนอก 2/3)",
       "btu": 9000,
@@ -956,6 +1069,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "CYV (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "SRK13CYV 12350 BTU (ท่อนอก 2/4)",
       "btu": 12000,
@@ -970,6 +1084,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "YYS Series YUKI (Inverter)",
       "airtype": "Inverter",
       "name": "SRK13YYS 12406 BTU (ท่อนอก 2/3)",
       "btu": 12000,
@@ -984,6 +1099,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "CYV (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "SRK15CYV 14580 BTU (ท่อนอก 2/4)",
       "btu": 15000,
@@ -998,6 +1114,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "YYS Series YUKI (Inverter)",
       "airtype": "Inverter",
       "name": "SRK15YYS 15640 BTU (ท่อนอก 2/4)",
       "btu": 15000,
@@ -1012,20 +1129,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
-      "airtype": "Inverter",
-      "name": "SRK18 YYM 18086 BTU (ท่อนอก 2/4)",
-      "btu": 18000,
-      "seer": "20.6",
-      "seerNum": 20.6,
-      "starSeer": 2,
-      "price": 23400,
-      "cat1": "https://drive.google.com/file/d/1-G3ohPLU2L5nwBrI8MwzfUQ5vaZjjw23/view?usp=drive_link",
-      "cat4": "",
-      "installationManual": "",
-      "compressor": ""
-    },
-    {
-      "brandname": "Mitsubishi Heavy Duty",
+      "model": "CYV (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "SRK18CYV 18600 BTU (ท่อนอก 2/5)",
       "btu": 18000,
@@ -1040,6 +1144,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "YYS Series YUKI (Inverter)",
       "airtype": "Inverter",
       "name": "SRK18YYS 18244 BTU (ท่อนอก 2/4)",
       "btu": 18000,
@@ -1054,6 +1159,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "CYV (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "SRK24CYV 25300 BTU (ท่อนอก 2/5)",
       "btu": 24000,
@@ -1068,6 +1174,7 @@
     },
     {
       "brandname": "Mitsubishi Heavy Duty",
+      "model": "YYS Series YUKI (Inverter)",
       "airtype": "Inverter",
       "name": "SRK24YYS 24215 BTU (ท่อนอก 2/4)",
       "btu": 24000,
@@ -1082,6 +1189,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "PM 2.5 Killer (FixSpeed)",
       "airtype": "Fix-Speed",
       "name": "PM 2.5 Killer FixSpeed-12 12770 BTU",
       "btu": 12000,
@@ -1096,6 +1204,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "PM 2.5 Killer (FixSpeed)",
       "airtype": "Fix-Speed",
       "name": "PM 2.5 Killer FixSpeed-18 19075 BTU",
       "btu": 18000,
@@ -1110,6 +1219,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "PM 2.5 Killer (FixSpeed)",
       "airtype": "Fix-Speed",
       "name": "PM 2.5 Killer FixSpeed-25 25498 BTU",
       "btu": 24000,
@@ -1124,6 +1234,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "PM 2.5 Killer (Inverter)",
       "airtype": "Inverter",
       "name": "PM2.5 KILLER INVERTER -12 12744 BTU",
       "btu": 12000,
@@ -1138,6 +1249,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "PM 2.5 Killer (Inverter)",
       "airtype": "Inverter",
       "name": "PM2.5 KILLER INVERTER -18 19474 BTU",
       "btu": 18000,
@@ -1152,6 +1264,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "PM 2.5 Killer (Inverter)",
       "airtype": "Inverter",
       "name": "PM2.5 KILLER INVERTER -25 25425 BTU",
       "btu": 24000,
@@ -1166,6 +1279,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "Smart Cool SWG (FixSpeed)",
       "airtype": "Fix-Speed",
       "name": "SWG25 25000 BTU",
       "btu": 24000,
@@ -1180,6 +1294,7 @@
     },
     {
       "brandname": "Saijo Denki",
+      "model": "Turbo A.P.S. (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "Turbo APS30 30000 BTU",
       "btu": 30000,
@@ -1194,6 +1309,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "iFFALCON (Inverter)",
       "airtype": "Inverter",
       "name": "IFAC-EL18CSV/EB 18106 BTU",
       "btu": 18000,
@@ -1208,6 +1324,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "iFFALCON (Inverter)",
       "airtype": "Inverter",
       "name": "IFAC-EL24CSV/EB 23900 BTU",
       "btu": 24000,
@@ -1222,6 +1339,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "MFS Series Miracle (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "MFS10 9000 BTU",
       "btu": 9000,
@@ -1236,6 +1354,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "MFS Series Miracle (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "MFS13 12520 BTU",
       "btu": 12000,
@@ -1250,6 +1369,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "T-PRO WD ★ (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "T-PRO WD10 9530 BTU",
       "btu": 9000,
@@ -1264,6 +1384,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "T-PRO S (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "T-PROS10 10350 BTU",
       "btu": 9000,
@@ -1278,6 +1399,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "T-PRO S (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "T-PROS19 18500 BTU",
       "btu": 18000,
@@ -1292,6 +1414,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "VoxIN Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "T-VOXIN13S 12283 BTU",
       "btu": 12000,
@@ -1306,6 +1429,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "VoxIN Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "T-VOXIN19S 18425 BTU",
       "btu": 18000,
@@ -1320,6 +1444,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "VoxIN Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "T-VOXIN25S 24225 BTU",
       "btu": 24000,
@@ -1334,6 +1459,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "WDX Series Elite AI (Inverter)",
       "airtype": "Inverter",
       "name": "T-WDX10 9500 BTU",
       "btu": 9000,
@@ -1348,6 +1474,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "Fresh in 2.0 (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TAC-09CSD2 10000 BTU",
       "btu": 9000,
@@ -1362,6 +1489,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "Fresh in 2.0 (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TAC-12CSD2 12200 BTU  ไม่มีกล่องคอยล์ร้อน",
       "btu": 12000,
@@ -1376,6 +1504,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "BreezeIN (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TAC-BR19CSV/TB 18400 BTU",
       "btu": 18000,
@@ -1390,6 +1519,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "BreezeIN Premium (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TAC-PRO09PE 9895 BTU",
       "btu": 9000,
@@ -1404,6 +1534,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "BreezeIN Premium (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TAC-PRO12PE 12283 BTU",
       "btu": 12000,
@@ -1418,6 +1549,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "BreezeIN Premium (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TAC-PRO18PE 18425 BTU",
       "btu": 18000,
@@ -1432,6 +1564,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "BreezeIN Premium (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "TAC-PRO24PE 23884 BTU",
       "btu": 24000,
@@ -1446,6 +1579,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "SaveIN (Inverter)",
       "airtype": "Inverter",
       "name": "TAC-SA13CSV/ZB 12300 BTU",
       "btu": 12000,
@@ -1460,6 +1594,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "F1 (Inverter)",
       "airtype": "Inverter",
       "name": "TAC-SA30CSV/ZB 30000 BTU",
       "btu": 30000,
@@ -1474,6 +1609,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "XAL (Inverter)",
       "airtype": "Inverter",
       "name": "XAL 09 9000 BTU",
       "btu": 9000,
@@ -1488,6 +1624,7 @@
     },
     {
       "brandname": "TCL",
+      "model": "XAL (Inverter)",
       "airtype": "Inverter",
       "name": "XAL 18 17810 BTU",
       "btu": 18000,
@@ -1502,6 +1639,7 @@
     },
     {
       "brandname": "Toshiba",
+      "model": "Inverter",
       "airtype": "Inverter",
       "name": "RAS-13B2KCVG-T 12000 BTU (ท่อ 2/3)",
       "btu": 12000,
@@ -1516,6 +1654,7 @@
     },
     {
       "brandname": "Toshiba",
+      "model": "Inverter",
       "airtype": "Inverter",
       "name": "RAS-18B2KCVG-T 18000 BTU (ท่อ 2/4)",
       "btu": 18000,
@@ -1530,6 +1669,7 @@
     },
     {
       "brandname": "Toshiba",
+      "model": "Inverter",
       "airtype": "Inverter",
       "name": "RAS-24B2KCVG-T 20400 BTU (ท่อ 2/4)",
       "btu": 20000,
@@ -1544,6 +1684,7 @@
     },
     {
       "brandname": "Toshiba",
+      "model": "Magic Cool Plus (Fix Speed)",
       "airtype": "Fix-Speed",
       "name": "RAS-24S4KG-T 24000 BTU (ท่อ Carrier 2/5)",
       "btu": 24000,
