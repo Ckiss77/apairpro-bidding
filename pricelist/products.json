@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T17:53:59+07:00",
-  "count": 113,
+  "updatedAt": "2026-12-21T05:39:58+07:00",
+  "count": 112,
   "items": [
     {
       "brandname": "Aufit by Aux",
@@ -882,21 +882,6 @@
       "seerNum": 17.88,
       "starSeer": 0,
       "price": 7300,
-      "cat1": "https://drive.google.com/file/d/11lba8tK7iYgPgkb4WgWdVgJR3fBo2Cgl/view?usp=drive_link",
-      "cat4": "",
-      "installationManual": "",
-      "compressor": ""
-    },
-    {
-      "brandname": "Midea",
-      "model": "Celest Series (Inverter)",
-      "airtype": "Inverter",
-      "name": "MSCE-13CRFN8 12000 BTU",
-      "btu": 12000,
-      "seer": "19.19",
-      "seerNum": 19.19,
-      "starSeer": 1,
-      "price": 8200,
       "cat1": "https://drive.google.com/file/d/11lba8tK7iYgPgkb4WgWdVgJR3fBo2Cgl/view?usp=drive_link",
       "cat4": "",
       "installationManual": "",
