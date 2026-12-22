@@ -5,6 +5,10 @@
    PROMOTION_URL is used only when config.json cannot be loaded. */
 const PROMOTION_URL = "";
 const PROMO_API_TIMEOUT_MS = 5000;
+const FALLBACK_API_BASE = "https://promo-link.apps.grok.bot";
+const VISITOR_PAGE = "pricelist";
+const VISITOR_SESSION_KEY = "ap_pricelist_visited";
+const VISITOR_API_TIMEOUT_MS = 5000;
 
 const MONTHS = ["ม.ค.", "ก.พ.", "มี.ค.", "เม.ย.", "พ.ค.", "มิ.ย.", "ก.ค.", "ส.ค.", "ก.ย.", "ต.ค.", "พ.ย.", "ธ.ค."];
 
@@ -585,13 +589,108 @@ async function loadConfig() {
     const data = await response.json();
     return {
       promotionUrl: typeof data.promotionUrl === "string" ? data.promotionUrl.trim() : "",
-      promotionApiUrl: typeof data.promotionApiUrl === "string" ? data.promotionApiUrl.trim() : ""
+      promotionApiUrl: typeof data.promotionApiUrl === "string" ? data.promotionApiUrl.trim() : "",
+      promotionAdminUrl: typeof data.promotionAdminUrl === "string" ? data.promotionAdminUrl.trim() : ""
     };
   } catch (err) {
     return {
       promotionUrl: String(PROMOTION_URL || "").trim(),
-      promotionApiUrl: ""
+      promotionApiUrl: "",
+      promotionAdminUrl: ""
     };
+  }
+}
+
+function originFromUrl(raw) {
+  const value = String(raw || "").trim();
+  if (!value) return "";
+  try {
+    const parsed = new URL(value);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") return parsed.origin;
+  } catch (err) {
+    return "";
+  }
+  return "";
+}
+
+function resolveApiBase(config) {
+  return originFromUrl(config && config.promotionAdminUrl)
+    || originFromUrl(config && config.promotionApiUrl)
+    || FALLBACK_API_BASE;
+}
+
+function parseVisitorCount(data) {
+  if (!data || typeof data !== "object") return null;
+  const count = data.count;
+  if (typeof count !== "number" || !Number.isInteger(count) || count < 0) return null;
+  return count;
+}
+
+function hasVisitedThisSession() {
+  try {
+    return sessionStorage.getItem(VISITOR_SESSION_KEY) === "1";
+  } catch (err) {
+    return false;
+  }
+}
+
+function markVisitedThisSession() {
+  try {
+    sessionStorage.setItem(VISITOR_SESSION_KEY, "1");
+  } catch (err) {
+    /* sessionStorage may be unavailable; keep going without persistence */
+  }
+}
+
+function showVisitorCount(count) {
+  const el = $("visitor-count");
+  if (!el) return;
+  el.textContent = `ผู้เข้าชม ${formatInt(count)}`;
+  el.hidden = false;
+}
+
+async function fetchVisitorCount(apiBase, alreadyCounted) {
+  const endpoint = alreadyCounted
+    ? `${apiBase}/api/visitors?page=${encodeURIComponent(VISITOR_PAGE)}`
+    : `${apiBase}/api/visitors/hit`;
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), VISITOR_API_TIMEOUT_MS);
+  try {
+    const response = await fetch(endpoint, alreadyCounted
+      ? { cache: "no-store", signal: controller.signal }
+      : {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ page: VISITOR_PAGE }),
+          cache: "no-store",
+          signal: controller.signal
+        });
+    if (!response.ok) return null;
+    const data = await response.json();
+    return parseVisitorCount(data);
+  } catch (err) {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function loadVisitorCount() {
+  const el = $("visitor-count");
+  if (el) {
+    el.hidden = true;
+    el.textContent = "";
+  }
+  try {
+    const config = await loadConfig();
+    const apiBase = resolveApiBase(config);
+    const alreadyCounted = hasVisitedThisSession();
+    const count = await fetchVisitorCount(apiBase, alreadyCounted);
+    if (count == null) return;
+    if (!alreadyCounted) markVisitedThisSession();
+    showVisitorCount(count);
+  } catch (err) {
+    /* Keep the counter hidden if the API or storage is unavailable. */
   }
 }
 
@@ -717,6 +816,7 @@ function bind() {
 
 async function init() {
   bind();
+  loadVisitorCount();
   promotionUrl = await resolvePromotionUrl();
   let data;
   try {

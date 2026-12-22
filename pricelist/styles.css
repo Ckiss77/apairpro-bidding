@@ -920,6 +920,28 @@ tbody tr:last-child td { border-bottom: 0; }
   font-size: 0.86rem;
 }
 
+.footer-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  margin-left: auto;
+  min-width: 0;
+  text-align: right;
+}
+
+.visitor-count {
+  margin: 0;
+  color: #8b98a3;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+
+.visitor-count[hidden] { display: none; }
+
 .modal[hidden] { display: none; }
 
 .modal {
@@ -1006,6 +1028,12 @@ body.modal-open { overflow: hidden; }
   .toolbar { align-items: stretch; }
   .live-count { flex: 1 1 100%; }
   .btn-ghost, .sort { flex: 1 1 auto; }
+  .footer-meta {
+    width: 100%;
+    align-items: stretch;
+  }
+  .footer-updated { text-align: left; }
+  .visitor-count { align-self: flex-end; }
 }
 
 @media (max-width: 520px) {
@@ -1039,7 +1067,8 @@ body.modal-open { overflow: hidden; }
   .summary,
   .modal,
   .cards,
-  .fine { display: none !important; }
+  .fine,
+  .visitor-count { display: none !important; }
   .hero { min-height: 0; color: black; background: white; }
   .hero-photo, .hero-shade { display: none !important; }
   .table-wrap { display: block !important; }
