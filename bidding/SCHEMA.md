@@ -1,7 +1,7 @@
 # AP Air Bidding — `projects.json` schema
 
 **Status:** canonical schema for `bidding/projects.json`. The page loads this file and overlays CRM fields from the browser.  
-**Date:** 1 December 2026 (Asia/Bangkok, UTC+7)  
+**Date:** 23 December 2026 (Asia/Bangkok, UTC+7)  
 **Canonical file:** `bidding/projects.json`  
 **Documents:** `bidding/files/<egpProjectNumber>/`  
 **How to add a project:** `bidding/README-DATA.md`
@@ -33,7 +33,7 @@ This schema extends the portal record already used in `bidding/index.html`. Exis
 ## 2. Source-of-truth vs CRM-owned fields
 
 **Source of truth (this file; the daily 10:00 job may update these):**  
-`id`, `runCode`, `egpProjectNumber`, `title`, `agency`, `province`, `jobCategory`, `procurementMethod`, `announce`, `announceMeta`, `deadline`, `bidSubmission`, `qty`, `budget`, `referencePrice`, `referencePriceMeta`, `budgetMeta`, `documentPrice`, `tenderNo`, `contact` (from the announcement), `govContact`, `standard`, `equipmentGroups`, `systemItems`, `skuRequirements`, `skuMatches`, `docs`, `folder`, `source`, `specs`, `qual`, `eval`, `security`, `delivery`, `otherTerms`, `sources`, `confidence` (extraction confidence), `lastUpdated`.
+`id`, `runCode`, `egpProjectNumber`, `title`, `agency`, `province`, `jobCategory`, `procurementMethod`, `announce`, `announceMeta`, `deadline`, `bidSubmission`, `qty`, `budget`, `referencePrice`, `referencePriceMeta`, `budgetMeta`, `documentPrice`, `tenderNo`, `contact` (from the announcement), `govContact`, `standard`, `equipmentGroups`, `systemItems`, `skuRequirements`, `skuMatches`, `docs`, `folder`, `source`, `specs`, `qual`, `eval`, `security`, `delivery`, `otherTerms`, `sources`, `confidence` (extraction confidence), `lastUpdated`, `trashed`, `trashedAt`, `trashedReason`.
 
 **CRM-owned (never overwritten by the daily job once a human or the sales UI has set them):**  
 `stage`, `owner`, `state` (when staff changed it from the extracted default), `next`, staff-written `notes` / `risk`, `competitorName`, `competitorTaxId`, `winningPrice`.
@@ -143,7 +143,10 @@ Portal dates are **Gregorian ISO**. Convert พ.ศ. by subtracting 543 (พ.ศ
 | --- | --- | --- | --- |
 | `announce` | string or null | yes | `YYYY-MM-DD`. Prefer the announcement document date. |
 | `announceMeta` | object | **new** | `{ "documentDate", "publishedOnWeb", "documentNumber", "sources" }`. Dates may be Thai strings as found, or ISO; do not invent. |
-| `deadline` | string or null | yes | ISO datetime for the **end** of the bid window (APB-003 uses `2026-11-27T12:00:00` for 09:00–12:00). `null` when the bid date is not yet announced (draft). |
+| `deadline` | string or null | yes | ISO datetime for the **end** of the bid window (APB-003 uses `2026-11-27T12:00:00` for 09:00–12:00). A value with no timezone offset is Asia/Bangkok local time (UTC+7). `null` when the bid date is not yet announced (draft). A project whose `deadline` is strictly before now is expired and belongs in Trash. |
+| `trashed` | boolean | **new** | `true` when the daily job has moved this project to Trash because the bid `deadline` has passed. Keep the project in this file so `egpProjectNumber` dedup still works. Omit or `false` for drafts and upcoming bids. |
+| `trashedAt` | string or null | **new** | ISO-8601 with offset, Asia/Bangkok, when the project was marked trashed. |
+| `trashedReason` | string or null | **new** | Machine reason. Use `"deadline-passed"` for the daily auto-trash rule. |
 | `bidSubmission` | object | **new** | `{ "date", "time", "place", "isDraft": bool, "sources" }`. `isDraft: true` when date/time are blank. |
 | `qty` | string | yes | Free-text quantity summary for the list column. |
 | `budget` | number or null | yes | วงเงินงบประมาณ (THB). The table column “วงเงิน” uses this. |
@@ -306,7 +309,8 @@ Stage only useful bid PDFs and spreadsheets. Skip zip wrappers, byte-identical d
 3. New: extract, match, append, assign the next `APB-NNN`, commit `projects.json` and new files.
 4. Existing: update source-of-truth fields (TOR, dates, docs, `skuMatches`, `govContact`). When a TOR or announcement changes, refresh `govContact` from those documents. **Never reset** `stage`, `owner`, staff `state`, `next`, staff `notes` / `risk`, or lost-competitor fields. `null` inside `govContact` means the documents had no value; contacts must come only from the bid documents.
 5. If a draft later gets a bid date, fill `deadline`, set `bidSubmission.isDraft` to `false`, and move `state` from `verify` to `active` only if staff have not already set `state`.
-6. Skip the commit when nothing changed.
+6. After upserts, check every project in this file. If `deadline` is a parseable datetime strictly before now (Asia/Bangkok), set `trashed: true`, `trashedAt`, and `trashedReason: "deadline-passed"`. Keep the record in this file. Do not change CRM fields. Do not auto-trash a draft whose `deadline` is `null` or unparseable. Report newly auto-trashed `runCode` values in the daily Thai summary.
+7. Skip the commit when nothing changed.
 
 ---
 
@@ -343,12 +347,16 @@ The daily job only edits this file and adds files under `bidding/files/<egpProje
 | --- | --- |
 | `ap-air-radar-v2-crm` | Staff overrides, keyed by `id` (alias by `egpProjectNumber`). |
 | `ap-air-radar-v2-local` | Projects imported in this browser that are not in this file. |
-| `ap-air-radar-v2-trash` | Projects this browser moved to the trash. |
+| `ap-air-radar-v2-trash` | Projects this browser moved to the trash, including items auto-trashed after load. |
+| `ap-air-radar-v2-deleted` | Permanent-delete tombstones (`id` and `egp:<egpProjectNumber>`). Never resurrect these into Active or Trash. |
+| `ap-air-radar-v2-restore` | Restore overrides for items the user recovered with **กู้คืน**. Reload must not auto-trash these again until the user clicks **ลบ**. |
 | `ap-air-radar-v2` | Last merged list. Not the project list. A snapshot from before this loader is read once, to copy staff edits, then ignored as a list. |
 
 **Overlay rules**
 
 - Source-of-truth fields always come from this file. A stale snapshot cannot hide a new `egpProjectNumber`.
+- On load, a project with `trashed: true`, or with a parseable `deadline` strictly before now in Asia/Bangkok, is shown in Trash rather than the Active table, unless this browser has a restore override or a permanent-delete tombstone. `deadline: null` and unparseable deadlines are never auto-trashed.
+- Auto-trash must not duplicate an item already in `ap-air-radar-v2-trash`. CRM overlays still apply to trashed projects.
 - CRM fields are overlaid only after the sales UI or **นำเข้า JSON** has set a different value: `stage`, `owner`, `next`, `risk`, `notes`, `competitorName`, `competitorTaxId`, `winningPrice`, and `state`.
 - `state` in this file is the extracted e-GP status. The page shows that status until someone changes it in the sales UI. A later edit that moves a draft from `verify` to `active` is visible to browsers that have not changed `state`.
 - On an update, copy the existing CRM fields forward unchanged. Do not blank them. Browsers that have never edited those fields still display whatever is in this file.
