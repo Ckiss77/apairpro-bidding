@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T05:34:49+07:00",
-  "count": 147,
+  "updatedAt": "2026-12-26T05:43:03+07:00",
+  "count": 145,
   "items": [
     {
       "brandname": "Aufit by Aux",
@@ -1309,21 +1309,6 @@
     },
     {
       "brandname": "Midea",
-      "model": "mPro EASY (Inverter)",
-      "airtype": "Inverter",
-      "name": "MSEPB-09CRFN8 8800 BTU (ท่อ2/3)",
-      "btu": 9000,
-      "seer": "21.22",
-      "seerNum": 21.22,
-      "starSeer": 2,
-      "price": 6200,
-      "cat1": "https://drive.google.com/file/d/1Pv9ssN04o21uN9MO-L78mGD_WI4gKG2z/view?usp=drive_link",
-      "cat4": "",
-      "installationManual": "",
-      "compressor": ""
-    },
-    {
-      "brandname": "Midea",
       "model": "ICY EASY (Inverter)",
       "airtype": "Inverter",
       "name": "MSEPC-18CRF-F1 18000 BTU (ท่อ2/3)",
@@ -1543,21 +1528,6 @@
       "starSeer": 1,
       "price": 16200,
       "cat1": "https://drive.google.com/file/d/1l1OrsqMH97Yi93_BxNdItUII7fzavsKE/view?usp=drive_link",
-      "cat4": "",
-      "installationManual": "",
-      "compressor": ""
-    },
-    {
-      "brandname": "Mitsubishi Heavy Duty",
-      "model": "YYS Series YUKI (Inverter)",
-      "airtype": "Inverter",
-      "name": "SRK15YYS 15640 BTU (ท่อนอก 2/4)",
-      "btu": 15000,
-      "seer": "22.96",
-      "seerNum": 22.96,
-      "starSeer": 3,
-      "price": 22200,
-      "cat1": "https://drive.google.com/file/d/19KTIzt89-tVWFXLwXvijXOREUUWJ20n9/view?usp=drive_link",
       "cat4": "",
       "installationManual": "",
       "compressor": ""
