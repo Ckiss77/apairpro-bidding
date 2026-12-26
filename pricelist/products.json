@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T05:43:03+07:00",
-  "count": 145,
+  "updatedAt": "2026-12-27T05:35:33+07:00",
+  "count": 146,
   "items": [
     {
       "brandname": "Aufit by Aux",
@@ -298,21 +298,6 @@
       "starSeer": 0,
       "price": 13400,
       "cat1": "",
-      "cat4": "",
-      "installationManual": "",
-      "compressor": ""
-    },
-    {
-      "brandname": "Carrier",
-      "model": "TECH V (Inverter)",
-      "airtype": "Inverter",
-      "name": "NVAA024 24500 BTU (ท่อ 3/5)",
-      "btu": 24000,
-      "seer": "19.04",
-      "seerNum": 19.04,
-      "starSeer": 1,
-      "price": 18500,
-      "cat1": "https://carrierthailand.com/wp-content/uploads/2026/05/PDF-Catalog-TECH-VTECH-S-2026.pdf",
       "cat4": "",
       "installationManual": "",
       "compressor": ""
@@ -964,6 +949,21 @@
     },
     {
       "brandname": "Hisense",
+      "model": "X5 Series (Inverter WiFi)",
+      "airtype": "Inverter",
+      "name": "AS13X5KHA 12000 BTU",
+      "btu": 12000,
+      "seer": "19.05",
+      "seerNum": 19.05,
+      "starSeer": 1,
+      "price": 8200,
+      "cat1": "",
+      "cat4": "",
+      "installationManual": "",
+      "compressor": ""
+    },
+    {
+      "brandname": "Hisense",
       "model": "X6 Series (Inverter WiFi)",
       "airtype": "Inverter",
       "name": "AS13X6HBA 12500 BTU",
@@ -1017,6 +1017,21 @@
       "seerNum": null,
       "starSeer": 0,
       "price": 16500,
+      "cat1": "",
+      "cat4": "",
+      "installationManual": "",
+      "compressor": ""
+    },
+    {
+      "brandname": "Hisense",
+      "model": "X5 Series (Inverter WiFi)",
+      "airtype": "Inverter",
+      "name": "AS18X5KHA 18100 BTU",
+      "btu": 18000,
+      "seer": "18.83",
+      "seerNum": 18.83,
+      "starSeer": 1,
+      "price": 12500,
       "cat1": "",
       "cat4": "",
       "installationManual": "",
@@ -1078,6 +1093,21 @@
       "starSeer": 2,
       "price": 13500,
       "cat1": "https://drive.google.com/file/d/1zQ28xQ5QtI9R_9YXsPZiFUHeluQEJyGS/view?usp=drive_link",
+      "cat4": "",
+      "installationManual": "",
+      "compressor": ""
+    },
+    {
+      "brandname": "Hisense",
+      "model": "X5 Series (Inverter WiFi)",
+      "airtype": "Inverter",
+      "name": "AS24X5KHA 22000 BTU",
+      "btu": 24000,
+      "seer": "18.84",
+      "seerNum": 18.84,
+      "starSeer": 1,
+      "price": 14000,
+      "cat1": "",
       "cat4": "",
       "installationManual": "",
       "compressor": ""
@@ -1933,21 +1963,6 @@
       "starSeer": 1,
       "price": 8200,
       "cat1": "https://aws-obg-image-lb-2.tcl.com/content/dam/brandsite/region/thailand/product/air-conditioner/t-wdx/ksp/5.jpg?t=1725610206230&w=1200&webp=true&dpr=1&rendition=2400",
-      "cat4": "",
-      "installationManual": "",
-      "compressor": ""
-    },
-    {
-      "brandname": "TCL",
-      "model": "Fresh in 2.0 (Inverter WiFi)",
-      "airtype": "Inverter",
-      "name": "TAC-09CSD2 10000 BTU",
-      "btu": 9000,
-      "seer": "21.97",
-      "seerNum": 21.97,
-      "starSeer": 3,
-      "price": 7800,
-      "cat1": "https://cq.lnwfile.com/_/cq/_raw/rp/1q/6q.png",
       "cat4": "",
       "installationManual": "",
       "compressor": ""
