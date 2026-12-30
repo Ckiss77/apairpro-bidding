@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T10:15:00+07:00",
+  "updatedAt": "2026-12-30T10:16:49+07:00",
   "projects": [
     {
       "id": "AP-REAL-03",
@@ -452,8 +452,8 @@
                 "compliant": false,
                 "verified": false,
                 "reason": "แคตตาล็อก PCY-Series-2025 ยืนยันว่าเป็นแขวนใต้ฝ้า (CEILING SUSPENDED) อินเวอร์เตอร์ SEER 22.28 — ไม่ผ่านข้อ Fixed speed",
-                "sheetRow": 682,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 685,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-291",
@@ -462,8 +462,8 @@
                 "compliant": false,
                 "verified": false,
                 "reason": "ชีทผ่านเกณฑ์ BTU 36,100 และ SEER 13.12 ราคาต่ำสุดในกลุ่มตัวเลข แต่ไม่มี cat1–cat4 จึงยืนยันประเภทติดตั้ง / Fixed vs Inverter / CFM / ฉลาก / มอก. ไม่ได้",
-                "sheetRow": 334,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 337,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -484,8 +484,8 @@
                 "verified": false,
                 "reason": "เปิดแคตตาล็อก C-Series/CA-MAX แล้ว: เป็นเครื่องติดผนัง (ไม่ใช่ Floor/Ceiling), 30300 BTU, SEER 18.39, ลม 1,300 m³/h ≈ 765 CFM (ต่ำกว่า 820), มี Wi-Fi Kit แบบอุปกรณ์เสริม, มอก.2134-2565 / 1529-2561; รหัส DI และค่า SEER สูงบ่งชี้ระบบอินเวอร์เตอร์ — ไม่ผ่านประเภทติดตั้ง, CFM และข้อ Fixed speed",
                 "sheetRow": null,
-                "sheetRowAsOf": "2026-12-23",
-                "sheetRowNote": "stale (ไม่พบในชีท 2026-12-23)"
+                "sheetRowAsOf": "2026-12-30",
+                "sheetRowNote": "stale (ไม่พบในชีท 2026-12-30)"
               },
               {
                 "apid": "APID-1470",
@@ -494,8 +494,8 @@
                 "compliant": false,
                 "verified": false,
                 "reason": "ชีทมี BTU/SEER/เบอร์ 5 และมีลิงก์ภาพสินค้า แต่ไม่ได้ยืนยันจากแคตตาล็อกทั้งฉบับว่าเป็น Floor/Ceiling Fixed speed",
-                "sheetRow": 293,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 296,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -531,8 +531,8 @@
                   "url": "https://drive.google.com/file/d/1MTAKJ-0D5i55SiJc9tyonGJe2-AiqaTo/view?usp=sharing",
                   "pagesUsed": "หน้า 1 หัวข้อ HAPPY INVERTER; หน้า 2 ตารางรุ่น; หน้า 3 Specification"
                 },
-                "sheetRow": 216,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 219,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -558,8 +558,8 @@
                   "url": "https://drive.google.com/file/d/1MTAKJ-0D5i55SiJc9tyonGJe2-AiqaTo/view?usp=sharing",
                   "pagesUsed": "หน้า 2–3"
                 },
-                "sheetRow": 214,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 217,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -1035,8 +1035,8 @@
                 "verified": true,
                 "apid": "APID-244",
                 "name": "AUV36 TRCA2T 38500 BTU",
-                "sheetRow": 638,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 641,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": "18.08",
                 "sheetPrice": 30500.0,
@@ -1121,8 +1121,8 @@
                 "verified": true,
                 "apid": "APID-1316",
                 "name": "CFH-32IVSA36 / CCS-32IVSA36-H 36800 BTU (220v)",
-                "sheetRow": 569,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 572,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": "18.19",
                 "sheetPrice": 35000.0,
@@ -1207,8 +1207,8 @@
                 "verified": true,
                 "apid": "APID-264",
                 "name": "PCY-M36KAL2 / SUY-M36VA2-TH 36167 BTU ไฟ 220v",
-                "sheetRow": 673,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 676,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": null,
                 "sheetPrice": 42200.0,
@@ -1304,8 +1304,8 @@
                 "verified": true,
                 "apid": "APID-2329",
                 "name": "PCY-SM24KAL4 / SUY-SM24VA4-TH 24225 BTU (220v)",
-                "sheetRow": 680,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 683,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "24000",
                 "sheetSeer": null,
                 "sheetPrice": 37300.0,
@@ -1399,8 +1399,8 @@
                 "verified": true,
                 "apid": "APID-269",
                 "name": "FDE71YA-W1 / FDC71YNA-W1 25087 BTU (220v)",
-                "sheetRow": 693,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 696,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "24000",
                 "sheetSeer": "19.99",
                 "sheetPrice": 33600.0,
@@ -1500,8 +1500,8 @@
                 "verified": true,
                 "apid": "APID-2324",
                 "name": "PCY-M42KAL2 / PUY-M42VKA2-TH 41968 BTU ไฟ 220v",
-                "sheetRow": 674,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 677,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "0",
                 "sheetSeer": null,
                 "sheetPrice": 49400.0,
@@ -1586,8 +1586,8 @@
                 "verified": true,
                 "apid": "APID-2374",
                 "name": "FDE125YA-W1 / FDC125YNA-W1 40915 BTU (220v)",
-                "sheetRow": 699,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 702,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "40000",
                 "sheetSeer": "18.99",
                 "sheetPrice": 50000.0,
@@ -1672,8 +1672,8 @@
                 "verified": true,
                 "apid": "APID-2333",
                 "name": "PCY-SM42KAL4 / PUY-SM42VKA4-TH 42000 BTU (220v)",
-                "sheetRow": 684,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 687,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "0",
                 "sheetSeer": null,
                 "sheetPrice": 58100.0,
@@ -1769,8 +1769,8 @@
                 "verified": true,
                 "apid": "APID-244",
                 "name": "AUV36 TRCA2T 38500 BTU",
-                "sheetRow": 638,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 641,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": "18.08",
                 "sheetPrice": 30500.0,
@@ -1855,8 +1855,8 @@
                 "verified": true,
                 "apid": "APID-1316",
                 "name": "CFH-32IVSA36 / CCS-32IVSA36-H 36800 BTU (220v)",
-                "sheetRow": 569,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 572,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": "18.19",
                 "sheetPrice": 35000.0,
@@ -1941,8 +1941,8 @@
                 "verified": true,
                 "apid": "APID-264",
                 "name": "PCY-M36KAL2 / SUY-M36VA2-TH 36167 BTU ไฟ 220v",
-                "sheetRow": 673,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 676,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": null,
                 "sheetPrice": 42200.0,
@@ -2038,8 +2038,8 @@
                 "verified": true,
                 "apid": "APID-241",
                 "name": "AUV30 TRBA2T 30000 BTU",
-                "sheetRow": 637,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 640,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "16.92",
                 "sheetPrice": 28100.0,
@@ -2124,8 +2124,8 @@
                 "verified": true,
                 "apid": "APID-2846",
                 "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
-                "sheetRow": 568,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 571,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "17.09",
                 "sheetPrice": 30100.0,
@@ -2210,8 +2210,8 @@
                 "verified": true,
                 "apid": "APID-263",
                 "name": "PCY-M30KAL2 / SUY-M30VA2-TH 30026 BTU ไฟ 220v",
-                "sheetRow": 671,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 674,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": null,
                 "sheetPrice": 35100.0,
@@ -2745,8 +2745,8 @@
                   "note": "ส่วนต่าง = ราคากลาง(ต่อหน่วยหรือยอดรายการ) ลบด้วยราคาในชีท×จำนวน; ค่าบวก = ราคาชีทต่ำกว่าราคากลาง (ยังไม่รวมค่าติดตั้งเพิ่มหากราคาชีทเป็นแค่ตัวเครื่อง)"
                 },
                 "reason": null,
-                "sheetRow": 682,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 685,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": 2,
@@ -2819,8 +2819,8 @@
                   "note": "ส่วนต่าง = ราคากลาง(ต่อหน่วยหรือยอดรายการ) ลบด้วยราคาในชีท×จำนวน; ค่าบวก = ราคาชีทต่ำกว่าราคากลาง (ยังไม่รวมค่าติดตั้งเพิ่มหากราคาชีทเป็นแค่ตัวเครื่อง)"
                 },
                 "reason": null,
-                "sheetRow": 683,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 686,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "nearMisses": [
@@ -2831,8 +2831,8 @@
                 "reason": "ประเภทแขวนและ BTU ผ่าน จากแคตตาล็อก PC Series แต่ SEER 11.60 และไม่มีแถวดาวเบอร์ 5 รายรุ่นในตาราง — ยืนยันฉลากเบอร์ 5 ไม่ได้",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 664,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 667,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-264",
@@ -2841,8 +2841,8 @@
                 "reason": "ประเภทแขวน, BTU ผ่าน, SEER อ่านได้ 17.87 แต่จำนวนดาวเบอร์ 5 ของคอลัมน์ M36 เป็นไอคอนดาวเหลืองเดี่ยว อ่านไม่มั่นใจว่าเป็นเบอร์ 5",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 673,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 676,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -3235,8 +3235,8 @@
                   "note": "ส่วนต่าง = ราคากลาง(ต่อหน่วยหรือยอดรายการ) ลบด้วยราคาในชีท×จำนวน; ค่าบวก = ราคาชีทต่ำกว่าราคากลาง (ยังไม่รวมค่าติดตั้งเพิ่มหากราคาชีทเป็นแค่ตัวเครื่อง)"
                 },
                 "reason": null,
-                "sheetRow": 680,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 683,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "nearMisses": [
@@ -3247,8 +3247,8 @@
                 "reason": "ประเภทแขวนจากแคตตาล็อก PCY-M แต่ค่า SEER ของรุ่น M24 ไม่ปรากฏชัดในแถว SEER จึงยืนยัน SEER≥18 ไม่ได้",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 670,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 673,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-221",
@@ -3257,8 +3257,8 @@
                 "reason": "รหัสรุ่น Daikin แบบแขวน/flex ceiling ตามชื่อ แต่ชีทไม่มี SEER และไม่มี cat1–cat4 — เปิดเอกสารสเปกไม่ได้",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 576,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 579,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-208",
@@ -3267,8 +3267,8 @@
                 "reason": "เช่นเดียวกับ FHFC — ไม่มีแคตตาล็อก/ค่า SEER ในชีท",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 586,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 589,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-1652",
@@ -3277,8 +3277,8 @@
                 "reason": "ชีทมี SEER 18.50 แต่ไม่มีลิงก์แคตตาล็อก จึงยืนยันประเภทเครื่อง (แขวนหรือติดผนัง/อื่น) ไม่ได้ — ไม่นับเป็นแมตช์",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 320,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 323,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "หลายรายการติดผนัง 24k อินเวอร์เตอร์ ราคา 13,000–20,000 (เช่น AS24, T-PRO, TAC-PRO)",
@@ -3288,7 +3288,7 @@
                 "compliant": false,
                 "verified": false,
                 "sheetRow": null,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRowAsOf": "2026-12-30",
                 "sheetRowNote": "ไม่มี APID ระบุ (รายการรวมหลายรุ่น ไม่ระบุรหัส) จึงระบุแถวชีทไม่ได้"
               }
             ],
@@ -3676,8 +3676,8 @@
                 "verified": true,
                 "apid": "APID-241",
                 "name": "AUV30 TRBA2T 30000 BTU",
-                "sheetRow": 637,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 640,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "16.92",
                 "sheetPrice": 28100.0,
@@ -3768,8 +3768,8 @@
                 "verified": true,
                 "apid": "APID-2846",
                 "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
-                "sheetRow": 568,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 571,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "17.09",
                 "sheetPrice": 30100.0,
@@ -3861,8 +3861,8 @@
                 "verified": true,
                 "apid": "APID-289",
                 "name": "TC-30CE1P 30000 BTU",
-                "sheetRow": 729,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 732,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "17.67",
                 "sheetPrice": 30200.0,
@@ -3954,11 +3954,11 @@
               {
                 "apid": "APID-178",
                 "name": "38TGF0301A1 / 42TGF0301CP 30000 BTU ไฟ 220v (รีโมทแยก)",
-                "sheetRow": 533,
+                "sheetRow": 536,
                 "sheetPrice": 32400.0,
                 "cat1": "https://www.shareddocs.com/hvac/docs/2003/Public/0A/Carrier-42TGF-CP-Catalog.pdf",
                 "reason": "30,000 BTU แต่ SEER ในชีท 12.46 < 12.56 (ยังไม่ได้เปิดแคตตาล็อก Carrier ยืนยันซ้ำ)",
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -3976,8 +3976,8 @@
                 "verified": true,
                 "apid": "APID-244",
                 "name": "AUV36 TRCA2T 38500 BTU",
-                "sheetRow": 638,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 641,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": "18.08",
                 "sheetPrice": 30500.0,
@@ -4068,8 +4068,8 @@
                 "verified": true,
                 "apid": "APID-1927",
                 "name": "ALCF-36/4DR3FA-T / AL-36/4DR3A-T(U) 38000 BTU (220v)",
-                "sheetRow": 525,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 528,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "36000",
                 "sheetSeer": null,
                 "sheetPrice": 32000.0,
@@ -4162,8 +4162,8 @@
                 "verified": true,
                 "apid": "APID-1938",
                 "name": "TC-36CE 37500 BTU",
-                "sheetRow": 730,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 733,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "0",
                 "sheetSeer": "17.44",
                 "sheetPrice": 33800.0,
@@ -4255,22 +4255,22 @@
               {
                 "apid": "APID-175",
                 "name": "38TGF0361A1 / 42TGF0361CP 36100 BTU ไฟ 220v (รีโมทแยก)",
-                "sheetRow": 534,
+                "sheetRow": 537,
                 "sheetPrice": 35700.0,
                 "cat1": "https://www.shareddocs.com/hvac/docs/2003/Public/0A/Carrier-42TGF-CP-Catalog.pdf",
                 "reason": "36,100 BTU แต่ SEER ในชีท 12.43 < 12.56 (ยังไม่ได้เปิดแคตตาล็อก Carrier ยืนยันซ้ำ); รุ่น 380V APID-174 SEER 12.56 แถว 534 ราคา 36,300 ผ่านขอบเขตเดียวกันตามชีทแต่ยังไม่ได้ยืนยันจากแคตตาล็อก",
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [
               {
                 "apid": "APID-241",
                 "name": "AUV30 TRBA2T 30000 BTU",
-                "sheetRow": 637,
+                "sheetRow": 640,
                 "sheetPrice": 28100.0,
                 "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
                 "reason": "ถูกที่สุดที่ยืนยันแคตตาล็อก แต่ 30,000 BTU < 32,000 BTU",
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "note": "เกณฑ์รอบนี้: ประเภทเครื่อง (แขวน/ตั้งพื้น-แขวน) + BTU จริง + SEER (≥ 12.56 สำหรับเครื่อง 27,296–40,944 BTU; รายการ 1 ใช้ ≥ 13.17 ถ้าเสนอเครื่อง ≤ 27,296 BTU) + น้ำยา R-32 + 220V 1Ph ต้องผ่านและยืนยันจากแคตตาล็อก cat1 แล้วเรียงตามราคาในชีทจากน้อยไปมาก; มอก./ฉลากเบอร์ 5/คอมเพรสเซอร์ 5 ปี/ยี่ห้อ-โรงงานเดียวกัน ที่แคตตาล็อกไม่แสดงเป็นเงื่อนไขใน checklist (ต้องขอเอกสารจากผู้ผลิต/ตัวแทน) ไม่ใช้ตัดออก (แนวทางเดียวกับ APB-004 รอบ 8 ธ.ค.). แคตตาล็อกต้องยื่นพร้อมการเสนอราคา (ข้อ ๔.๔). ผ่านเกณฑ์แต่อยู่นอก Top 3 (ยืนยันแล้วจากแคตตาล็อก): APID-1316 แถว 568 (35,000฿), APID-264 แถว 672 (42,200฿). รุ่นที่ถูกกว่า Top 3 แต่ชีทไม่มีลิงก์แคตตาล็อก จึงยังไม่ยืนยัน: APID-205 แถว 563 (16,000฿), APID-270 แถว 714 (25,800฿), APID-247 แถว 643 (26,700฿), APID-252 แถว 644 (26,700฿), APID-276 แถว 711 (27,000฿), APID-222 แถว 624 (27,800฿), APID-226 แถว 625 (27,800฿), APID-2384 แถว 626 (28,800฿), APID-2385 แถว 627 (28,800฿), APID-2455 แถว 653 (31,000฿), APID-253 แถว 652 (31,000฿), APID-233 แถว 606 (31,800฿), APID-234 แถว 603 (31,800฿), APID-2831 แถว 525 (32,000฿), APID-2252 แถว 604 (32,800฿), APID-2393 แถว 605 (32,800฿), APID-285 แถว 713 (33,000฿). จำนวน 20 เครื่อง: ผลต่างราคารวมสูงสุดเมื่อใช้ APID-244. ช่องว่างข้อมูลชีท: APID-2831 (AUX ALCF-36/5DR3FA-T 380V 3Ph 38,000 BTU, SEER 16.68 ตามโบรชัวร์ AUX เดียวกัน, 32,000฿, แถว 525) ไม่มีลิงก์แคตตาล็อกในชีท — ราคาเท่า APID-1927."
@@ -4806,7 +4806,7 @@
                 },
                 "reason": null,
                 "sheetRow": 5,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": 2,
@@ -4905,8 +4905,8 @@
                   "note": "ราคากลาง 606,400 เป็นยอดรวม 16 เครื่อง (ไม่มีราคาต่อหน่วยในเอกสาร; 606,400÷16 = 37,900 เป็นค่าคำนวณ) และ TOR ระบุว่าราคากลางรวมค่าติดตั้ง + รื้อถอนเครื่องเก่า + เบรกเกอร์/สายไฟ/ท่อทองแดง 4 ม. ขณะที่ราคาชีทอาจเป็นราคาตัวเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "reason": null,
-                "sheetRow": 200,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 203,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": 3,
@@ -4992,8 +4992,8 @@
                   "note": "ราคากลาง 606,400 เป็นยอดรวม 16 เครื่อง (ไม่มีราคาต่อหน่วยในเอกสาร; 606,400÷16 = 37,900 เป็นค่าคำนวณ) และ TOR ระบุว่าราคากลางรวมค่าติดตั้ง + รื้อถอนเครื่องเก่า + เบรกเกอร์/สายไฟ/ท่อทองแดง 4 ม. ขณะที่ราคาชีทอาจเป็นราคาตัวเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "reason": null,
-                "sheetRow": 192,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 195,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "otherCompliant": [
@@ -5005,7 +5005,7 @@
                 "compliant": true,
                 "verified": true,
                 "sheetRow": 16,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-129",
@@ -5014,8 +5014,8 @@
                 "reason": "ผ่านจากแคตตาล็อก Haru Standard Inverter (24,225 BTU, SEER 19.91, เบอร์ 5 ★, คอยล์ทองแดง 100%) ราคาสูงกว่า",
                 "compliant": true,
                 "verified": true,
-                "sheetRow": 246,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 249,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-655",
@@ -5024,8 +5024,8 @@
                 "reason": "ผ่านจากแคตตาล็อก Yuki Deluxe Inverter (24,215 BTU, SEER 22.66, เบอร์ 5 ★★★, คอยล์ทองแดง 100%) ราคาสูงกว่า",
                 "compliant": true,
                 "verified": true,
-                "sheetRow": 248,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 251,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "nearMisses": [
@@ -5036,8 +5036,8 @@
                 "reason": "แคตตาล็อกให้ 24,230 BTU, SEER 18.87, เบอร์ 5 แต่ไม่ระบุคำว่า Inverter ชัดเจน และไม่เห็นตรา มอก. จึงยังไม่ยืนยัน",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 272,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 275,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-149",
@@ -5046,8 +5046,8 @@
                 "reason": "แคตตาล็อก 24,010 BTU, SEER 22.52, เบอร์ 5 ★★★ แต่ไม่ระบุ Inverter/มอก. ตรงตัว",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 276,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 279,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-2586",
@@ -5056,8 +5056,8 @@
                 "reason": "แคตตาล็อก 24,225 BTU, SEER 22.01 แต่ไม่ระบุ Inverter/มอก. ตรงตัว",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 279,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 282,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-52",
@@ -5067,7 +5067,7 @@
                 "compliant": false,
                 "verified": false,
                 "sheetRow": 17,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-704 / 700 / 91 / 659 / 2628",
@@ -5076,9 +5076,9 @@
                 "reason": "ชีทระบุ BTU จริง 22,860–23,500 ต่ำกว่า 24,000 (ราคา 13,000–14,000; รุ่น AS24TRCE2T / AS24TRKD2T / KC24 / AS24TRLB2T / AS24X6HBA)",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": null,
-                "sheetRowAsOf": "2026-12-23",
-                "sheetRowNote": "stale (ไม่พบในชีท 2026-12-23)"
+                "sheetRow": "163,164,172,165,167",
+                "sheetRowAsOf": "2026-12-30",
+                "sheetRowNote": "รายการรวมหลาย APID: APID-704 แถว 163, APID-700 แถว 164, APID-91 แถว 172, APID-659 แถว 165, APID-2628 แถว 167"
               },
               {
                 "apid": "APID-114",
@@ -5087,8 +5087,8 @@
                 "reason": "แคตตาล็อก Midea Tornado Easy ระบุ FIXED SPEED = ไม่ใช่ Inverter → ไม่ผ่าน",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 188,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 191,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-132",
@@ -5097,8 +5097,8 @@
                 "reason": "แคตตาล็อก PM2.5 Killer ไม่ระบุ Inverter (รุ่น 'TURBO' SEER 15.42 ลักษณะ fixed speed) → ไม่ผ่าน/ไม่ยืนยัน",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 251,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 254,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "apid": "APID-637",
@@ -5107,8 +5107,8 @@
                 "reason": "ชีท SEER 13.56 บ่งชี้ fixed speed (ไม่ผ่านเกณฑ์ Inverter; แคตตาล็อก 42 MB ไม่ได้อ่านรายหน้า)",
                 "compliant": false,
                 "verified": false,
-                "sheetRow": 247,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 250,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -5470,8 +5470,8 @@
                   "marginTotal": 237600.0,
                   "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
                 },
-                "sheetRow": 648,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 651,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -5496,8 +5496,8 @@
                   "marginTotal": 188400.0,
                   "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
                 },
-                "sheetRow": 659,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 662,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -5522,8 +5522,8 @@
                   "marginTotal": 186000.0,
                   "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
                 },
-                "sheetRow": 539,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 542,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -5548,8 +5548,8 @@
                   "marginTotal": 165600.0,
                   "note": "อ้างอิงราคาวัสดุใน ปร.4 (65,000/เครื่อง ก่อน Factor F 1.3036; ไม่มีค่าแรง) — ไม่ใช่ราคากลางที่ตัดสินงบ งานนี้ไม่ใช่ซื้อ-ติดตั้งแอร์ล้วน"
                 },
-                "sheetRow": 725,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 728,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "note": "ไม่มี SKU ที่ยืนยันได้ (ไม่มีแคตตาล็อกในชีทสำหรับรุ่นแขวน 60,000 BTU และ TOR ไม่ระบุสเปก). ตัวเลือกใกล้เคียงเรียงราคา: APID-1096 (45,200), APID-249 (49,300), APID-184 (49,500), APID-279 (51,200) — ราคาชีท × 12 เครื่อง = 542,400–614,400 เทียบวัสดุใน ปร.4 780,000 (ไม่รวมติดตั้ง/ท่อ/ไฟ). ที่สำคัญ: งานนี้ผู้ยื่นต้องมีผลงานปรับปรุง/ซ่อมแซมประเภทเดียวกัน ≥ 1,254,000 บาท จึงไม่ใช่งานขายแอร์ตรงๆ"
@@ -5981,8 +5981,8 @@
                   "note": "ราคากลางในเอกสารเป็นยอดรวม 689,000 บาท สำหรับ 10 เครื่อง (รวมติดตั้งและรื้อถอน) ไม่มีราคาต่อหน่วยใน ปร.4/pB; ใช้หารเท่ากันได้ 68,900/เครื่อง ใน calculatedIfEqualSplit เท่านั้น. ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ไม่รวมติดตั้ง/รื้อถอน/เซฟตี้เบรกเกอร์/ท่อและสายไฟ"
                 },
                 "note": "SEER ในชีทใกล้ห้าดาวยที่สุดในกลุ่มแขวน แต่ไม่มีลิงก์แคตตาล็อกและเป็นไฟ 380V — ไม่นับ verified",
-                "sheetRow": 547,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 550,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -6017,8 +6017,8 @@
                   "note": "ราคากลางในเอกสารเป็นยอดรวม 689,000 บาท สำหรับ 10 เครื่อง (รวมติดตั้งและรื้อถอน) ไม่มีราคาต่อหน่วยใน ปร.4/pB; ใช้หารเท่ากันได้ 68,900/เครื่อง ใน calculatedIfEqualSplit เท่านั้น. ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ไม่รวมติดตั้ง/รื้อถอน/เซฟตี้เบรกเกอร์/ท่อและสายไฟ"
                 },
                 "note": "ไฟ 220V ขนาด 30,000 BTU ตรงกว่า APID-193 แต่ไม่มีแคตตาล็อกและ SEER ยังไม่ถึงห้าดาว",
-                "sheetRow": 544,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 547,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [
@@ -6109,8 +6109,8 @@
                   "marginTotal": 253000.0,
                   "note": "ราคากลางในเอกสารเป็นยอดรวม 689,000 บาท สำหรับ 10 เครื่อง (รวมติดตั้งและรื้อถอน) ไม่มีราคาต่อหน่วยใน ปร.4/pB; ใช้หารเท่ากันได้ 68,900/เครื่อง ใน calculatedIfEqualSplit เท่านั้น. ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ไม่รวมติดตั้ง/รื้อถอน/เซฟตี้เบรกเกอร์/ท่อและสายไฟ"
                 },
-                "sheetRow": 697,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 700,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -6198,8 +6198,8 @@
                   "marginTotal": 339000.0,
                   "note": "ราคากลางในเอกสารเป็นยอดรวม 689,000 บาท สำหรับ 10 เครื่อง (รวมติดตั้งและรื้อถอน) ไม่มีราคาต่อหน่วยใน ปร.4/pB; ใช้หารเท่ากันได้ 68,900/เครื่อง ใน calculatedIfEqualSplit เท่านั้น. ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ไม่รวมติดตั้ง/รื้อถอน/เซฟตี้เบรกเกอร์/ท่อและสายไฟ"
                 },
-                "sheetRow": 569,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 572,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -6286,8 +6286,8 @@
                   "note": "ราคากลางในเอกสารเป็นยอดรวม 689,000 บาท สำหรับ 10 เครื่อง (รวมติดตั้งและรื้อถอน) ไม่มีราคาต่อหน่วยใน ปร.4/pB; ใช้หารเท่ากันได้ 68,900/เครื่อง ใน calculatedIfEqualSplit เท่านั้น. ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ไม่รวมติดตั้ง/รื้อถอน/เซฟตี้เบรกเกอร์/ท่อและสายไฟ"
                 },
                 "note": "รุ่นพี่น้องที่ถูกกว่า APID-241 AUV30TRBA2T 30,000 BTU ราคา 28,100 SEER 16.92 แคตตาล็อกระบุ 0 Star (เบอร์ 5 ไม่มีดาว) — ห่างห้าดาวมากกว่า",
-                "sheetRow": 638,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 641,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "note": "ในชีทสด (ตัดเฉพาะ trim(group)==แอร์ และตัดหมวดงานโปรเจค) ไม่มีรุ่นแบบแขวนหรือตั้งพื้นที่เปิดแคตตาล็อกแล้วยืนยันครบทุกข้อ TOR โดยเฉพาะฉลากเบอร์ 5 แบบ 5 ดาว (SEER ≥ 21.63 ในขนาด 30,000–40,944 BTU). จึงตั้ง fullyCompliantCount = 0 และเว้น top3. รุ่นที่ใกล้ที่สุดที่เปิดแคตตาล็อกได้คือ APID-2247 (SEER 20.34 ≈ สามดาว, ยังไม่พบ มอก. ในแคตตาล็อก), APID-1316 (เบอร์ 5 หนึ่งดาว แต่มี มอก. ตามแคตตาล็อก ราคาถูกกว่า) และ APID-244 (หนึ่งดาว). APID-193/APID-190 มี SEER ชีทสูงกว่า (21.50/20.85) แต่ไม่มีลิงก์แคตตาล็อกจึงไม่นับ verified — ใส่ใน nearMisses. รุ่นถูกกว่าอีกหลายสิบรายการ (เช่น Haier HCFI, Midea, Saijo) ไม่มีแคตตาล็อก cat1–cat4 จึงไม่ยืนยัน. ราคาชีทอาจไม่รวมติดตั้งและรื้อถอน."
@@ -6855,8 +6855,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "reason": null,
-                "sheetRow": 680,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 683,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": 2,
@@ -6955,8 +6955,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "reason": null,
-                "sheetRow": 681,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 684,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "otherCompliant": [],
@@ -7000,8 +7000,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "note": "SEER ในชีท 22.72 = เบอร์ 5 สามดาว (21.56–23.05) ไม่ถึงห้าดาว 24.56 และไม่มีลิงก์แคตตาล็อก",
-                "sheetRow": 542,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 545,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -7036,8 +7036,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "note": "SEER ชีท 19.99 = เบอร์ 5 หนึ่งดาว (18.56–20.05) ไม่ถึงห้าดาว (ไม่ได้เปิดแคตตาล็อกซ้ำวันนี้เพราะ SEER ชีทห่างเกณฑ์มาก)",
-                "sheetRow": 693,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 696,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [],
@@ -7101,8 +7101,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "note": "แคตตาล็อกยืนยัน 42,000 BTU SEER 20.92 แต่ตารางแสดงเบอร์ 5 สี่ดาว (เกณฑ์ห้าดาว ≥ 21.50) — ไม่ผ่านเงื่อนไขห้าดาว; รุ่น 380V คือ APID-2334 ราคาเท่ากัน",
-                "sheetRow": 684,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 687,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -7143,8 +7143,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "note": "SEER ชีท 20.30 = เบอร์ 5 สามดาว (19.39–20.50) ไม่ถึง 21.63 และไม่มีลิงก์แคตตาล็อก; รุ่น 380V คือ APID-194",
-                "sheetRow": 548,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 551,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "closestNonCompliant": [
@@ -7186,8 +7186,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "note": "ห้าดาวจริง (SEER 22.28) แต่ 36,167 BTU ต่ำกว่า 40,000 — ไม่ผ่าน BTU",
-                "sheetRow": 682,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 685,
+                "sheetRowAsOf": "2026-12-30"
               },
               {
                 "rank": null,
@@ -7228,8 +7228,8 @@
                   "note": "ส่วนต่าง = ราคากลางต่อหน่วยจาก pB0 หน้า 2 ลบราคาชีท (ต่อหน่วย/ทั้งรายการ). ราคากลางรวมรื้อถอน ติดตั้ง ซ่อมฝ้า/ผนัง เบรกเกอร์ สายไฟ ท่อ และ PM ทุก 6 เดือนในช่วงรับประกัน; ราคาชีทอาจเป็นราคาเครื่องอย่างเดียว ส่วนต่างจึงเป็นตัวบ่งชี้เท่านั้น"
                 },
                 "note": "ตู้ตั้งพื้น (TOR ข้อ ๖ กำหนดแบบแขวน) ไม่มี SEER และแคตตาล็อกในชีท — ยืนยันไม่ได้",
-                "sheetRow": 761,
-                "sheetRowAsOf": "2026-12-23"
+                "sheetRow": 764,
+                "sheetRowAsOf": "2026-12-30"
               }
             ],
             "note": "ไม่มี SKU ที่ยืนยันห้าดาวได้ในขนาด ≥ 40,000 BTU แบบแขวน: PCY-SM42 สี่ดาว, PCY-SM48 สามดาว, Carrier TGV/TGEV ตามชีท ≤ 20.30, MHI FDE125YA 18.99, Daikin/Hisense/TCL ≤ 16.24, Haier/Midea/Saijo ไม่มี SEER/แคตตาล็อก. top3 ว่าง — ต้องหารุ่นห้าดาวนอกชีทหรือถามหน่วยงาน"
@@ -7699,8 +7699,8 @@
                 "verified": true,
                 "apid": "APID-2329",
                 "name": "PCY-SM24KAL4 / SUY-SM24VA4-TH 24225 BTU (220v)",
-                "sheetRow": 680,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 683,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "24000",
                 "sheetSeer": "",
                 "sheetPrice": 37300,
@@ -7844,8 +7844,8 @@
                 "verified": true,
                 "apid": "APID-2330",
                 "name": "PCY-SM30KAL4 / SUY-SM30VA4-TH 30026 BTU (220v)",
-                "sheetRow": 681,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 684,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "",
                 "sheetPrice": 41500,
@@ -7988,8 +7988,8 @@
               {
                 "apid": "APID-1520",
                 "name": "CFH-32IVSA24 / CCS-32IVSA24-H 25200 BTU (220v)",
-                "sheetRow": 567,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 570,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 26200,
                 "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
                 "reason": "Central Air CFH-32IVSA24: 25,200 BTU, SEER 18.73, 45 dB(A) ผ่าน, มี MiT + ISO 9001/14001/45001 ในแคตตาล็อก แต่ Air Flow 820 CFM < 900 CFM",
@@ -7998,8 +7998,8 @@
               {
                 "apid": "APID-2846",
                 "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
-                "sheetRow": 568,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 571,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 30100,
                 "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
                 "reason": "Central Air CFH-32IVSA30 (ถ้าเสนอขนาดใหญ่กว่าในรายการ 1): 30,700 BTU, SEER 17.09, 1,000 CFM ผ่าน, มี MiT แต่ Sound Level สูงสุด 46 dB(A) > 45 dBA (เกิน 1 dB)",
@@ -8008,8 +8008,8 @@
               {
                 "apid": "APID-262",
                 "name": "PCY-M24KAL2 / SUY-M24VA2-TH 24225 BTU ไฟ 220v",
-                "sheetRow": 670,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 673,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 31600,
                 "cat1": "https://drive.google.com/file/d/1og3_hPfB_ZlWS3KR5wj_PXAwkO0ggFP2/view?usp=sharing",
                 "reason": "Mitsubishi Electric PCY-M24KAL2: 24,225 BTU, เสียงสูงสุด 42 dB(A) ผ่าน แต่ลมสูงสุด 775 CFM < 900 CFM",
@@ -8018,8 +8018,8 @@
               {
                 "apid": "APID-263",
                 "name": "PCY-M30KAL2 / SUY-M30VA2-TH 30026 BTU ไฟ 220v",
-                "sheetRow": 671,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 674,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 35100,
                 "cat1": "https://drive.google.com/file/d/1og3_hPfB_ZlWS3KR5wj_PXAwkO0ggFP2/view?usp=sharing",
                 "reason": "Mitsubishi Electric PCY-M30KAL2 (ถ้าเสนอขนาดใหญ่กว่า): 30,026 BTU, ลมสูงสุด 1,060 CFM ผ่าน แต่เสียงสูงสุด 46 dB(A) > 45 dBA",
@@ -8030,8 +8030,8 @@
               {
                 "apid": "APID-242",
                 "name": "AUV24 TRAA2T 24000 BTU",
-                "sheetRow": 636,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 639,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 22000,
                 "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
                 "reason": "Hisense AUV24TRAA2T ถูกที่สุดที่มีแคตตาล็อก: 24,000 BTU SEER 18.77 แต่ลม Hi 705 CFM < 900 และเสียง Hi 48 dB(A) > 45",
@@ -8040,8 +8040,8 @@
               {
                 "apid": "APID-288",
                 "name": "TC-24CE1P 24000 BTU",
-                "sheetRow": 728,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 731,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 24800,
                 "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
                 "reason": "TCL TC-24CE1P: 24,000 BTU (SEER ชีท 17.20) แต่เสียง Turbo/High 64/61 dB(A) > 45 และแคตตาล็อกไม่ระบุปริมาณลม",
@@ -8050,8 +8050,8 @@
               {
                 "apid": "APID-198",
                 "name": "42TGEV0241CP / 38TGEV0241A1 24200 BTU ไฟ 220V (รีโมทแยก)",
-                "sheetRow": 553,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 556,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 28300,
                 "cat1": "https://drive.google.com/file/d/1kpcZE_9blF9LyvXtY9sV5He88_OWvsB_/view?usp=drive_link",
                 "reason": "Carrier 42TGEV0241CP: 24,200 BTU SEER ชีท 17.80 — ยังไม่ยืนยัน: ไฟล์แคตตาล็อก cat1 ใหญ่เกิน 100 MB ดึงผ่าน Drive connector ไม่ได้ (ไม่ทราบ CFM/dBA)"
@@ -8059,8 +8059,8 @@
               {
                 "apid": "APID-269",
                 "name": "FDE71YA-W1 / FDC71YNA-W1 25087 BTU (220v)",
-                "sheetRow": 693,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 696,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 33600,
                 "cat1": "https://drive.google.com/file/d/1Q3eHpJ_Vi7ose9dLrfa8ElgzGSH-wovx/view?usp=drive_link",
                 "reason": "MHI FDE71YA-W1: 25,087 BTU SEER 19.99 แต่ลม P-Hi 20 m³/min ≈ 706 CFM < 900 และเสียง P-Hi 47 dB(A) > 45",
@@ -8081,8 +8081,8 @@
                 "verified": true,
                 "apid": "APID-2330",
                 "name": "PCY-SM30KAL4 / SUY-SM30VA4-TH 30026 BTU (220v)",
-                "sheetRow": 681,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 684,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "",
                 "sheetPrice": 41500,
@@ -8225,8 +8225,8 @@
               {
                 "apid": "APID-2846",
                 "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
-                "sheetRow": 568,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 571,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 30100,
                 "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
                 "reason": "Central Air CFH-32IVSA30: 30,700 BTU, SEER 17.09, 1,000 CFM ผ่าน, มี MiT + ISO 9001/14001/45001 แต่เสียงสูงสุด 46 dB(A) > 45 dBA (เกิน 1 dB) — ถ้าหน่วยงานยอมรับ/ชี้แจงได้ จะเป็นตัวเลือกกำไรสูง (30,100฿ vs 41,500฿)",
@@ -8235,8 +8235,8 @@
               {
                 "apid": "APID-263",
                 "name": "PCY-M30KAL2 / SUY-M30VA2-TH 30026 BTU ไฟ 220v",
-                "sheetRow": 671,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 674,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 35100,
                 "cat1": "https://drive.google.com/file/d/1og3_hPfB_ZlWS3KR5wj_PXAwkO0ggFP2/view?usp=sharing",
                 "reason": "Mitsubishi Electric PCY-M30KAL2: 30,026 BTU, ลมสูงสุด 1,060 CFM ผ่าน แต่เสียงสูงสุด 46 dB(A) > 45 dBA",
@@ -8245,8 +8245,8 @@
               {
                 "apid": "APID-1316",
                 "name": "CFH-32IVSA36 / CCS-32IVSA36-H 36800 BTU (220v)",
-                "sheetRow": 569,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 572,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 35000,
                 "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
                 "reason": "Central Air CFH-32IVSA36: 36,800 BTU, SEER 18.19, 1,200 CFM แต่เสียงสูงสุด 46 dB(A) > 45",
@@ -8257,8 +8257,8 @@
               {
                 "apid": "APID-241",
                 "name": "AUV30 TRBA2T 30000 BTU",
-                "sheetRow": 637,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 640,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 28100,
                 "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
                 "reason": "Hisense AUV30TRBA2T ถูกที่สุดที่มีแคตตาล็อก: 30,000 BTU SEER 16.92 แต่ลม Hi 883 CFM < 900 และเสียง Hi 51 dB(A) > 45",
@@ -8267,8 +8267,8 @@
               {
                 "apid": "APID-289",
                 "name": "TC-30CE1P 30000 BTU",
-                "sheetRow": 729,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 732,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 30200,
                 "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
                 "reason": "TCL TC-30CE1P: 30,000 BTU แต่เสียง Turbo/High 63/61 dB(A) > 45 (แคตตาล็อกไม่ระบุปริมาณลม)",
@@ -8277,8 +8277,8 @@
               {
                 "apid": "APID-244",
                 "name": "AUV36 TRCA2T 38500 BTU",
-                "sheetRow": 638,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 641,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 30500,
                 "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
                 "reason": "Hisense AUV36TRCA2T: 38,500 BTU, ลม 1,205 CFM แต่เสียง Hi 53 dB(A) > 45",
@@ -8287,8 +8287,8 @@
               {
                 "apid": "APID-1927",
                 "name": "ALCF-36/4DR3FA-T / AL-36/4DR3A-T(U) 38000 BTU (220v)",
-                "sheetRow": 525,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 528,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 32000,
                 "cat1": "https://drive.google.com/file/d/1K0fNF_7ufuse9NAbCHIE6_MG5VapdYNj/view?usp=drive_link",
                 "reason": "AUX ALCF-36/4DR3FA-T: 38,000 BTU, ลม SH 1,900 m³/h ≈ 1,118 CFM แต่เสียง SH 50 dB(A) > 45",
@@ -8297,8 +8297,8 @@
               {
                 "apid": "APID-2331",
                 "name": "PCY-SM36KAL4 / PUY-SM36VKA4-TH 36167 BTU (220v)",
-                "sheetRow": 682,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 685,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 49700,
                 "cat1": "https://drive.google.com/file/d/1ObvYlllVNabfaSVw7_CObYEfAdVsvVEr/view?usp=sharing",
                 "reason": "Mitsubishi Electric PCY-SM36KAL4: 36,167 BTU, ลม 1,201 CFM แต่เสียงสูงสุด 48 dB(A) > 45",
@@ -8440,46 +8440,68 @@
       "province": "อุดรธานี",
       "jobCategory": "buy-install",
       "procurementMethod": "e-bidding",
-      "announce": "2026-12-15",
+      "announce": "2026-12-29",
       "announceMeta": {
-        "documentDate": "not found (ช่อง 'ประกาศ ณ วันที่ ____ ธันวาคม พ.ศ. ๒๕๖๙' ว่าง — เป็นร่างเอกสารประกวดราคาเพื่อรับฟังความคิดเห็น)",
-        "publishedOnWeb": "15 ธันวาคม 2569 (ตราประทับ \"ประกาศขึ้นเว็บวันที่ ๑๕ ธันวาคม ๒๕๖๙\" โดย นางสาวรุ่งไพลิน จะนันท์)",
-        "documentNumber": "not found (ร่างเอกสารประกวดราคา เลขที่ว่าง; ลงวันที่ ธันวาคม ๒๕๖๙)",
+        "documentDate": "29 ธันวาคม 2569",
+        "publishedOnWeb": "29 ธันวาคม 2569 (ตราประทับ \"ประกาศขึ้นเว็บวันที่ ๒๙ ธันวาคม ๒๕๖๙\" โดย นายมนตรี ดวงจันทร์ทอง นักจัดการงานทั่วไปชำนาญการพิเศษ)",
+        "documentNumber": "เอกสารประกวดราคาซื้อด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding) เลขที่ ๐๕๒/๒๕๗๐ ลงวันที่ ๒๙ ธันวาคม ๒๕๖๙",
+        "referencePriceAnnouncement": "2026-12-15",
         "sources": [
           {
             "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
-            "page": "1-2",
-            "note": "ร่างประกาศ (หัวกระดาษ \"ร่าง\")"
+            "page": "1-2"
           },
           {
             "file": "69129124536/doc_00106710041000000_69129124536.pdf",
-            "page": 1,
-            "note": "ร่างเอกสารประกวดราคา เลขที่ว่าง"
+            "page": 1
           },
           {
-            "file": "หน้ารายละเอียด e-GP 69129124536 (ตรวจ 16 ธ.ค. 2569)",
-            "page": null,
-            "note": "ร่างเอกสารประกวดราคา e-Bidding ฉบับแรก เผยแพร่ 15/12/2569 รับฟังความคิดเห็นถึง 21/12/2569; ประกาศราคากลาง 15/12/2569; แผน P69090017977 (เผยแพร่ 18/09/2569)"
+            "file": "69129124536/doc_00106710041000000_69129124536.pdf",
+            "page": 14
+          },
+          {
+            "file": "69129124536/69129124536_invitation_announcement.pdf",
+            "page": "1-2",
+            "note": "ประกาศเชิญชวนที่บันทึกจาก viewer; ไฟล์เดียวกับ annoudoc ในชุดเอกสารประกวดราคาทุกไบต์"
           }
-        ]
+        ],
+        "externalNote": "วันที่เผยแพร่ประกาศราคากลาง 15/12/2569 มาจากข้อมูลหน้า e-GP; แบบ บก.๐๖ ระบุวันกำหนดราคากลาง 23 กันยายน 2569",
+        "previousDraft": {
+          "publishedOnWeb": "15 ธันวาคม 2569",
+          "publicCommentUntil": "21 ธันวาคม 2569",
+          "note": "ร่างเอกสารประกวดราคาเพื่อรับฟังความคิดเห็น; ประกาศเชิญชวนฉบับจริงเผยแพร่ 29 ธันวาคม 2569"
+        }
       },
-      "deadline": null,
+      "deadline": "2027-01-08T16:00:00",
       "bidSubmission": {
-        "date": "not found (ช่องวันที่ในร่างประกาศข้อ ๒ และเอกสารประกวดราคาข้อ ๔.๖ ว่าง) · รับฟังความคิดเห็นร่างถึง 21 ธ.ค. 2569",
-        "time": "not found (ช่องระหว่างเวลาว่าง)",
-        "place": "ระบบ e-GP (ยังไม่ระบุวัน)",
-        "isDraft": true,
-        "publicCommentUntil": "21 ธันวาคม 2569 (จากหน้ารายละเอียด e-GP; ไม่มีในเอกสาร)",
+        "date": "8 มกราคม 2570",
+        "time": "13:00–16:00 น.",
+        "place": "ระบบจัดซื้อจัดจ้างภาครัฐด้วยอิเล็กทรอนิกส์ (e-GP)",
+        "isDraft": false,
+        "timezone": "Asia/Bangkok",
+        "questionsBy": "not found (ช่องวันที่สอบถามในประกาศเชิญชวน ข้อ ๓ ว่าง); ข้อมูลจากหน้า e-GP: 29 ธันวาคม 2569–5 มกราคม 2570",
+        "clarificationDate": "5 มกราคม 2570",
+        "publicCommentUntil": "21 ธันวาคม 2569 (รับฟังความคิดเห็นร่างเดิม; จากหน้า e-GP)",
         "sources": [
-          {
-            "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
-            "page": 1,
-            "note": "ข้อ ๒ ช่องวันที่/เวลาว่าง"
-          },
           {
             "file": "69129124536/doc_00106710041000000_69129124536.pdf",
             "page": 8,
-            "note": "ข้อ ๔.๖ ช่องวันที่/เวลาว่าง"
+            "note": "ข้อ ๔.๖: ยื่นข้อเสนอ ๘ มกราคม ๒๕๗๐ เวลา ๑๓.๐๐–๑๖.๐๐ น. ตามเวลาของระบบ e-GP; ตรวจจากภาพ"
+          },
+          {
+            "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
+            "page": 1,
+            "note": "ข้อ ๒ ช่องวันที่ยื่นข้อเสนอและเวลาว่าง; ข้อ ๓ ช่องวันสุดท้ายสำหรับสอบถามว่าง"
+          },
+          {
+            "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
+            "page": 2,
+            "note": "วันที่ ๕ มกราคม ๒๕๗๐ ต่อจากประโยคท้ายหน้า 1 เรื่องการชี้แจงรายละเอียด"
+          },
+          {
+            "file": "บันทึกจากหน้ารายละเอียด e-GP 69129124536 (ส่งต่อเมื่อ 30 ธ.ค. 2569)",
+            "page": null,
+            "note": "ช่วงสอบถาม 29/12/2569–05/01/2570; ไม่พบช่วงวันที่เริ่ม–สิ้นสุดนี้ในเอกสาร"
           }
         ]
       },
@@ -8514,7 +8536,7 @@
         "source": {
           "file": "69129124536/pB0.pdf",
           "page": 1,
-          "note": "บก.๐๖ ข้อ ๓ วงเงิน ๑,๖๕๗,๑๘๑.๐๐ บาท (ตรวจจากภาพ); breakdown จาก BOQ หน้า 1 รวม 1,657,181.44; เงินบำรุงโรงพยาบาลอุดรธานี ปีงบประมาณ 2570 — ลงนามสัญญาได้เมื่อได้รับอนุมัติเงิน (เอกสารประกวดราคาข้อ ๑๐.๑ หน้า 12); TOR ข้อ ๗ หน้า 8"
+          "note": "ตรวจฉบับจริง 30 ธ.ค. 2569 จากภาพ: บก.๐๖ ข้อ ๓ วงเงิน ๑,๖๕๗,๑๘๑.๐๐ บาท ตรงกับ TOR ข้อ ๗ หน้า 8; BOQ หน้า 1 รวม 1,657,181.44 ต่างจากวงเงิน 0.44 บาท; เงินบำรุงโรงพยาบาลอุดรธานี ปีงบประมาณ 2570 (เอกสารประกวดราคาข้อ ๑๐.๑ หน้า 12)"
         }
       },
       "referencePrice": 1652262.33,
@@ -8526,20 +8548,26 @@
         "source": {
           "file": "69129124536/pB0.pdf",
           "page": 1,
-          "note": "ตรวจจากภาพ 300 dpi; Attach_PUB_3.pdf เป็นไฟล์เดียวกันทุกไบต์ (sha256 67d95b00…)"
+          "note": "ตรวจฉบับจริง 30 ธ.ค. 2569 จากภาพ 300 dpi; ราคากลาง 1,652,262.33 บาท ตรงกับประกาศเชิญชวนหน้า 1; Attach_PUB_3.pdf เป็นไฟล์เดียวกัน; ในเอกสารระบุวันกำหนดราคากลาง 23 กันยายน 2569"
         }
       },
       "documentPrice": {
-        "amount": null,
+        "amount": 0,
         "currency": "THB",
-        "status": "not found",
-        "note": "ร่างประกาศ/ร่างเอกสารประกวดราคาไม่ระบุค่าซื้อเอกสาร และไม่พบหลักประกันการเสนอราคา",
-        "source": {
-          "file": "69129124536/doc_00106710041000000_69129124536.pdf",
-          "page": null
-        }
+        "status": "found",
+        "note": "เอกสารไม่ระบุค่าซื้อเอกสาร ประกาศให้ดาวน์โหลดเอกสารผ่านเว็บไซต์โรงพยาบาลหรือ e-GP; ยอด 0 บาทอ้างข้อมูลจากหน้า e-GP ที่ส่งต่อมาเมื่อ 30 ธ.ค. 2569 ว่าไม่มีค่าเอกสาร; ไม่พบข้อกำหนดหลักประกันการเสนอราคา",
+        "sources": [
+          {
+            "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
+            "page": 1
+          },
+          {
+            "file": "69129124536/doc_00106710041000000_69129124536.pdf",
+            "page": 14
+          }
+        ]
       },
-      "tenderNo": null,
+      "tenderNo": "052/2570",
       "contact": null,
       "govContact": {
         "agency": "โรงพยาบาลอุดรธานี (ประกาศในนามจังหวัดอุดรธานี)",
@@ -8553,23 +8581,23 @@
             "position": "ผู้อำนวยการโรงพยาบาลอุดรธานี ปฏิบัติราชการแทน ผู้ว่าราชการจังหวัดอุดรธานี",
             "phone": null,
             "email": null,
-            "role": "ผู้ลงนามร่างประกาศ (ช่องวันที่ว่าง)",
+            "role": "ผู้ลงนามประกาศเชิญชวน 29 ธ.ค. 2569",
             "source": {
               "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
               "page": 2,
-              "note": "ท้ายร่างประกาศ; ไม่มีเบอร์/อีเมล"
+              "note": "ท้ายประกาศเชิญชวน; ไม่มีเบอร์/อีเมล"
             }
           },
           {
-            "name": "นางสาวรุ่งไพลิน จะนันท์",
-            "position": "หัวหน้าเจ้าหน้าที่",
+            "name": "นายมนตรี ดวงจันทร์ทอง",
+            "position": "นักจัดการงานทั่วไปชำนาญการพิเศษ",
             "phone": null,
             "email": null,
-            "role": "ผู้รับรองสำเนาถูกต้อง/ผู้ประกาศขึ้นเว็บ 15 ธ.ค. 2569 (เจ้าหน้าที่พัสดุ)",
+            "role": "ผู้รับรองสำเนาถูกต้อง/ผู้ประกาศขึ้นเว็บ 29 ธ.ค. 2569",
             "source": {
               "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
               "page": 2,
-              "note": "ตรา \"ประกาศขึ้นเว็บวันที่ ๑๕ ธันวาคม ๒๕๖๙ โดย นางสาวรุ่งไพลิน จะนันท์ หัวหน้าเจ้าหน้าที่\" ท้ายประกาศและท้ายเอกสารประกวดราคา (doc หน้า 14); หน้า e-GP ระบุเป็นผู้ประกาศเช่นกัน ไม่มีเบอร์/อีเมล"
+              "note": "ท้ายประกาศเชิญชวนและท้ายเอกสารประกวดราคา (doc_00106710041000000_69129124536.pdf หน้า 14); ไม่มีเบอร์/อีเมล"
             }
           },
           {
@@ -8609,9 +8637,9 @@
             }
           }
         ],
-        "notes": "ไม่พบเบอร์โทร อีเมล หรือที่อยู่ของหน่วยงาน/บุคคลในเอกสารทุกไฟล์ (null = ไม่พบในเอกสาร); หน้า e-GP ก็ไม่แสดงเบอร์/อีเมล; ร่างประกาศให้ดูเอกสารที่ http://udh.moph.go.th/udh/ หรือ www.gprocurement.go.th และสอบถามคุณลักษณะเฉพาะผ่านระบบ e-GP (ช่องวันที่สอบถามว่าง); ส่งมอบ ณ โรงพยาบาลอุดรธานี"
+        "notes": "ตรวจเอกสารฉบับจริง 30 ธ.ค. 2569 ครบทุกไฟล์: ไม่พบเบอร์โทร อีเมล หรือที่อยู่โดยละเอียดของหน่วยงาน/บุคคลในเอกสาร (null = ไม่พบในเอกสาร); ประกาศเชิญชวนหน้า 1 ให้ดูเอกสารที่ http://udh.moph.go.th/udh/ หรือ www.gprocurement.go.th และสอบถามคุณลักษณะเฉพาะผ่าน www.gprocurement.go.th หรือระบบ e-GP; ส่งมอบ ณ โรงพยาบาลอุดรธานี; ข้อมูลจากหน้า e-GP ที่ส่งต่อมาเมื่อ 30 ธ.ค. 2569 (ไม่ปรากฏในเอกสาร จึงไม่ใช้เป็นข้อมูลหลัก): ที่อยู่ โรงพยาบาลอุดรธานี ต.หมากแข้ง อ.เมืองอุดรธานี จ.อุดรธานี 41000, โทร 042-243365, ไม่มีอีเมล"
       },
-      "state": "verify",
+      "state": "active",
       "stage": "new",
       "owner": "unassigned",
       "standard": "ระบบ VRV/VRF ยี่ห้อเดียวกันทั้ง CDU+FCU ประกอบสำเร็จจากโรงงาน; โรงงานผู้ผลิต ISO 14001 + ISO 9001; ยี่ห้อใช้แพร่หลายในไทย; หนังสือแต่งตั้งตัวแทนจำหน่าย; ใบผ่านอบรมติดตั้ง VRV/VRF จากผู้ผลิต; ของใหม่",
@@ -8918,8 +8946,8 @@
               {
                 "apid": "APID-709",
                 "name": "TCL TC-30CA1P 30367 BTU",
-                "sheetRow": 516,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 519,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 27100,
                 "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CA/S__46702602_0.jpg",
                 "reason": "แอร์ฝังฝ้าแบบแยกส่วน (split) ไม่ใช่ FCU ของระบบ VRF จึงไม่ผ่าน TOR ข้อ ๔.๑ — แสดงเพื่ออ้างอิงราคาเท่านั้น (ยังไม่ยืนยัน); ชีท SEER 17.57, ★1, 220V; ราคาชีท 27,100 สูงกว่าราคากลางต่อเครื่องรวม VAT ≈ 25,284.10 อยู่ 1,815.90 (−7.2%; ราคาชีทเฉพาะตัวเครื่อง รวม VAT ไม่รวมติดตั้ง); สต็อกรวม 2 เครื่อง (อุบล 2); เอกสารรับรองว่าง: มอก., IDU+ODU, Installation Manual, Compressor, รับรองตัวแทนจำหน่าย"
@@ -8927,8 +8955,8 @@
               {
                 "apid": "APID-360",
                 "name": "Hisense AUC-30 TRJA2T 30000 BTU (หน้ากาก)",
-                "sheetRow": 430,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 433,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 28100,
                 "cat1": "https://drive.google.com/drive/folders/1ugjb9XsVrrW93b5rRFjxZwE_zODRWvVD",
                 "reason": "แอร์ฝังฝ้าแบบแยกส่วน (split) ไม่ใช่ FCU ของระบบ VRF — อ้างอิงราคาเท่านั้น (ยังไม่ยืนยัน); ชีท SEER 16.48, 220V; ราคาชีท 28,100 สูงกว่าราคากลางรวม VAT ≈ 25,284.10 อยู่ 2,815.90 (−11.1%); สต็อก 0 — ต้องสั่ง; เอกสารรับรองว่าง: ฉลากเบอร์5, IDU+ODU, Installation Manual, Compressor"
@@ -8951,13 +8979,27 @@
       "docs": [
         "annoudoc_00106710041000000_69129124536.pdf",
         "doc_00106710041000000_69129124536.pdf",
+        "69129124536_invitation_announcement.pdf",
         "TOR.pdf",
         "BOQ.pdf",
         "Attach_PUB_1.pdf",
-        "pB0.pdf"
+        "Attach_PUB_3.pdf",
+        "pB0.pdf",
+        "Advance Payment Bond.pdf",
+        "Bid Bond.pdf",
+        "Document Part1.pdf",
+        "Document Part2.pdf",
+        "Performance Bond.pdf",
+        "action_plan.xlsx",
+        "bidding noltice.pdf",
+        "contract_01.pdf",
+        "definition_1.pdf",
+        "definition_2.pdf",
+        "performance.pdf",
+        "quotation.pdf"
       ],
       "folder": "files/69129124536/",
-      "source": "e-GP 69129124536",
+      "source": "e-GP 69129124536 (ประกาศ 29 ธ.ค. 2569)",
       "specs": {
         "ประเภทแอร์": "ระบบ VRF: FCU Duct ×10; FCU 4-Way Cassette ×2; CDU ×2",
         "BTU": "76,000×10 (FCU duct); 30,000×2 (FCU cassette); 380,000×2 (CDU)",
@@ -9010,50 +9052,116 @@
         "work_plan": "แผนการทำงานภายใน 7 วันนับถัดจากวันลงนาม (ข้อ ๔.๑๐ หน้า 9)",
         "round": "ครั้งที่ 2 (หน้า e-GP ไม่แสดงครั้งที่ 1 หรือประกาศยกเลิก)",
         "plan_no": "P69090017977 (เผยแพร่ 18/09/2569 — จากหน้า e-GP)",
-        "draft_status": "ร่างเอกสารประกวดราคาฉบับแรกเพื่อรับฟังความคิดเห็น เผยแพร่ 15/12/2569 รับฟังถึง 21/12/2569; วันยื่นซองจะมาในประกาศเชิญชวนฉบับจริง"
+        "draft_status": "ประกาศเชิญชวนฉบับจริง 29 ธ.ค. 2569; เอกสารประกวดราคาเลขที่ 052/2570 (ร่างเดิมเผยแพร่ 15/12/2569 รับฟังความคิดเห็นถึง 21/12/2569)",
+        "spec_comparison": "TOR, BOQ และแบบรูปในชุดเอกสาร 29/12/2569 เหมือนร่าง 15/12/2569 ทุกไบต์ จึงคง skuRequirements และ skuMatches เดิม"
       },
       "next": null,
       "risk": null,
-      "confidence": "สกัดจากร่างเอกสาร e-GP ที่ดาวน์โหลด 15–16 ธ.ค. 2569 อ่านครบทุกหน้า: ร่างประกาศ 2 หน้า + ร่างเอกสารประกวดราคา 14 หน้า + BOQ 1 หน้า (ข้อความในไฟล์); TOR 9 หน้า, pB0 1 หน้า, แบบ Attach_PUB_1 3 หน้า เป็นภาพสแกน อ่านด้วย OCR และตรวจตัวเลขสำคัญจากภาพ 300 dpi (76,000/30,000/380,000 BTU, จำนวน 10/2/2, 136,000 BTU + COP 5.5 @70%, 78.4 Pa, 380V/220V, 60 วัน, 0.20%, 2 ปี/3 วัน/3 เดือน, วงเงิน/ราคากลาง); ชีทไม่มี VRF จึงไม่มี SKU ผ่าน",
+      "confidence": "สกัดจากประกาศเชิญชวนและเอกสารประกวดราคาฉบับจริง e-GP ตรวจเมื่อ 30 ธ.ค. 2569 อ่านครบทุกไฟล์ รวมเอกสารแนบ สัญญา แบบฟอร์ม และแผนการทำงาน; TOR 9 หน้า, pB0 1 หน้า, แบบ Attach_PUB_1 3 หน้า เป็นภาพสแกน อ่านด้วย OCR 300 dpi และตรวจตัวเลขสำคัญจากภาพ; สเปกไม่เปลี่ยนจากร่าง และชีทไม่มี VRF จึงไม่มี SKU ผ่าน",
       "notes": null,
       "sources": [
         {
           "file": "69129124536/annoudoc_00106710041000000_69129124536.pdf",
           "page": "1-2",
-          "note": "ร่างประกาศ ขึ้นเว็บ 15 ธ.ค. 2569; ราคากลาง ๑,๖๕๒,๒๖๒.๓๓; วันยื่น/เวลา/เลขที่ว่าง"
+          "note": "ประกาศเชิญชวนฉบับจริง 29 ธ.ค. 2569, ราคากลาง, ช่องทางสอบถาม, ผู้ลงนาม"
+        },
+        {
+          "file": "69129124536/69129124536_invitation_announcement.pdf",
+          "page": "1-2",
+          "note": "ประกาศเชิญชวนบันทึกจาก viewer; เหมือน annoudoc ทุกไบต์"
         },
         {
           "file": "69129124536/doc_00106710041000000_69129124536.pdf",
           "page": "1-14",
-          "note": "ร่างเอกสารประกวดราคา (คุณสมบัติ ข้อ ๒, เสนอราคา ข้อ ๔, พิจารณา ข้อ ๕, สัญญา ข้อ ๖, ค่าปรับ ข้อ ๘, รับประกัน ข้อ ๙, งบ ข้อ ๑๐)"
+          "note": "เอกสารประกวดราคาเลขที่ 052/2570; คุณสมบัติ ข้อ ๒, เสนอราคา ข้อ ๔ (วันยื่นข้อ ๔.๖ หน้า 8), สัญญา ข้อ ๖, ค่าปรับ ข้อ ๘, รับประกัน ข้อ ๙, งบ ข้อ ๑๐"
         },
         {
           "file": "69129124536/TOR.pdf",
           "page": "1-9",
-          "note": "ร่าง TOR ฉบับสแกน (คุณสมบัติ ข้อ ๓, คุณลักษณะ ข้อ ๔, ตารางรายการหน้า 7–8, ส่งมอบ/ค่าปรับ/รับประกัน ข้อ ๕–๑๐)"
+          "note": "TOR สแกน OCR 300 dpi และตรวจตัวเลขจากภาพ; ไฟล์เดียวกับร่าง 15/12/2569 ทุกไบต์ (หัวเอกสารยังใช้คำว่า ร่าง)"
         },
         {
           "file": "69129124536/BOQ.pdf",
           "page": 1,
-          "note": "แบบแสดงรายการ ปริมาณ และราคา (นายเชษฐพงษ์ สาขา, สิงหาคม 2569) รวม 1,657,181.44"
+          "note": "แบบแสดงรายการ ปริมาณ และราคา; ราคาต่อหน่วยอุปกรณ์ ไฟล์เดียวกับร่างทุกไบต์; รวม 1,657,181.44"
         },
         {
           "file": "69129124536/Attach_PUB_1.pdf",
           "page": "1-3",
-          "note": "แบบรูป: ปก, ตาราง VRV AIR CONDITIONING SYSTEM, ผังชั้น 7"
+          "note": "แบบรูปสแกน: ปก, ตาราง VRV AIR CONDITIONING SYSTEM, ผังชั้น 7; เหมือนร่างทุกไบต์"
         },
         {
           "file": "69129124536/pB0.pdf",
           "page": 1,
-          "note": "บก.๐๖ วงเงิน ๑,๖๕๗,๑๘๑.๐๐ / ราคากลาง ๑,๖๕๒,๒๖๒.๓๓ ณ ๒๓ ก.ย. ๒๕๖๙ (Attach_PUB_3.pdf ไฟล์เดียวกัน)"
+          "note": "บก.๐๖ วงเงิน 1,657,181.00 / ราคากลาง 1,652,262.33 ณ 23 ก.ย. 2569; ตรวจจากภาพ"
         },
         {
-          "file": "หน้ารายละเอียด e-GP 69129124536 (16 ธ.ค. 2569)",
+          "file": "69129124536/Attach_PUB_3.pdf",
+          "page": 1,
+          "note": "บก.๐๖ เหมือน pB0.pdf ทุกไบต์"
+        },
+        {
+          "file": "69129124536/action_plan.xlsx",
           "page": null,
-          "note": "ร่างเอกสารประกวดราคาฉบับแรก 15/12/2569 รับฟังความคิดเห็นถึง 21/12/2569; ประกาศราคากลาง 15/12/2569; แผน P69090017977; ผู้ประกาศ นางสาวรุ่งไพลิน จะนันท์; CSV สถานะ ประกาศเชิญชวน"
+          "note": "ตัวอย่างและแบบฟอร์มแผนการทำงานทั่วไป 6 ชีต ไม่ใช่รายละเอียดเฉพาะโครงการ"
+        },
+        {
+          "file": "69129124536/quotation.pdf",
+          "page": "1-2",
+          "note": "แบบใบเสนอราคา"
+        },
+        {
+          "file": "69129124536/Document Part1.pdf",
+          "page": "1-2",
+          "note": "บัญชีเอกสารส่วนที่ 1"
+        },
+        {
+          "file": "69129124536/Document Part2.pdf",
+          "page": 1,
+          "note": "บัญชีเอกสารส่วนที่ 2"
+        },
+        {
+          "file": "69129124536/bidding noltice.pdf",
+          "page": "1-2",
+          "note": "ข้อควรปฏิบัติในการเสนอราคาผ่าน e-GP"
+        },
+        {
+          "file": "69129124536/contract_01.pdf",
+          "page": "1-8",
+          "note": "แบบสัญญาซื้อขายและวิธีปฏิบัติเกี่ยวกับสัญญา"
+        },
+        {
+          "file": "69129124536/Bid Bond.pdf",
+          "page": 1,
+          "note": "แบบหนังสือค้ำประกันการเสนอราคา (แบบฟอร์มว่าง)"
+        },
+        {
+          "file": "69129124536/Performance Bond.pdf",
+          "page": "1-2",
+          "note": "แบบหนังสือค้ำประกันสัญญา"
+        },
+        {
+          "file": "69129124536/Advance Payment Bond.pdf",
+          "page": 1,
+          "note": "แบบหนังสือค้ำประกันเงินล่วงหน้า"
+        },
+        {
+          "file": "69129124536/definition_1.pdf",
+          "page": 1,
+          "note": "นิยามผู้มีผลประโยชน์ร่วมกัน"
+        },
+        {
+          "file": "69129124536/definition_2.pdf",
+          "page": 1,
+          "note": "นิยามการขัดขวางการแข่งขันอย่างเป็นธรรม"
+        },
+        {
+          "file": "69129124536/performance.pdf",
+          "page": 1,
+          "note": "นิยามผลงาน"
         }
       ],
-      "lastUpdated": "2026-12-16T11:00:00+07:00"
+      "lastUpdated": "2026-12-30T10:16:49+07:00"
     },
     {
       "id": "EGP-69129230127",
@@ -9327,8 +9435,8 @@
                 "verified": true,
                 "apid": "APID-243",
                 "name": "AUV18 TRAA2T 18000 BTU",
-                "sheetRow": 635,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 638,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "18000",
                 "sheetSeer": "18.94",
                 "sheetPrice": 19400,
@@ -9391,8 +9499,8 @@
                 "verified": true,
                 "apid": "APID-2828",
                 "name": "ALCF-18/4DR3FA-T / AL-18/4DR3A-T(U) 18690 BTU (220v)",
-                "sheetRow": 522,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 525,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "18000",
                 "sheetSeer": "17.5",
                 "sheetPrice": 21500,
@@ -9456,8 +9564,8 @@
                 "verified": true,
                 "apid": "APID-242",
                 "name": "AUV24 TRAA2T 24000 BTU",
-                "sheetRow": 636,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 639,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "24000",
                 "sheetSeer": "18.77",
                 "sheetPrice": 22000,
@@ -9528,8 +9636,8 @@
                 "verified": true,
                 "apid": "APID-241",
                 "name": "AUV30 TRBA2T 30000 BTU",
-                "sheetRow": 637,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 640,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "16.92",
                 "sheetPrice": 28100,
@@ -9593,8 +9701,8 @@
                 "verified": true,
                 "apid": "APID-2830",
                 "name": "ALCF-30/4DR3FA-T / AL-30/4DR3A-T(U) 31000 BTU (220v)",
-                "sheetRow": 524,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 527,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "17.13",
                 "sheetPrice": 29600,
@@ -9658,8 +9766,8 @@
                 "verified": true,
                 "apid": "APID-2846",
                 "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
-                "sheetRow": 568,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 571,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "17.09",
                 "sheetPrice": 30100,
@@ -10027,8 +10135,8 @@
                 "verified": true,
                 "apid": "APID-629",
                 "name": "42TGEV0481CP / 38TGEV0481A3 48000 BTU ไฟ 380V (รีโมทแยก)",
-                "sheetRow": 559,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 562,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "48000",
                 "sheetSeer": "16.20",
                 "sheetPrice": 47500,
@@ -10112,8 +10220,8 @@
                 "verified": false,
                 "apid": "APID-626",
                 "name": "38TGV0481A3 / 42TGV0481CP 48000 BTU ไฟ 380v (รีโมทแยก)",
-                "sheetRow": 550,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 553,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "48000",
                 "sheetSeer": "17.33",
                 "sheetPrice": 52100,
@@ -10176,8 +10284,8 @@
                 "verified": false,
                 "apid": "APID-196",
                 "name": "38TGV0601A3 / 42TGV0601CP 60700 BTU ไฟ 380v (รีโมทแยก)",
-                "sheetRow": 551,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 554,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "60000",
                 "sheetSeer": "17.30",
                 "sheetPrice": 59200,
@@ -10238,16 +10346,16 @@
               {
                 "apid": "APID-220",
                 "name": "Daikin FHFC48EV2S / RZFC48EY2S 48000 BTU ไฟ 380v",
-                "sheetRow": 582,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 585,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 52700,
                 "reason": "SEER 15.60 ต่ำกว่าเกณฑ์ TOR (≥ 16.20)"
               },
               {
                 "apid": "APID-632",
                 "name": "Hisense AUV48TRCA3T 50160 BTU ไฟ 380v",
-                "sheetRow": 640,
-                "sheetRowAsOf": "2026-12-23",
+                "sheetRow": 643,
+                "sheetRowAsOf": "2026-12-30",
                 "sheetPrice": 39900,
                 "reason": "SEER 15.46 ต่ำกว่าเกณฑ์ TOR (≥ 16.20)"
               }
@@ -10322,7 +10430,10 @@
           "note": "แบบฟอร์มระบุยี่ห้อ รุ่น ผลิตภัณฑ์ประเทศ"
         }
       ],
-      "lastUpdated": "2026-12-23T10:30:00+07:00"
+      "lastUpdated": "2026-12-30T10:07:14+07:00",
+      "trashed": true,
+      "trashedAt": "2026-12-30T10:07:14+07:00",
+      "trashedReason": "deadline-passed"
     },
     {
       "id": "EGP-69129334737",
@@ -10519,7 +10630,7 @@
                 "apid": "APID-241",
                 "name": "AUV30 TRBA2T 30000 BTU",
                 "sheetRow": 640,
-                "sheetRowAsOf": "2026-12-26",
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "16.92",
                 "sheetPrice": 28100,
@@ -10582,7 +10693,7 @@
                 "apid": "APID-2846",
                 "name": "CFH-32IVSA30 / CCS-32IVSA30-H 30700 BTU (220v)",
                 "sheetRow": 571,
-                "sheetRowAsOf": "2026-12-26",
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30700",
                 "sheetSeer": "17.09",
                 "sheetPrice": 30100,
@@ -10645,7 +10756,7 @@
                 "apid": "APID-289",
                 "name": "TC-30CE1P 30000 BTU",
                 "sheetRow": 732,
-                "sheetRowAsOf": "2026-12-26",
+                "sheetRowAsOf": "2026-12-30",
                 "sheetBtu": "30000",
                 "sheetSeer": "17.67",
                 "sheetPrice": 30200,
@@ -10766,6 +10877,2320 @@
         }
       ],
       "lastUpdated": "2026-12-26T10:15:00+07:00"
+    },
+    {
+      "id": "EGP-69129466551",
+      "runCode": "APB-017",
+      "egpProjectNumber": "69129466551",
+      "title": "ประกวดราคาซื้อครุภัณฑ์เครื่องปรับอากาศ พร้อมติดตั้ง จำนวน 23 เครื่อง ด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding)",
+      "agency": "วิทยาลัยพยาบาลบรมราชชนนีนครพนม มหาวิทยาลัยนครพนม",
+      "agencyCode": "1448102600",
+      "procurementUnit": "วิทยาลัยพยาบาลบรมราชชนนี นครพนม",
+      "procurementUnitCode": "144810260048000001",
+      "province": "นครพนม",
+      "jobCategory": "buy-install",
+      "procurementMethod": "e-bidding",
+      "announce": "2026-12-28",
+      "announceMeta": {
+        "documentDate": "28 ธันวาคม 2569",
+        "publishedOnWeb": "28 ธันวาคม 2569 (ตราประทับ \"ประกาศขึ้นเว็บวันที่ ๒๘ ธันวาคม ๒๕๖๙\" โดย นางสาววิภาดา จะตุเทน นักวิชาการพัสดุ)",
+        "documentNumber": "เอกสารประกวดราคาซื้อด้วยวิธีประกวดราคาอิเล็กทรอนิกส์ (e-bidding) เลขที่ ๑/๗๐ ลงวันที่ ๒๘ ธันวาคม ๒๕๖๙",
+        "referencePriceAnnouncement": "2026-12-28",
+        "procurementPlan": "P69120007674",
+        "procurementPlanDate": "2026-12-08",
+        "sources": [
+          {
+            "file": "69129466551/annoudoc_144810260048000001_69129466551.pdf",
+            "page": "1-2"
+          },
+          {
+            "file": "69129466551/doc_144810260048000001_69129466551.pdf",
+            "page": 1
+          }
+        ],
+        "externalNote": "วันประกาศราคากลาง 28/12/2569, แผนจัดซื้อจัดจ้าง P69120007674 วันที่ 08/12/2569 และช่วงเริ่มรับคำถาม 28/12/2569 มาจากหน้า e-GP ที่เก็บเมื่อ 29 ธ.ค. 2569"
+      },
+      "deadline": "2027-01-07T16:00:00",
+      "bidSubmission": {
+        "date": "7 มกราคม 2570",
+        "time": "13:00–16:00 น.",
+        "place": "ระบบจัดซื้อจัดจ้างภาครัฐด้วยอิเล็กทรอนิกส์ (e-GP)",
+        "isDraft": false,
+        "questionsBy": "4 มกราคม 2570",
+        "clarificationDate": "4 มกราคม 2570",
+        "sources": [
+          {
+            "file": "69129466551/annoudoc_144810260048000001_69129466551.pdf",
+            "page": 1,
+            "note": "เสนอราคา ๗ มกราคม ๒๕๗๐ เวลา ๑๓.๐๐–๑๖.๐๐ น."
+          },
+          {
+            "file": "69129466551/doc_144810260048000001_69129466551.pdf",
+            "page": 8,
+            "note": "ข้อ ๔.๖"
+          }
+        ]
+      },
+      "qty": "23 เครื่อง",
+      "budget": 937000,
+      "budgetMeta": {
+        "amount": 937000,
+        "currency": "THB",
+        "breakdown": [
+          {
+            "itemNo": 1,
+            "description": "เครื่องปรับอากาศ 12,000 บีทียู (ติดผนัง) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+            "qty": 6,
+            "unitPrice": 19500,
+            "total": 117000
+          },
+          {
+            "itemNo": 2,
+            "description": "เครื่องปรับอากาศ 24,000 บีทียู (แขวนใต้ฝ้า) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+            "qty": 7,
+            "unitPrice": 44000,
+            "total": 308000
+          },
+          {
+            "itemNo": 3,
+            "description": "เครื่องปรับอากาศ 24,000 บีทียู (ติดผนัง) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+            "qty": 1,
+            "unitPrice": 44000,
+            "total": 44000
+          },
+          {
+            "itemNo": 4,
+            "description": "เครื่องปรับอากาศ 36,000 บีทียู (แขวนใต้ฝ้า) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+            "qty": 9,
+            "unitPrice": 52000,
+            "total": 468000
+          }
+        ],
+        "sources": [
+          {
+            "file": "69129466551/pB0.pdf",
+            "page": 1
+          },
+          {
+            "file": "69129466551/Attach_TOR_1.pdf",
+            "page": "1-4"
+          }
+        ]
+      },
+      "referencePrice": 937000,
+      "referencePriceMeta": {
+        "amount": 937000,
+        "currency": "THB",
+        "determinedOn": "2026-12-22",
+        "method": "ราคาจากบริษัท วิทยาอีเลคทริคเซ็นเตอร์ จำกัด (สำนักงานใหญ่), ร้านวศิน ไอ.ที.ซี และห้างหุ้นส่วนจำกัด เค.วาย.แอล อิมปอร์ต แอนด์ เอกซ์ปอร์ต",
+        "sources": [
+          {
+            "file": "69129466551/pB0.pdf",
+            "page": 1
+          },
+          {
+            "file": "69129466551/annoudoc_144810260048000001_69129466551.pdf",
+            "page": 1
+          }
+        ]
+      },
+      "documentPrice": {
+        "amount": 0,
+        "currency": "THB",
+        "status": "found",
+        "note": "ไม่มีค่าเอกสารตามข้อมูล e-GP; ประกาศให้ดาวน์โหลดเอกสารผ่านเว็บไซต์และ e-GP ไม่ได้ระบุค่าเอกสาร",
+        "sources": [
+          {
+            "file": "69129466551/annoudoc_144810260048000001_69129466551.pdf",
+            "page": 1
+          }
+        ]
+      },
+      "tenderNo": "1/70",
+      "contact": "วิทยาลัยพยาบาลบรมราชชนนีนครพนม มหาวิทยาลัยนครพนม · เว็บไซต์ https://bcnn.npu.ac.th/ · สอบถามผ่านระบบ e-GP ภายในวันที่ 4 มกราคม 2570 · ไม่พบเบอร์โทรศัพท์และอีเมลในเอกสาร",
+      "govContact": {
+        "agency": "วิทยาลัยพยาบาลบรมราชชนนีนครพนม มหาวิทยาลัยนครพนม",
+        "agencyPhone": null,
+        "agencyEmail": null,
+        "agencyAddress": "ตำบลหนองแสง อำเภอเมืองนครพนม จังหวัดนครพนม (สถานที่ของโครงการตามแบบ บก.06; เอกสารไม่ได้ระบุที่อยู่สำนักงานฉบับเต็ม)",
+        "agencyWebsite": "https://bcnn.npu.ac.th/",
+        "contacts": [
+          {
+            "name": "นางสุปราณี สิทธิกานต์",
+            "position": "คณบดีวิทยาลัยพยาบาลบรมราชชนนีนครพนม มหาวิทยาลัยนครพนม",
+            "phone": null,
+            "email": null,
+            "role": "ผู้ลงนามประกาศเชิญชวน (28 ธ.ค. 2569)",
+            "source": {
+              "file": "69129466551/annoudoc_144810260048000001_69129466551.pdf",
+              "page": "1-2"
+            }
+          },
+          {
+            "name": "นางสาววิภาดา จะตุเทน",
+            "position": "นักวิชาการพัสดุ",
+            "phone": null,
+            "email": null,
+            "role": "ผู้รับรองสำเนาถูกต้องและผู้ประกาศขึ้นเว็บ (28 ธ.ค. 2569)",
+            "source": {
+              "file": "69129466551/annoudoc_144810260048000001_69129466551.pdf",
+              "page": 2,
+              "note": "ปรากฏใน doc_144810260048000001_69129466551.pdf หน้า 14 ด้วย"
+            }
+          },
+          {
+            "name": "ผู้ช่วยศาสตราจารย์กาญจน์ กันปัญญา",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "ประธานกรรมการกำหนดคุณลักษณะเฉพาะ และประธานกรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69129466551/Attach_TOR_1.pdf",
+              "page": "1-4",
+              "note": "กรรมการราคากลางใน 69129466551/pB0.pdf หน้า 1"
+            }
+          },
+          {
+            "name": "ผู้ช่วยศาสตราจารย์สิริวัฒน์ นิลวัฒน์",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "กรรมการกำหนดคุณลักษณะเฉพาะ และกรรมการกำหนดราคากลาง",
+            "source": {
+              "file": "69129466551/Attach_TOR_1.pdf",
+              "page": "1-4",
+              "note": "กรรมการราคากลางใน 69129466551/pB0.pdf หน้า 1"
+            }
+          },
+          {
+            "name": "นายจิระวงศ์ ไทยวงศ์",
+            "position": null,
+            "phone": null,
+            "email": null,
+            "role": "กรรมการและเลขานุการกำหนดคุณลักษณะเฉพาะ และกรรมการและเลขานุการกำหนดราคากลาง",
+            "source": {
+              "file": "69129466551/Attach_TOR_1.pdf",
+              "page": "1-4",
+              "note": "กรรมการราคากลางใน 69129466551/pB0.pdf หน้า 1"
+            }
+          }
+        ],
+        "notes": "เว็บไซต์จาก annoudoc_144810260048000001_69129466551.pdf หน้า 1; สามารถดูและดาวน์โหลดเอกสารได้ที่ https://bcnn.npu.ac.th/ หรือ www.gprocurement.go.th. สอบถามรายละเอียดคุณลักษณะเฉพาะผ่านระบบ e-GP ภายในวันที่ 4 มกราคม 2570 และหน่วยงานจะชี้แจงผ่านเว็บไซต์ www.gprocurement.go.th ในวันที่ 4 มกราคม 2570. ไม่พบเบอร์โทรศัพท์และอีเมลในเอกสารประกวดราคาทุกฉบับ. ข้อมูลเสริมจากหน้า e-GP (ไม่ได้ปรากฏในเอกสาร): วิทยาลัยพยาบาลบรมราชชนนี นครพนม ต.หนองแสง อ.เมืองนครพนม จ.นครพนม 48000, โทร. 042-512196 ต่อ 102, https://bcnn.npu.ac.th/, ไม่มีอีเมล"
+      },
+      "state": "active",
+      "stage": "new",
+      "owner": "unassigned",
+      "standard": "มอก. 2134-2553 และฉลากประหยัดไฟเบอร์ 5 (กฟผ.); ไม่กำหนดค่า SEER ขั้นต่ำ; โรงงาน ISO 9001:2008 หรือใหม่กว่า, ISO 14001:2004 หรือใหม่กว่า และมาตรฐานอาชีวอนามัย TIS 18001:2554 หรือ มอก.45001:2561 และ OHSAS 18001:2007 หรือ ISO 45001:2018",
+      "equipmentGroups": [
+        {
+          "id": "item-1",
+          "itemNo": 1,
+          "label": "รายการ 1 · ติดผนัง ≥ 12,000 BTU",
+          "formFactor": "wall",
+          "mode": "inverter",
+          "minBtu": 12000,
+          "minSeer": null,
+          "minAirflowCfm": null,
+          "seerOrEnergyLabel": "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.); ไม่กำหนดค่า SEER ขั้นต่ำ",
+          "quantity": 6,
+          "description": "เครื่องปรับอากาศ 12,000 บีทียู (ติดผนัง) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+          "typeNote": "ติดผนัง ชุดสำเร็จรูป หน่วยส่งความเย็นและหน่วยระบายความร้อนจากโรงงานเดียวกัน ระบบ Inverter; ยี่ห้อต้องติดตั้งและใช้อย่างแพร่หลายในประเทศไทยไม่น้อยกว่า 5 ปี",
+          "inverterRequired": true,
+          "refrigerant": null,
+          "voltagePhase": "1 เฟส (ตาม TOR ข้อ 11: มี Phase & Under/Over Voltage Protector สำหรับเครื่องที่ใช้ระบบไฟ 1 เฟส)",
+          "certifications": [
+            "มอก. 2134-2553",
+            "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.)",
+            "ISO 9001:2008 หรือใหม่กว่า (ต้นฉบับพิมพ์ \"150 9001 : 2008\")",
+            "ISO 14001:2004 หรือใหม่กว่า",
+            "TIS 18001:2554 หรือ มอก.45001:2561 และ OHSAS 18001:2007 หรือ ISO 45001:2018"
+          ],
+          "warranty": "ไม่น้อยกว่า 1 ปี",
+          "installation": "ราคาที่กำหนดรวมค่าติดตั้ง; วัสดุอุปกรณ์ทุกอย่างต้องเป็นของใหม่ ไม่เคยใช้งาน ไม่ตกค้างหรือตกรุ่น และอยู่ในสายการผลิตปัจจุบัน; รื้อถอนของเดิมและนำส่งพัสดุวิทยาลัยฯ และติดตั้งของใหม่ตำแหน่งเดิมให้เรียบร้อย; ช่างผู้ติดตั้งต้องมีหนังสือรับรองมาตรฐานฝีมือแรงงาน สาขาช่างเครื่องปรับอากาศภายในบ้านและการพาณิชย์ขนาดเล็ก ระดับ 1 ขึ้นไป. ไม่ระบุระยะท่อน้ำยา",
+          "pipeLength": null,
+          "capabilities": {
+            "filter": "แผงกรองอากาศดักจับอนุภาคฝุ่นละออง ถอดล้างทำความสะอาดได้"
+          },
+          "unitReferencePrice": {
+            "amount": 19500,
+            "lineTotal": 117000,
+            "calculatedIfEqualSplit": null,
+            "status": "found",
+            "note": "ราคาต่อหน่วยตามตาราง TOR รวมค่าติดตั้ง",
+            "sources": [
+              {
+                "file": "69129466551/Attach_TOR_1.pdf",
+                "page": 1
+              }
+            ]
+          },
+          "sources": [
+            {
+              "file": "69129466551/Attach_TOR_1.pdf",
+              "page": 1,
+              "note": "คุณลักษณะเฉพาะปี 2570 หน้า 1/4"
+            }
+          ]
+        },
+        {
+          "id": "item-2",
+          "itemNo": 2,
+          "label": "รายการ 2 · แขวนใต้ฝ้า ≥ 24,000 BTU",
+          "formFactor": "floor-ceiling",
+          "mode": "inverter",
+          "minBtu": 24000,
+          "minSeer": null,
+          "minAirflowCfm": null,
+          "seerOrEnergyLabel": "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.); ไม่กำหนดค่า SEER ขั้นต่ำ",
+          "quantity": 7,
+          "description": "เครื่องปรับอากาศ 24,000 บีทียู (แขวนใต้ฝ้า) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+          "typeNote": "แขวนใต้ฝ้า ชุดสำเร็จรูป หน่วยส่งความเย็นและหน่วยระบายความร้อนจากโรงงานเดียวกัน ระบบ Inverter; ยี่ห้อต้องติดตั้งและใช้อย่างแพร่หลายในประเทศไทยไม่น้อยกว่า 5 ปี",
+          "inverterRequired": true,
+          "refrigerant": null,
+          "voltagePhase": "3 เฟส (ตาม TOR ข้อ 11: มี Phase & Under/Over Voltage Protector สำหรับเครื่องที่ใช้ระบบไฟ 3 เฟส)",
+          "certifications": [
+            "มอก. 2134-2553",
+            "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.)",
+            "ISO 9001:2008 หรือใหม่กว่า (ต้นฉบับพิมพ์ \"150 9001 : 2008\")",
+            "ISO 14001:2004 หรือใหม่กว่า",
+            "TIS 18001:2554 หรือ มอก.45001:2561 และ OHSAS 18001:2007 หรือ ISO 45001:2018"
+          ],
+          "warranty": "ไม่น้อยกว่า 1 ปี",
+          "installation": "ราคาที่กำหนดรวมค่าติดตั้ง; วัสดุอุปกรณ์ทุกอย่างต้องเป็นของใหม่ ไม่เคยใช้งาน ไม่ตกค้างหรือตกรุ่น และอยู่ในสายการผลิตปัจจุบัน; รื้อถอนของเดิมและนำส่งพัสดุวิทยาลัยฯ และติดตั้งของใหม่ตำแหน่งเดิมให้เรียบร้อย; ช่างผู้ติดตั้งต้องมีหนังสือรับรองมาตรฐานฝีมือแรงงาน สาขาช่างเครื่องปรับอากาศภายในบ้านและการพาณิชย์ขนาดเล็ก ระดับ 1 ขึ้นไป. ไม่ระบุระยะท่อน้ำยา",
+          "pipeLength": null,
+          "capabilities": {
+            "filter": "แผงกรองอากาศดักจับอนุภาคฝุ่นละออง ถอดล้างทำความสะอาดได้"
+          },
+          "unitReferencePrice": {
+            "amount": 44000,
+            "lineTotal": 308000,
+            "calculatedIfEqualSplit": null,
+            "status": "found",
+            "note": "ราคาต่อหน่วยตามตาราง TOR รวมค่าติดตั้ง",
+            "sources": [
+              {
+                "file": "69129466551/Attach_TOR_1.pdf",
+                "page": 2
+              }
+            ]
+          },
+          "sources": [
+            {
+              "file": "69129466551/Attach_TOR_1.pdf",
+              "page": 2,
+              "note": "คุณลักษณะเฉพาะปี 2570 หน้า 2/4"
+            }
+          ]
+        },
+        {
+          "id": "item-3",
+          "itemNo": 3,
+          "label": "รายการ 3 · ติดผนัง ≥ 24,000 BTU",
+          "formFactor": "wall",
+          "mode": "inverter",
+          "minBtu": 24000,
+          "minSeer": null,
+          "minAirflowCfm": null,
+          "seerOrEnergyLabel": "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.); ไม่กำหนดค่า SEER ขั้นต่ำ",
+          "quantity": 1,
+          "description": "เครื่องปรับอากาศ 24,000 บีทียู (ติดผนัง) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+          "typeNote": "ติดผนัง ชุดสำเร็จรูป หน่วยส่งความเย็นและหน่วยระบายความร้อนจากโรงงานเดียวกัน ระบบ Inverter; ยี่ห้อต้องติดตั้งและใช้อย่างแพร่หลายในประเทศไทยไม่น้อยกว่า 5 ปี",
+          "inverterRequired": true,
+          "refrigerant": null,
+          "voltagePhase": "3 เฟส (ตาม TOR ข้อ 11: มี Phase & Under/Over Voltage Protector สำหรับเครื่องที่ใช้ระบบไฟ 3 เฟส)",
+          "certifications": [
+            "มอก. 2134-2553",
+            "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.)",
+            "ISO 9001:2008 หรือใหม่กว่า (ต้นฉบับพิมพ์ \"150 9001 : 2008\")",
+            "ISO 14001:2004 หรือใหม่กว่า",
+            "TIS 18001:2554 หรือ มอก.45001:2561 และ OHSAS 18001:2007 หรือ ISO 45001:2018"
+          ],
+          "warranty": "ไม่น้อยกว่า 1 ปี",
+          "installation": "ราคาที่กำหนดรวมค่าติดตั้ง; วัสดุอุปกรณ์ทุกอย่างต้องเป็นของใหม่ ไม่เคยใช้งาน ไม่ตกค้างหรือตกรุ่น และอยู่ในสายการผลิตปัจจุบัน; รื้อถอนของเดิมและนำส่งพัสดุวิทยาลัยฯ และติดตั้งของใหม่ตำแหน่งเดิมให้เรียบร้อย; ช่างผู้ติดตั้งต้องมีหนังสือรับรองมาตรฐานฝีมือแรงงาน สาขาช่างเครื่องปรับอากาศภายในบ้านและการพาณิชย์ขนาดเล็ก ระดับ 1 ขึ้นไป. ไม่ระบุระยะท่อน้ำยา",
+          "pipeLength": null,
+          "capabilities": {
+            "filter": "แผงกรองอากาศดักจับอนุภาคฝุ่นละออง ถอดล้างทำความสะอาดได้"
+          },
+          "unitReferencePrice": {
+            "amount": 44000,
+            "lineTotal": 44000,
+            "calculatedIfEqualSplit": null,
+            "status": "found",
+            "note": "ราคาต่อหน่วยตามตาราง TOR รวมค่าติดตั้ง",
+            "sources": [
+              {
+                "file": "69129466551/Attach_TOR_1.pdf",
+                "page": 3
+              }
+            ]
+          },
+          "sources": [
+            {
+              "file": "69129466551/Attach_TOR_1.pdf",
+              "page": 3,
+              "note": "คุณลักษณะเฉพาะปี 2570 หน้า 3/4"
+            }
+          ]
+        },
+        {
+          "id": "item-4",
+          "itemNo": 4,
+          "label": "รายการ 4 · แขวนใต้ฝ้า ≥ 36,000 BTU",
+          "formFactor": "floor-ceiling",
+          "mode": "inverter",
+          "minBtu": 36000,
+          "minSeer": null,
+          "minAirflowCfm": null,
+          "seerOrEnergyLabel": "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.); ไม่กำหนดค่า SEER ขั้นต่ำ",
+          "quantity": 9,
+          "description": "เครื่องปรับอากาศ 36,000 บีทียู (แขวนใต้ฝ้า) พร้อมติดตั้งเครื่องใหม่ในตำแหน่งเดิมและรื้อถอนของเดิม",
+          "typeNote": "แขวนใต้ฝ้า ชุดสำเร็จรูป หน่วยส่งความเย็นและหน่วยระบายความร้อนจากโรงงานเดียวกัน ระบบ Inverter; ยี่ห้อต้องติดตั้งและใช้อย่างแพร่หลายในประเทศไทยไม่น้อยกว่า 5 ปี",
+          "inverterRequired": true,
+          "refrigerant": null,
+          "voltagePhase": "3 เฟส (ตาม TOR ข้อ 11: มี Phase & Under/Over Voltage Protector สำหรับเครื่องที่ใช้ระบบไฟ 3 เฟส)",
+          "certifications": [
+            "มอก. 2134-2553",
+            "ฉลากประหยัดไฟเบอร์ 5 (กฟผ.)",
+            "ISO 9001:2008 หรือใหม่กว่า (ต้นฉบับพิมพ์ \"150 9001 : 2008\")",
+            "ISO 14001:2004 หรือใหม่กว่า",
+            "TIS 18001:2554 หรือ มอก.45001:2561 และ OHSAS 18001:2007 หรือ ISO 45001:2018"
+          ],
+          "warranty": "ไม่น้อยกว่า 1 ปี",
+          "installation": "ราคาที่กำหนดรวมค่าติดตั้ง; วัสดุอุปกรณ์ทุกอย่างต้องเป็นของใหม่ ไม่เคยใช้งาน ไม่ตกค้างหรือตกรุ่น และอยู่ในสายการผลิตปัจจุบัน; รื้อถอนของเดิมและนำส่งพัสดุวิทยาลัยฯ และติดตั้งของใหม่ตำแหน่งเดิมให้เรียบร้อย; ช่างผู้ติดตั้งต้องมีหนังสือรับรองมาตรฐานฝีมือแรงงาน สาขาช่างเครื่องปรับอากาศภายในบ้านและการพาณิชย์ขนาดเล็ก ระดับ 1 ขึ้นไป. ไม่ระบุระยะท่อน้ำยา",
+          "pipeLength": null,
+          "capabilities": {
+            "filter": "แผงกรองอากาศดักจับอนุภาคฝุ่นละออง ถอดล้างทำความสะอาดได้"
+          },
+          "unitReferencePrice": {
+            "amount": 52000,
+            "lineTotal": 468000,
+            "calculatedIfEqualSplit": null,
+            "status": "found",
+            "note": "ราคาต่อหน่วยตามตาราง TOR รวมค่าติดตั้ง",
+            "sources": [
+              {
+                "file": "69129466551/Attach_TOR_1.pdf",
+                "page": 4
+              }
+            ]
+          },
+          "sources": [
+            {
+              "file": "69129466551/Attach_TOR_1.pdf",
+              "page": 4,
+              "note": "คุณลักษณะเฉพาะปี 2570 หน้า 4/4"
+            }
+          ]
+        }
+      ],
+      "systemItems": [],
+      "skuRequirements": {
+        "standards": [
+          "มอก. 2134-2553"
+        ],
+        "energyLabel": "เบอร์ 5 (กฟผ.)",
+        "energyLabelStars": null,
+        "factoryCertificates": [
+          "ISO 9001:2008 หรือใหม่กว่า",
+          "ISO 14001:2004 หรือใหม่กว่า",
+          "ISO 45001:2018 หรือมาตรฐานความปลอดภัยตาม TOR ข้อ 6"
+        ],
+        "factoryCountry": null
+      },
+      "skuMatches": {
+        "generatedAt": "2026-12-30T10:07:14+07:00",
+        "method": "catalog-verified",
+        "skuSource": {
+          "spreadsheetId": "1BWrus5mF_pNvhwGNyILzdvEL1q1oHba96hsiqm5oxso",
+          "tab": "Products",
+          "gid": "2112783391",
+          "sheetRetrievedAt": "30 Dec 2026, 09:58:07 (Asia/Bangkok)",
+          "productsJsonSha256": "622cfb487c0440533048e5aa5409d89aba6028c76936883d0f4f985591867c33"
+        },
+        "rankingCriteria": "SOP หมวด 6 และ 6.3: กลุ่มแอร์ ไม่รวมงานโปรเจค, ตัด volt=0/ว่าง หรือ seer ว่าง (338/811 รุ่น เหลือ 473 รุ่น); ประเภท BTU Inverter เบอร์ 5 และระบบไฟตรง TOR; จัดรุ่นที่ตรวจแคตตาล็อกแล้วก่อน แล้วเรียงราคาชีทต่ำสุด",
+        "groups": [
+          {
+            "itemNo": 1,
+            "equipmentGroupId": "item-1",
+            "requirementSummary": "ติดผนัง Inverter ≥ 12,000 BTU × 6 เครื่อง · 1 เฟส · มอก. 2134-2553 + เบอร์ 5 · ประกัน ≥ 1 ปี · ราคากลาง 19,500/เครื่อง (รวม 117,000 บาท รวมติดตั้งและรื้อถอน)",
+            "fullyCompliantCount": 3,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2736",
+                "name": "FW12QHB4DI-0 / F12QHB4DI-0 12300 BTU",
+                "sheetRow": 3,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 12000,
+                "sheetSeer": 17.09,
+                "sheetPrice": 7100,
+                "lineTotal": 42600,
+                "referencePricePerUnit": 19500,
+                "referenceLineTotal": 117000,
+                "marginVsRef": 74400,
+                "marginPct": 63.6,
+                "cat1": "https://drive.google.com/file/d/1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 7100,
+                  "referencePricePerUnitUsed": 19500,
+                  "referenceLineTotalUsed": 117000,
+                  "sheetLineTotal": 42600,
+                  "marginPerUnit": 12400,
+                  "marginTotal": 74400,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 187 เครื่อง (อุบล 63, อำนาจ 4, ยโสธร 5, ศรีสะเกษ 3, บุรีรัมย์ 40, มุกดาหาร 20, ช่างหมู่ อิเล็คทริค 5, ร้อยเอ็ด 37, อ.พิบูลมังสาหาร 6, เดชอุดม 1, ไพศาล 3)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": {
+                  "name": "Aufit QH-SERIES NEO COOL",
+                  "driveId": "1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p",
+                  "url": "https://drive.google.com/file/d/1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p/view?usp=drive_link",
+                  "pagesUsed": "1-2"
+                },
+                "verifiedSpecs": {
+                  "type": "ติดผนัง",
+                  "btu": 12300,
+                  "seer": 17.09,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "ตัวเครื่อง 3 ปี คอมเพรสเซอร์ 10 ปี",
+                  "standards": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561",
+                  "pipe": "ท่อใน 2/3 (แถมท่อน้ำยา)",
+                  "stock": "มีสต็อกรวม 187 เครื่อง (อุบล 63, อำนาจ 4, ยโสธร 5, ศรีสะเกษ 3, บุรีรัมย์ 40, มุกดาหาร 20, ช่างหมู่ อิเล็คทริค 5, ร้อยเอ็ด 37, อ.พิบูลมังสาหาร 6, เดชอุดม 1, ไพศาล 3)",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "ติดผนัง ≥ 12,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ติดผนัง 12,300 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 17.09"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 1 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "มีสต็อกรวม 187 เครื่อง (อุบล 63, อำนาจ 4, ยโสธร 5, ศรีสะเกษ 3, บุรีรัมย์ 40, มุกดาหาร 20, ช่างหมู่ อิเล็คทริค 5, ร้อยเอ็ด 37, อ.พิบูลมังสาหาร 6, เดชอุดม 1, ไพศาล 3) · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": 2,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-89",
+                "name": "KC13 12000 BTU",
+                "sheetRow": 170,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 12000,
+                "sheetSeer": 17.81,
+                "sheetPrice": 7500,
+                "lineTotal": 45000,
+                "referencePricePerUnit": 19500,
+                "referenceLineTotal": 117000,
+                "marginVsRef": 72000,
+                "marginPct": 61.5,
+                "cat1": "https://drive.google.com/file/d/1CYtVLFTigM05gMhR6SOox0UNFikJWDug/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 7500,
+                  "referencePricePerUnitUsed": 19500,
+                  "referenceLineTotalUsed": 117000,
+                  "sheetLineTotal": 45000,
+                  "marginPerUnit": 12000,
+                  "marginTotal": 72000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": {
+                  "name": "Hisense FAST COOLING SERIES-KC",
+                  "driveId": "1CYtVLFTigM05gMhR6SOox0UNFikJWDug",
+                  "url": "https://drive.google.com/file/d/1CYtVLFTigM05gMhR6SOox0UNFikJWDug/view?usp=drive_link",
+                  "pagesUsed": 1
+                },
+                "verifiedSpecs": {
+                  "type": "ติดผนัง",
+                  "btu": 12000,
+                  "seer": 17.81,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "ไม่ระบุในแคตตาล็อกหน้านี้",
+                  "standards": "แคตตาล็อกไม่ระบุ มอก. 2134-2553",
+                  "pipe": "ท่อใน2/3 (แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "ติดผนัง ≥ 12,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ติดผนัง 12,000 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 17.81"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 1 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกไม่ระบุ มอก. 2134-2553"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "สต็อก 0 — ต้องสั่ง · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": 3,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-108",
+                "name": "MSNE-13CRFN8 12000 BTU(ท่อ2/3)",
+                "sheetRow": 200,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 12000,
+                "sheetSeer": 18.12,
+                "sheetPrice": 7500,
+                "lineTotal": 45000,
+                "referencePricePerUnit": 19500,
+                "referenceLineTotal": 117000,
+                "marginVsRef": 72000,
+                "marginPct": 61.5,
+                "cat1": "https://drive.google.com/file/d/1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 7500,
+                  "referencePricePerUnitUsed": 19500,
+                  "referenceLineTotalUsed": 117000,
+                  "sheetLineTotal": 45000,
+                  "marginPerUnit": 12000,
+                  "marginTotal": 72000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": {
+                  "name": "Midea NUMEN SERIES catalogue",
+                  "driveId": "1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp",
+                  "url": "https://drive.google.com/file/d/1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp/view?usp=drive_link",
+                  "pagesUsed": "1, 6"
+                },
+                "verifiedSpecs": {
+                  "type": "ติดผนัง",
+                  "btu": 12000,
+                  "seer": 18.12,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "ไม่ระบุในหน้าที่อ่าน",
+                  "standards": "คอลัมน์ MSNE-13CRFN8 ในแคตตาล็อกไม่ระบุ มอก. 2134-2553; มีลิงก์ใบรับรอง มอก. ในชีท",
+                  "pipe": "ท่อใน 2/3 (แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "ติดผนัง ≥ 12,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ติดผนัง 12,000 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 18.12"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 1 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "คอลัมน์ MSNE-13CRFN8 ในแคตตาล็อกไม่ระบุ มอก. 2134-2553; มีลิงก์ใบรับรอง มอก. ในชีท"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "สต็อก 0 — ต้องสั่ง · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              }
+            ],
+            "nearMisses": [],
+            "closestNonCompliant": [],
+            "otherCompliant": [],
+            "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น · รุ่นราคาถูกกว่าที่ยังไม่มีลิงก์แคตตาล็อก (ยังไม่ยืนยัน): APID-1390 (แถว 264, IFAC-EL12CSV/EB 12300 BTU, 6,800 บาท) — ช่องว่างข้อมูลชีท: ควรเติมลิงก์ cat1 · รุ่นราคาเท่ากันที่เปิดแคตตาล็อกแล้วแต่ไม่ได้เลือก: APID-698 (แถว 153, AS13TRKD2T0 12010 BTU, 7,500 บาท) ใช้แคตตาล็อกเดียวกับ APID-89 แต่แคตตาล็อกแสดงรุ่น AS13TRKC2T ไม่ได้แสดงรหัส KD; APID-620 (แถว 255, PM2.5 KILLER INVERTER -12 12744 BTU, 7,500 บาท) เปิดแคตตาล็อกแล้ว หน้าที่อ่านไม่พบตารางของรุ่นนี้; TCL APID-1492 และ APID-158 (7,500 บาท) ลิงก์เป็นภาพประกอบไม่มีตารางสเปก · ราคา 0 ในชีท ให้เซลส์เช็กราคา: APID-702 (แถว 152), APID-703 (แถว 157) · การยืนยันใน top3 หมายถึงประเภท BTU Inverter ฉลากเบอร์ 5 และระบบไฟตรงตามแคตตาล็อก; เอกสารรับรองโรงงานและรายละเอียดอุปกรณ์ป้องกันบางข้อยังต้องขอจากผู้ผลิต"
+          },
+          {
+            "itemNo": 2,
+            "equipmentGroupId": "item-2",
+            "requirementSummary": "แขวนใต้ฝ้า Inverter ≥ 24,000 BTU × 7 เครื่อง · 3 เฟส · มอก. 2134-2553 + เบอร์ 5 · ประกัน ≥ 1 ปี · ราคากลาง 44,000/เครื่อง (รวม 308,000 บาท รวมติดตั้งและรื้อถอน)",
+            "fullyCompliantCount": 3,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2847",
+                "name": "CFH-32IVSA36(A) / CCS-32IVSA36(A)-H 36800 BTU (380v)",
+                "sheetRow": 573,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 36000,
+                "sheetSeer": 17.2,
+                "sheetPrice": 35700,
+                "lineTotal": 249900,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 58100,
+                "marginPct": 18.9,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 35700,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 249900,
+                  "marginPerUnit": 8300,
+                  "marginTotal": 58100,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": {
+                  "name": "Central Air IVSA series",
+                  "driveId": "1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS",
+                  "url": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                  "pagesUsed": "1-2"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 36800,
+                  "seer": 17.2,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "380V / 3 เฟส",
+                  "warranty": "คอมเพรสเซอร์ 5 ปี อะไหล่ 2 ปี",
+                  "standards": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561; โรงงาน ISO 9001:2015, ISO 14001:2015, ISO 45001:2018",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 36,800 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 17.2"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "380V / 3 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561; โรงงาน ISO 9001:2015, ISO 14001:2015, ISO 45001:2018"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "สต็อก 0 — ต้องสั่ง · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": 2,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-630",
+                "name": "AUV42TRCA3T 46060 BTU ไฟ 380v",
+                "sheetRow": 642,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 40000,
+                "sheetSeer": 15.66,
+                "sheetPrice": 38300,
+                "lineTotal": 268100,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 39900,
+                "marginPct": 13.0,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 38300,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 268100,
+                  "marginPerUnit": 5700,
+                  "marginTotal": 39900,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": {
+                  "name": "Hisense LCAC Catalogue",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "5, 14"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 46060,
+                  "seer": 15.66,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "380V / 3 เฟส",
+                  "warranty": "ไม่ระบุในหน้าที่อ่าน",
+                  "standards": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 46,060 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 15.66"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "380V / 3 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "สต็อก 0 — ต้องสั่ง · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              },
+              {
+                "rank": 3,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-632",
+                "name": "AUV48TRCA3T 50160 BTU ไฟ 380v",
+                "sheetRow": 643,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 48000,
+                "sheetSeer": 15.46,
+                "sheetPrice": 39900,
+                "lineTotal": 279300,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 28700,
+                "marginPct": 9.3,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 39900,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 279300,
+                  "marginPerUnit": 4100,
+                  "marginTotal": 28700,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 2 เครื่อง (อุบล 2)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": {
+                  "name": "Hisense LCAC Catalogue",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "5, 14"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 50330,
+                  "seer": 15.46,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "380V / 3 เฟส",
+                  "warranty": "ไม่ระบุในหน้าที่อ่าน",
+                  "standards": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "มีสต็อกรวม 2 เครื่อง (อุบล 2)",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                  "sheetVsCatalog": "ชื่อในชีทระบุ 50,160 BTU / แคตตาล็อก 50,330 BTU"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 50,330 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 15.46"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "380V / 3 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "มีสต็อกรวม 2 เครื่อง (อุบล 2) · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              }
+            ],
+            "nearMisses": [
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-2831",
+                "name": "ALCF-36/5DR3FA-T / AL-36/5DR3A-T(U) 38000 BTU (380v)",
+                "sheetRow": 529,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 0,
+                "sheetSeer": 16.68,
+                "sheetPrice": 32000,
+                "lineTotal": 224000,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 84000,
+                "marginPct": 27.3,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 32000,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 224000,
+                  "marginPerUnit": 12000,
+                  "marginTotal": 84000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ยังไม่ยืนยัน: ไม่มีลิงก์แคตตาล็อก; BTU 38,000 อ่านจากชื่อสินค้า เพราะคอลัมน์ btu ในชีทเป็น 0",
+                "note": "สต็อก 0 — ต้องสั่ง · ยังไม่มีลิงก์แคตตาล็อกให้ตรวจสเปกย่อย · ยังไม่ยืนยัน: ไม่มีลิงก์แคตตาล็อก; BTU 38,000 อ่านจากชื่อสินค้า เพราะคอลัมน์ btu ในชีทเป็น 0 · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-2412",
+                "name": "TC-36CE3P 37,500 BTU",
+                "sheetRow": 734,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 0,
+                "sheetSeer": 17.44,
+                "sheetPrice": 33800,
+                "lineTotal": 236600,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 71400,
+                "marginPct": 23.2,
+                "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 33800,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 236600,
+                  "marginPerUnit": 10200,
+                  "marginTotal": 71400,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ยังไม่ยืนยัน: แคตตาล็อกที่แนบแสดงเฉพาะรุ่น 220V 1 เฟส ไม่มี TC-36CE3P",
+                "note": "สต็อก 0 — ต้องสั่ง · ยังไม่ยืนยัน: แคตตาล็อกที่แนบแสดงเฉพาะรุ่น 220V 1 เฟส ไม่มี TC-36CE3P · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-242",
+                "name": "AUV24 TRAA2T 24000 BTU",
+                "sheetRow": 639,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.77,
+                "sheetPrice": 22000,
+                "lineTotal": 154000,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 154000,
+                "marginPct": 50.0,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 22000,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 154000,
+                  "marginPerUnit": 22000,
+                  "marginTotal": 154000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 9 เครื่อง (อุบล 8, บุรีรัมย์ 1)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": {
+                  "name": "Hisense LCAC Catalogue",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "5, 14"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 24000,
+                  "seer": 18.77,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "ไม่ระบุในหน้าที่อ่าน",
+                  "standards": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "มีสต็อกรวม 9 เครื่อง (อุบล 8, บุรีรัมย์ 1)",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 24,000 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 18.77"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ไม่ตรง",
+                    "ok": false,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ไม่ตรงตาม TOR",
+                "reason": "ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส",
+                "note": "มีสต็อกรวม 9 เครื่อง (อุบล 8, บุรีรัมย์ 1) · ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-288",
+                "name": "TC-24CE1P 24000 BTU",
+                "sheetRow": 731,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 17.2,
+                "sheetPrice": 24800,
+                "lineTotal": 173600,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 134400,
+                "marginPct": 43.6,
+                "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 24800,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 173600,
+                  "marginPerUnit": 19200,
+                  "marginTotal": 134400,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": {
+                  "name": "TCL Floor & Ceiling",
+                  "driveId": null,
+                  "url": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
+                  "pagesUsed": 1
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 24000,
+                  "seer": 18.02,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "ไม่ระบุในภาพแคตตาล็อก",
+                  "standards": "ไม่พบ มอก. ในภาพแคตตาล็อก",
+                  "pipe": "2/4 (ไม่แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                  "sheetVsCatalog": "SEER ชีท 17.2 / แคตตาล็อก 18.02"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 24,000 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 18.02"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ไม่ตรง",
+                    "ok": false,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "ไม่พบ มอก. ในภาพแคตตาล็อก"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ไม่ตรงตาม TOR",
+                "reason": "ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส",
+                "note": "สต็อก 0 — ต้องสั่ง · ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-1520",
+                "name": "CFH-32IVSA24 / CCS-32IVSA24-H 25200 BTU (220v)",
+                "sheetRow": 570,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.73,
+                "sheetPrice": 26200,
+                "lineTotal": 183400,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 124600,
+                "marginPct": 40.5,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 26200,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 183400,
+                  "marginPerUnit": 17800,
+                  "marginTotal": 124600,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": {
+                  "name": "Central Air IVSA series",
+                  "driveId": "1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS",
+                  "url": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                  "pagesUsed": "1-2"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 25200,
+                  "seer": 18.73,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "คอมเพรสเซอร์ 5 ปี อะไหล่ 2 ปี",
+                  "standards": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 25,200 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 18.73"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ไม่ตรง",
+                    "ok": false,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ไม่ตรงตาม TOR",
+                "reason": "ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส",
+                "note": "สต็อก 0 — ต้องสั่ง · ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-200",
+                "name": "42TGEV0361CP / 38TGEV0361A3 36100 BTU ไฟ 380V (รีโมทแยก)",
+                "sheetRow": 559,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 36000,
+                "sheetSeer": 17,
+                "sheetPrice": 40300,
+                "lineTotal": 282100,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 308000,
+                "marginVsRef": 25900,
+                "marginPct": 8.4,
+                "cat1": "https://drive.google.com/file/d/1kpcZE_9blF9LyvXtY9sV5He88_OWvsB_/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 40300,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 308000,
+                  "sheetLineTotal": 282100,
+                  "marginPerUnit": 3700,
+                  "marginTotal": 25900,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ยังไม่ยืนยัน: ลิงก์แคตตาล็อก Carrier ที่แนบดาวน์โหลดแล้วได้หน้า HTML ไม่ใช่ไฟล์แคตตาล็อก",
+                "note": "สต็อก 0 — ต้องสั่ง · ยังไม่ยืนยัน: ลิงก์แคตตาล็อก Carrier ที่แนบดาวน์โหลดแล้วได้หน้า HTML ไม่ใช่ไฟล์แคตตาล็อก · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              }
+            ],
+            "closestNonCompliant": [],
+            "otherCompliant": [],
+            "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น · ไม่พบรุ่นแขวน 3 เฟสขนาด 24,000–35,999 BTU ที่ผ่านเกณฑ์กรอง จึงเลือกรุ่น 3 เฟสขนาดใหญ่กว่า (≥ 24,000 BTU); ควรถามหน่วยงานก่อน 4 ม.ค. 2570 ว่าระบบไฟของรายการนี้เป็น 3 เฟสจริงหรือไม่ · การยืนยันใน top3 หมายถึงประเภท BTU Inverter ฉลากเบอร์ 5 และระบบไฟตรงตามแคตตาล็อก; เอกสารรับรองโรงงานและรายละเอียดอุปกรณ์ป้องกันบางข้อยังต้องขอจากผู้ผลิต"
+          },
+          {
+            "itemNo": 3,
+            "equipmentGroupId": "item-3",
+            "requirementSummary": "ติดผนัง Inverter ≥ 24,000 BTU × 1 เครื่อง · 3 เฟส · มอก. 2134-2553 + เบอร์ 5 · ประกัน ≥ 1 ปี · ราคากลาง 44,000/เครื่อง (รวม 44,000 บาท รวมติดตั้งและรื้อถอน)",
+            "fullyCompliantCount": 0,
+            "top3": [],
+            "nearMisses": [
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-704",
+                "name": "AS24TRCE2T 23500 BTU",
+                "sheetRow": 163,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.25,
+                "sheetPrice": 13000,
+                "lineTotal": 13000,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 44000,
+                "marginVsRef": 31000,
+                "marginPct": 70.5,
+                "cat1": "https://drive.google.com/file/d/1rV57RSFaYQyZ49lmzExarr_E9hwlokcT/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 13000,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 44000,
+                  "sheetLineTotal": 13000,
+                  "marginPerUnit": 31000,
+                  "marginTotal": 31000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 15 เครื่อง (อุบล 3, โคราช 12)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ไม่ผ่าน: Hisense AS24TRCE2T ชื่อในชีท 23,500 BTU ต่ำกว่า 24,000 BTU และเป็นไฟ 1 เฟส",
+                "note": "มีสต็อกรวม 15 เครื่อง (อุบล 3, โคราช 12) · ไม่ผ่าน: Hisense AS24TRCE2T ชื่อในชีท 23,500 BTU ต่ำกว่า 24,000 BTU และเป็นไฟ 1 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-700",
+                "name": "AS24TRKD2T 23500 BTU",
+                "sheetRow": 164,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.25,
+                "sheetPrice": 13000,
+                "lineTotal": 13000,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 44000,
+                "marginVsRef": 31000,
+                "marginPct": 70.5,
+                "cat1": "https://drive.google.com/file/d/1CYtVLFTigM05gMhR6SOox0UNFikJWDug/view?usp=drive_link",
+                "cat2": "https://drive.google.com/file/d/1z_ZYUu4db7a6x78iJJvF9Ntnq0tfkPx2/view?usp=drive_link",
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 13000,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 44000,
+                  "sheetLineTotal": 13000,
+                  "marginPerUnit": 31000,
+                  "marginTotal": 31000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 37 เครื่อง (อุบล 2, อำนาจ 12, ยโสธร 10, ศรีสะเกษ 7, บุรีรัมย์ 1, ช่างหมู่ อิเล็คทริค 1, โคราช 4)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ไม่ผ่าน: Hisense AS24TRKD2T แคตตาล็อกชุด KC แสดง AS24TRKC2T 23,500 BTU ต่ำกว่า 24,000 BTU และเป็นไฟ 1 เฟส",
+                "note": "มีสต็อกรวม 37 เครื่อง (อุบล 2, อำนาจ 12, ยโสธร 10, ศรีสะเกษ 7, บุรีรัมย์ 1, ช่างหมู่ อิเล็คทริค 1, โคราช 4) · ไม่ผ่าน: Hisense AS24TRKD2T แคตตาล็อกชุด KC แสดง AS24TRKC2T 23,500 BTU ต่ำกว่า 24,000 BTU และเป็นไฟ 1 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-91",
+                "name": "KC24 23500 BTU",
+                "sheetRow": 172,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.25,
+                "sheetPrice": 13000,
+                "lineTotal": 13000,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 44000,
+                "marginVsRef": 31000,
+                "marginPct": 70.5,
+                "cat1": "https://drive.google.com/file/d/1CYtVLFTigM05gMhR6SOox0UNFikJWDug/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 13000,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 44000,
+                  "sheetLineTotal": 13000,
+                  "marginPerUnit": 31000,
+                  "marginTotal": 31000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ไม่ผ่าน: Hisense KC24 แคตตาล็อก AS24TRKC2T 23,500 BTU ต่ำกว่า 24,000 BTU และเป็นไฟ 1 เฟส",
+                "note": "สต็อก 0 — ต้องสั่ง · ไม่ผ่าน: Hisense KC24 แคตตาล็อก AS24TRKC2T 23,500 BTU ต่ำกว่า 24,000 BTU และเป็นไฟ 1 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              }
+            ],
+            "closestNonCompliant": [
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-110",
+                "name": "MSNE-25CRFN8 24566 BTU(ท่อ2/4)",
+                "sheetRow": 203,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.39,
+                "sheetPrice": 13500,
+                "lineTotal": 13500,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 44000,
+                "marginVsRef": 30500,
+                "marginPct": 69.3,
+                "cat1": "https://drive.google.com/file/d/1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 13500,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 44000,
+                  "sheetLineTotal": 13500,
+                  "marginPerUnit": 30500,
+                  "marginTotal": 30500,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": {
+                  "name": "Midea NUMEN SERIES catalogue",
+                  "driveId": "1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp",
+                  "url": "https://drive.google.com/file/d/1ftcqRGS-VcMU0v5obJskD0suXmXnDqnp/view?usp=drive_link",
+                  "pagesUsed": "1, 6"
+                },
+                "verifiedSpecs": {
+                  "type": "ติดผนัง",
+                  "btu": 24566,
+                  "seer": 18.39,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "ไม่ระบุในหน้าที่อ่าน",
+                  "standards": "แคตตาล็อกระบุ EER ตาม มอก.2134-2553",
+                  "pipe": "ท่อใน 2/4 (แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "ติดผนัง ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ติดผนัง 24,566 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 18.39"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ไม่ตรง",
+                    "ok": false,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ EER ตาม มอก.2134-2553"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ไม่ตรงตาม TOR",
+                "reason": "ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส",
+                "note": "สต็อก 0 — ต้องสั่ง · ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-2738",
+                "name": "FW24QHA4DI-1 / F24QHA4DI-1 25900 BTU",
+                "sheetRow": 5,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.56,
+                "sheetPrice": 13500,
+                "lineTotal": 13500,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 44000,
+                "marginVsRef": 30500,
+                "marginPct": 69.3,
+                "cat1": "https://drive.google.com/file/d/1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 13500,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 44000,
+                  "sheetLineTotal": 13500,
+                  "marginPerUnit": 30500,
+                  "marginTotal": 30500,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 41 เครื่อง (อุบล 9, อำนาจ 2, ยโสธร 2, ศรีสะเกษ 2, บุรีรัมย์ 5, มุกดาหาร 5, ช่างหมู่ อิเล็คทริค 1, ร้อยเอ็ด 10, อ.พิบูลมังสาหาร 3, ไพศาล 2)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": {
+                  "name": "Aufit QH-SERIES NEO COOL",
+                  "driveId": "1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p",
+                  "url": "https://drive.google.com/file/d/1ZqjO_jave_1JgLZ9fW7RhdkTTQ6Dk07p/view?usp=drive_link",
+                  "pagesUsed": "1-2"
+                },
+                "verifiedSpecs": {
+                  "type": "ติดผนัง",
+                  "btu": 25900,
+                  "seer": 18.56,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "220V / 1 เฟส",
+                  "warranty": "ตัวเครื่อง 3 ปี คอมเพรสเซอร์ 10 ปี",
+                  "standards": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561",
+                  "pipe": "ท่อใน 2/4 (แถมท่อน้ำยา)",
+                  "stock": "มีสต็อกรวม 41 เครื่อง (อุบล 9, อำนาจ 2, ยโสธร 2, ศรีสะเกษ 2, บุรีรัมย์ 5, มุกดาหาร 5, ช่างหมู่ อิเล็คทริค 1, ร้อยเอ็ด 10, อ.พิบูลมังสาหาร 3, ไพศาล 2)",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "ติดผนัง ≥ 24,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ติดผนัง 25,900 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 18.56"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ไม่ตรง",
+                    "ok": false,
+                    "evidence": "220V / 1 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ไม่ตรงตาม TOR",
+                "reason": "ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส",
+                "note": "มีสต็อกรวม 41 เครื่อง (อุบล 9, อำนาจ 2, ยโสธร 2, ศรีสะเกษ 2, บุรีรัมย์ 5, มุกดาหาร 5, ช่างหมู่ อิเล็คทริค 1, ร้อยเอ็ด 10, อ.พิบูลมังสาหาร 3, ไพศาล 2) · ทางเลือกเฉพาะกรณีหน่วยงานยืนยันว่าใช้ไฟ 1 เฟสได้: เครื่อง 220V 1 เฟส ไม่ตรง TOR ข้อ 11 ที่ระบุ 3 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-2037",
+                "name": "CE-24VPGT 24000 BTU",
+                "sheetRow": 22,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 24000,
+                "sheetSeer": 18.08,
+                "sheetPrice": 11000,
+                "lineTotal": 11000,
+                "referencePricePerUnit": 44000,
+                "referenceLineTotal": 44000,
+                "marginVsRef": 33000,
+                "marginPct": 75.0,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 11000,
+                  "referencePricePerUnitUsed": 44000,
+                  "referenceLineTotalUsed": 44000,
+                  "sheetLineTotal": 11000,
+                  "marginPerUnit": 33000,
+                  "marginTotal": 33000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 8 เครื่อง (อุบล 6, อำนาจ 2)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ยังไม่ยืนยัน: ไฟ 220V 1 เฟสตามชีท และไม่มีลิงก์แคตตาล็อก; top3 ว่างเพราะไม่พบรุ่นติดผนัง 3 เฟส",
+                "note": "มีสต็อกรวม 8 เครื่อง (อุบล 6, อำนาจ 2) · ยังไม่มีลิงก์แคตตาล็อกให้ตรวจสเปกย่อย · ยังไม่ยืนยัน: ไฟ 220V 1 เฟสตามชีท และไม่มีลิงก์แคตตาล็อก; top3 ว่างเพราะไม่พบรุ่นติดผนัง 3 เฟส · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              }
+            ],
+            "otherCompliant": [],
+            "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น · ไม่มีรุ่นยืนยันได้ (0 จาก 3): ไม่พบเครื่องปรับอากาศติดผนัง Inverter 3 เฟส ≥ 24,000 BTU ในกลุ่มแอร์ของชีท; รุ่นทางเลือกด้านล่างเป็นไฟ 1 เฟสและยังใช้ยื่นตาม TOR ปัจจุบันไม่ได้ ควรถามหน่วยงานผ่าน e-GP ภายใน 4 ม.ค. 2570 · การยืนยันใน top3 หมายถึงประเภท BTU Inverter ฉลากเบอร์ 5 และระบบไฟตรงตามแคตตาล็อก; เอกสารรับรองโรงงานและรายละเอียดอุปกรณ์ป้องกันบางข้อยังต้องขอจากผู้ผลิต"
+          },
+          {
+            "itemNo": 4,
+            "equipmentGroupId": "item-4",
+            "requirementSummary": "แขวนใต้ฝ้า Inverter ≥ 36,000 BTU × 9 เครื่อง · 3 เฟส · มอก. 2134-2553 + เบอร์ 5 · ประกัน ≥ 1 ปี · ราคากลาง 52,000/เครื่อง (รวม 468,000 บาท รวมติดตั้งและรื้อถอน)",
+            "fullyCompliantCount": 3,
+            "top3": [
+              {
+                "rank": 1,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-2847",
+                "name": "CFH-32IVSA36(A) / CCS-32IVSA36(A)-H 36800 BTU (380v)",
+                "sheetRow": 573,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 36000,
+                "sheetSeer": 17.2,
+                "sheetPrice": 35700,
+                "lineTotal": 321300,
+                "referencePricePerUnit": 52000,
+                "referenceLineTotal": 468000,
+                "marginVsRef": 146700,
+                "marginPct": 31.3,
+                "cat1": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 35700,
+                  "referencePricePerUnitUsed": 52000,
+                  "referenceLineTotalUsed": 468000,
+                  "sheetLineTotal": 321300,
+                  "marginPerUnit": 16300,
+                  "marginTotal": 146700,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": {
+                  "name": "Central Air IVSA series",
+                  "driveId": "1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS",
+                  "url": "https://drive.google.com/file/d/1m7aBDZ3qNrIpPdIUpx0FfDVOq8Ci-YGS/view?usp=drive_link",
+                  "pagesUsed": "1-2"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 36800,
+                  "seer": 17.2,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "380V / 3 เฟส",
+                  "warranty": "คอมเพรสเซอร์ 5 ปี อะไหล่ 2 ปี",
+                  "standards": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561; โรงงาน ISO 9001:2015, ISO 14001:2015, ISO 45001:2018",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 36,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 36,800 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 17.2"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "380V / 3 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกแสดง มอก. 2134-2553 และ มอก. 1529-2561; โรงงาน ISO 9001:2015, ISO 14001:2015, ISO 45001:2018"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "สต็อก 0 — ต้องสั่ง · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": 2,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-630",
+                "name": "AUV42TRCA3T 46060 BTU ไฟ 380v",
+                "sheetRow": 642,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 40000,
+                "sheetSeer": 15.66,
+                "sheetPrice": 38300,
+                "lineTotal": 344700,
+                "referencePricePerUnit": 52000,
+                "referenceLineTotal": 468000,
+                "marginVsRef": 123300,
+                "marginPct": 26.3,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 38300,
+                  "referencePricePerUnitUsed": 52000,
+                  "referenceLineTotalUsed": 468000,
+                  "sheetLineTotal": 344700,
+                  "marginPerUnit": 13700,
+                  "marginTotal": 123300,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": {
+                  "name": "Hisense LCAC Catalogue",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "5, 14"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 46060,
+                  "seer": 15.66,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "380V / 3 เฟส",
+                  "warranty": "ไม่ระบุในหน้าที่อ่าน",
+                  "standards": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "สต็อก 0 — ต้องสั่ง",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                  "sheetVsCatalog": null
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 36,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 46,060 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 15.66"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "380V / 3 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "สต็อก 0 — ต้องสั่ง · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              },
+              {
+                "rank": 3,
+                "compliant": true,
+                "verified": true,
+                "apid": "APID-632",
+                "name": "AUV48TRCA3T 50160 BTU ไฟ 380v",
+                "sheetRow": 643,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 48000,
+                "sheetSeer": 15.46,
+                "sheetPrice": 39900,
+                "lineTotal": 359100,
+                "referencePricePerUnit": 52000,
+                "referenceLineTotal": 468000,
+                "marginVsRef": 108900,
+                "marginPct": 23.3,
+                "cat1": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 39900,
+                  "referencePricePerUnitUsed": 52000,
+                  "referenceLineTotalUsed": 468000,
+                  "sheetLineTotal": 359100,
+                  "marginPerUnit": 12100,
+                  "marginTotal": 108900,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "มีสต็อกรวม 2 เครื่อง (อุบล 2)",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                "verifiedFrom": {
+                  "name": "Hisense LCAC Catalogue",
+                  "driveId": "1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF",
+                  "url": "https://drive.google.com/file/d/1f9HkzttDKb5x2mSNM5jyrbJowoUEveQF/view?usp=sharing",
+                  "pagesUsed": "5, 14"
+                },
+                "verifiedSpecs": {
+                  "type": "ตั้ง-แขวน",
+                  "btu": 50330,
+                  "seer": 15.46,
+                  "energyLabel": "ฉลากประหยัดไฟเบอร์ 5",
+                  "inverter": true,
+                  "refrigerant": "R-32",
+                  "voltage": "380V / 3 เฟส",
+                  "warranty": "ไม่ระบุในหน้าที่อ่าน",
+                  "standards": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553",
+                  "pipe": "3/5 (ไม่แถมท่อน้ำยา)",
+                  "stock": "มีสต็อกรวม 2 เครื่อง (อุบล 2)",
+                  "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor",
+                  "sheetVsCatalog": "ชื่อในชีทระบุ 50,160 BTU / แคตตาล็อก 50,330 BTU"
+                },
+                "checklist": [
+                  {
+                    "requirement": "แขวนใต้ฝ้า ≥ 36,000 BTU",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "ตั้ง-แขวน 50,330 BTU"
+                  },
+                  {
+                    "requirement": "Inverter",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุ Inverter"
+                  },
+                  {
+                    "requirement": "ฉลากประหยัดไฟเบอร์ 5",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "แคตตาล็อกระบุเบอร์ 5, SEER 15.46"
+                  },
+                  {
+                    "requirement": "ระบบไฟ 3 เฟส (TOR ข้อ 11)",
+                    "result": "ผ่าน",
+                    "ok": true,
+                    "evidence": "380V / 3 เฟส"
+                  },
+                  {
+                    "requirement": "มอก. 2134-2553",
+                    "result": "ยืนยันไม่ได้ครบ",
+                    "ok": null,
+                    "evidence": "แคตตาล็อกหน้าที่อ่านไม่ระบุ มอก. 2134-2553"
+                  },
+                  {
+                    "requirement": "มาตรฐานโรงงาน ประสบการณ์ยี่ห้อ ≥ 5 ปี และอุปกรณ์ป้องกัน (TOR ข้อ 3–17)",
+                    "result": "ต้องยืนยันจากผู้ผลิตในส่วนที่แคตตาล็อกไม่ระบุ",
+                    "ok": null,
+                    "evidence": "ขอเอกสารรับรองโรงงาน ISO 9001, ISO 14001, ISO 45001 และหลักฐานอุปกรณ์ป้องกันคอมเพรสเซอร์/มอเตอร์พัดลม, Phase & Under/Over Voltage Protector, Service Valve และหนังสือรับประกัน"
+                  }
+                ],
+                "verificationStatus": "ยืนยันสเปกหลักจากแคตตาล็อกแล้ว; ต้องขอเอกสารรับรองเพิ่มเติม",
+                "note": "มีสต็อกรวม 2 เครื่อง (อุบล 2) · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor"
+              }
+            ],
+            "nearMisses": [
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-2831",
+                "name": "ALCF-36/5DR3FA-T / AL-36/5DR3A-T(U) 38000 BTU (380v)",
+                "sheetRow": 529,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 0,
+                "sheetSeer": 16.68,
+                "sheetPrice": 32000,
+                "lineTotal": 288000,
+                "referencePricePerUnit": 52000,
+                "referenceLineTotal": 468000,
+                "marginVsRef": 180000,
+                "marginPct": 38.5,
+                "cat1": null,
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 32000,
+                  "referencePricePerUnitUsed": 52000,
+                  "referenceLineTotalUsed": 468000,
+                  "sheetLineTotal": 288000,
+                  "marginPerUnit": 20000,
+                  "marginTotal": 180000,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ยังไม่ยืนยัน: ไม่มีลิงก์แคตตาล็อก; BTU 38,000 อ่านจากชื่อสินค้า เพราะคอลัมน์ btu ในชีทเป็น 0",
+                "note": "สต็อก 0 — ต้องสั่ง · ยังไม่มีลิงก์แคตตาล็อกให้ตรวจสเปกย่อย · ยังไม่ยืนยัน: ไม่มีลิงก์แคตตาล็อก; BTU 38,000 อ่านจากชื่อสินค้า เพราะคอลัมน์ btu ในชีทเป็น 0 · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-2412",
+                "name": "TC-36CE3P 37,500 BTU",
+                "sheetRow": 734,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 0,
+                "sheetSeer": 17.44,
+                "sheetPrice": 33800,
+                "lineTotal": 304200,
+                "referencePricePerUnit": 52000,
+                "referenceLineTotal": 468000,
+                "marginVsRef": 163800,
+                "marginPct": 35.0,
+                "cat1": "https://image.makewebcdn.com/makeweb/0/aakL1iErY/TCL_TC_CE/S__46702605_0.jpg",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 33800,
+                  "referencePricePerUnitUsed": 52000,
+                  "referenceLineTotalUsed": 468000,
+                  "sheetLineTotal": 304200,
+                  "marginPerUnit": 18200,
+                  "marginTotal": 163800,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ยังไม่ยืนยัน: แคตตาล็อกที่แนบแสดงเฉพาะรุ่น 220V 1 เฟส ไม่มี TC-36CE3P",
+                "note": "สต็อก 0 — ต้องสั่ง · ยังไม่ยืนยัน: แคตตาล็อกที่แนบแสดงเฉพาะรุ่น 220V 1 เฟส ไม่มี TC-36CE3P · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              },
+              {
+                "rank": null,
+                "compliant": false,
+                "verified": false,
+                "apid": "APID-200",
+                "name": "42TGEV0361CP / 38TGEV0361A3 36100 BTU ไฟ 380V (รีโมทแยก)",
+                "sheetRow": 559,
+                "sheetRowAsOf": "2026-12-30",
+                "sheetBtu": 36000,
+                "sheetSeer": 17,
+                "sheetPrice": 40300,
+                "lineTotal": 362700,
+                "referencePricePerUnit": 52000,
+                "referenceLineTotal": 468000,
+                "marginVsRef": 105300,
+                "marginPct": 22.5,
+                "cat1": "https://drive.google.com/file/d/1kpcZE_9blF9LyvXtY9sV5He88_OWvsB_/view?usp=drive_link",
+                "cat2": null,
+                "cat3": null,
+                "cat4": null,
+                "margin": {
+                  "sheetPricePerUnit": 40300,
+                  "referencePricePerUnitUsed": 52000,
+                  "referenceLineTotalUsed": 468000,
+                  "sheetLineTotal": 362700,
+                  "marginPerUnit": 11700,
+                  "marginTotal": 105300,
+                  "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น"
+                },
+                "stock": "สต็อก 0 — ต้องสั่ง",
+                "docsNeeded": "เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย",
+                "verifiedFrom": null,
+                "verifiedSpecs": null,
+                "checklist": [],
+                "verificationStatus": "ยังไม่ยืนยัน",
+                "reason": "ยังไม่ยืนยัน: ลิงก์แคตตาล็อก Carrier ที่แนบดาวน์โหลดแล้วได้หน้า HTML ไม่ใช่ไฟล์แคตตาล็อก",
+                "note": "สต็อก 0 — ต้องสั่ง · ยังไม่ยืนยัน: ลิงก์แคตตาล็อก Carrier ที่แนบดาวน์โหลดแล้วได้หน้า HTML ไม่ใช่ไฟล์แคตตาล็อก · เอกสารรับรองในชีทที่ยังว่าง ขอเพิ่มจากผู้ผลิต: 1.ใบรับรอง มอก., 2.เอกสารฉลากเบอร์5, 3.IDU + ODU, 4.Installation Manual, 5.Compressor, 6.รับรองตัวแทนจำหน่าย"
+              }
+            ],
+            "closestNonCompliant": [],
+            "otherCompliant": [],
+            "note": "ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น · การยืนยันใน top3 หมายถึงประเภท BTU Inverter ฉลากเบอร์ 5 และระบบไฟตรงตามแคตตาล็อก; เอกสารรับรองโรงงานและรายละเอียดอุปกรณ์ป้องกันบางข้อยังต้องขอจากผู้ผลิต"
+          }
+        ]
+      },
+      "docs": [
+        "annoudoc_144810260048000001_69129466551.pdf",
+        "Advance Payment Bond.pdf",
+        "Attach_TOR_1.pdf",
+        "Bid Bond.pdf",
+        "Document Part1.pdf",
+        "Document Part2.pdf",
+        "Performance Bond.pdf",
+        "action_plan.xlsx",
+        "bidding noltice.pdf",
+        "contract_01.pdf",
+        "definition_1.pdf",
+        "definition_2.pdf",
+        "doc_144810260048000001_69129466551.pdf",
+        "performance.pdf",
+        "quotation.pdf",
+        "pB0.pdf"
+      ],
+      "folder": "files/69129466551/",
+      "source": "e-GP 69129466551 (ประกาศ 28 ธ.ค. 2569)",
+      "specs": {
+        "ประเภทแอร์": "Inverter ติดผนัง (12,000 × 6, 24,000 × 1) และแขวนใต้ฝ้า (24,000 × 7, 36,000 × 9)",
+        "BTU": "ไม่ต่ำกว่า 12,000 / 24,000 / 24,000 / 36,000 BTU ตามรายการ 1–4",
+        "สายไฟ": "TOR ข้อ 11: รายการ 1 ไฟ 1 เฟส; รายการ 2–4 ไฟ 3 เฟส พร้อม Phase & Under/Over Voltage Protector",
+        "ค่า SEER": "ไม่ระบุค่า SEER; ต้องมีฉลากประหยัดไฟเบอร์ 5",
+        "ระยะท่อน้ำยา": "ไม่ระบุในเอกสาร",
+        "ฉนวนหุ้มท่อน้ำยา": "ไม่ระบุในเอกสาร",
+        "ลูก circuit ควบคุมแอร์": "ไม่ระบุในเอกสาร",
+        "แรงลม": "ไม่ระบุในเอกสาร",
+        "Remote": "ไม่ระบุในเอกสาร",
+        "อุณหภูมิ": "มีระบบป้องกันคอมเพรสเซอร์หากความร้อนสูงเกินและไฟตก",
+        "การควบคุมอุณหภูมิ": "Inverter ควบคุมปริมาณสารทำความเย็น",
+        "บาน swing / Auto": "ไม่ระบุในเอกสาร",
+        "ระบบฟอกอากาศ": "มีแผงกรองอากาศดักจับอนุภาคฝุ่นละอองและสามารถถอดล้างทำความสะอาดได้"
+      },
+      "qual": "นิติบุคคลผู้มีอาชีพขายพัสดุที่ประกวดราคา ลงทะเบียน e-GP ไม่ล้มละลาย ไม่เป็นผู้ทิ้งงาน ไม่มีผลประโยชน์ร่วมกัน; มูลค่าสุทธิของกิจการเป็นบวกจากงบการเงินที่ตรวจรับรองแล้ว หรือใช้ทางเลือกตามข้อ ๒.๑๒; แนบแคตตาล็อก/รายละเอียดคุณลักษณะเฉพาะพร้อมยื่นข้อเสนอ และหากคณะกรรมการขอต้นฉบับต้องนำมาภายใน 3 วันนับถัดจากวันเสนอราคา; ช่างติดตั้งต้องมีหนังสือรับรองมาตรฐานฝีมือแรงงานระดับ 1 ขึ้นไป (doc_144810260048000001_69129466551.pdf หน้า 1–8; Attach_TOR_1.pdf หน้า 1–4)",
+      "eval": "เกณฑ์ราคา พิจารณาราคารวม (doc_144810260048000001_69129466551.pdf ข้อ ๕.๑–๕.๒ หน้า 9); แต้มต่อ SMEs ไม่เกิน 10%, Made in Thailand ไม่เกิน 5% (สัดส่วนตั้งแต่ 60%), รวมทั้งสองข้อไม่เกิน 15%, ผู้ประกอบการไทยเทียบต่างประเทศไม่เกิน 3% (หน้า 10–11); หน่วยงานสงวนสิทธิ์เลือกซื้อบางรายการหรือยกเลิก",
+      "security": "หลักประกันสัญญา 5% ของราคา ขณะทำสัญญา; ทำสัญญาภายใน 7 วันนับถัดจากวันที่ได้รับแจ้ง; คืนหลักประกันภายใน 15 วันนับถัดจากวันที่พ้นข้อผูกพัน และตามสัดส่วนพัสดุที่รับมอบ (doc_144810260048000001_69129466551.pdf ข้อ ๖.๒ หน้า 11–12). เอกสารประกวดราคาไม่ได้กำหนดจำนวนหลักประกันการเสนอราคา มีเพียงแบบฟอร์มว่าง Bid Bond.pdf",
+      "delivery": "ส่งมอบไม่เกิน 60 วันนับถัดจากวันลงนามในสัญญาซื้อ ณ วิทยาลัยพยาบาลบรมราชชนนีนครพนม มหาวิทยาลัยนครพนม; รื้อถอนของเดิมนำส่งพัสดุวิทยาลัยฯ และติดตั้งใหม่ตำแหน่งเดิม (doc_144810260048000001_69129466551.pdf ข้อ ๔.๒–๔.๓ หน้า 7–8; Attach_TOR_1.pdf หน้า 1–4)",
+      "otherTerms": {
+        "priceValidityDays": 120,
+        "deliveryDaysAfterContract": 60,
+        "defectWarranty": "ไม่น้อยกว่า 1 ปีนับถัดจากวันที่ได้รับมอบ ซ่อมแซมภายใน 15 วันนับถัดจากวันที่ได้รับแจ้ง",
+        "compressorWarrantyYears": null,
+        "penalty": "ร้อยละ 0.20 ของราคาค่าสิ่งของที่ยังไม่ได้รับมอบต่อวัน",
+        "deliveryPlace": "วิทยาลัยพยาบาลบรมราชชนนีนครพนม มหาวิทยาลัยนครพนม",
+        "selection": "ราคารวม",
+        "payment": "จ่ายเมื่อส่งมอบครบถ้วนและตรวจรับเรียบร้อย (ข้อ ๗)",
+        "funding": "เงินรายได้วิทยาลัยพยาบาลบรมราชชนนีนครพนม ปี 2570; ลงนามสัญญาได้ต่อเมื่อได้รับอนุมัติเงิน (ข้อ ๑๐.๑)",
+        "workPlan": "จัดทำแผนการทำงานภายใน 7 วันหลังลงนาม เว้นแต่กรณีสัญญามีอายุไม่เกิน 90 วัน ส่งงานงวดเดียว หรือวงเงินไม่เกิน 500,000 บาท (ข้อ ๔.๑๐)",
+        "electricalPhase": "TOR ข้อ 11: หน้า 1 (12,000 ติดผนัง) ระบุไฟ 1 เฟส; หน้า 2 (24,000 แขวน), หน้า 3 (24,000 ติดผนัง) และหน้า 4 (36,000 แขวน) ระบุไฟ 3 เฟส ตรวจจากภาพแล้ว. เครื่อง 24,000 BTU ทั่วไปมักเป็น 1 เฟส จึงควรสอบถามหน่วยงานผ่าน e-GP ภายใน 4 ม.ค. 2570",
+        "refrigerant": "TOR ไม่ระบุชนิดสารทำความเย็น",
+        "documentConflicts": "เอกสารแนบท้ายขัดกันให้ผู้ยื่นข้อเสนอปฏิบัติตามคำวินิจฉัยของหน่วยงาน (ข้อ ๑๐.๕); แบบสัญญากำหนดให้ใช้ข้อความในสัญญาเมื่อเอกสารแนบท้ายขัดกับสัญญา",
+        "securityReturnNote": "ข้อ ๖.๒ ระบุคืนหลักประกันภายใน 15 วันหลังพ้นข้อผูกพัน และคืนตามสัดส่วนพัสดุที่ได้รับมอบในย่อหน้าถัดไป"
+      },
+      "next": null,
+      "risk": "TOR ข้อ 11: หน้า 1 (12,000 ติดผนัง) ระบุไฟ 1 เฟส; หน้า 2 (24,000 แขวน), หน้า 3 (24,000 ติดผนัง) และหน้า 4 (36,000 แขวน) ระบุไฟ 3 เฟส ตรวจจากภาพแล้ว. เครื่อง 24,000 BTU ทั่วไปมักเป็น 1 เฟส จึงควรสอบถามหน่วยงานผ่าน e-GP ภายใน 4 ม.ค. 2570; ราคาชีทเป็นราคาขายรวม VAT 7% เฉพาะตัวเครื่อง ไม่รวมค่าติดตั้ง ส่วนราคากลางรวมค่าติดตั้งและรื้อถอน ส่วนต่างเป็นตัวบ่งชี้เท่านั้น; ต้องมีช่างติดตั้งที่ได้รับหนังสือรับรองมาตรฐานฝีมือแรงงาน",
+      "confidence": "อ่านเอกสารครบทั้ง 16 ไฟล์เมื่อ 30 ธ.ค. 2569; TOR 4 หน้าและแบบ บก.06 เป็นภาพสแกน ทำ OCR 300 dpi และตรวจตัวเลขกับภาพ; เปิดแคตตาล็อกของรุ่นที่แนะนำ",
+      "notes": null,
+      "sources": [
+        {
+          "file": "69129466551/annoudoc_144810260048000001_69129466551.pdf",
+          "page": "1-2",
+          "note": "ประกาศเชิญชวน, วันยื่นข้อเสนอ, ช่องทางสอบถาม, ผู้ลงนาม"
+        },
+        {
+          "file": "69129466551/doc_144810260048000001_69129466551.pdf",
+          "page": "1-14",
+          "note": "เอกสารประกวดราคาเลขที่ 1/70"
+        },
+        {
+          "file": "69129466551/Attach_TOR_1.pdf",
+          "page": "1-4",
+          "note": "คุณลักษณะเฉพาะและราคารายหน่วย 4 รายการ (สแกน OCR 300 dpi และตรวจกับภาพ 400 dpi)"
+        },
+        {
+          "file": "69129466551/pB0.pdf",
+          "page": 1,
+          "note": "แบบ บก.06 วงเงินและราคากลาง"
+        },
+        {
+          "file": "69129466551/action_plan.xlsx",
+          "page": null,
+          "note": "ตัวอย่างและแบบฟอร์มแผนการทำงานทั่วไป ไม่ใช่รายละเอียดเฉพาะโครงการ"
+        },
+        {
+          "file": "69129466551/quotation.pdf",
+          "page": "1-2",
+          "note": "แบบใบเสนอราคา"
+        },
+        {
+          "file": "69129466551/Document Part1.pdf",
+          "page": "1-2",
+          "note": "บัญชีเอกสารส่วนที่ 1"
+        },
+        {
+          "file": "69129466551/Document Part2.pdf",
+          "page": 1,
+          "note": "บัญชีเอกสารส่วนที่ 2"
+        },
+        {
+          "file": "69129466551/bidding noltice.pdf",
+          "page": "1-2",
+          "note": "ข้อควรปฏิบัติในการเสนอราคา"
+        },
+        {
+          "file": "69129466551/contract_01.pdf",
+          "page": "1-8",
+          "note": "แบบสัญญาซื้อขาย"
+        },
+        {
+          "file": "69129466551/Bid Bond.pdf",
+          "page": 1,
+          "note": "แบบหนังสือค้ำประกันการเสนอราคา (แบบฟอร์มว่าง)"
+        },
+        {
+          "file": "69129466551/Performance Bond.pdf",
+          "page": "1-2",
+          "note": "แบบหนังสือค้ำประกันสัญญา"
+        },
+        {
+          "file": "69129466551/Advance Payment Bond.pdf",
+          "page": 1,
+          "note": "แบบหนังสือค้ำประกันเงินล่วงหน้า"
+        },
+        {
+          "file": "69129466551/definition_1.pdf",
+          "page": 1,
+          "note": "นิยามผู้มีผลประโยชน์ร่วมกัน"
+        },
+        {
+          "file": "69129466551/definition_2.pdf",
+          "page": 1,
+          "note": "นิยามการขัดขวางการแข่งขันอย่างเป็นธรรม"
+        },
+        {
+          "file": "69129466551/performance.pdf",
+          "page": 1,
+          "note": "นิยามผลงาน"
+        }
+      ],
+      "lastUpdated": "2026-12-30T10:07:14+07:00"
     }
   ]
 }
